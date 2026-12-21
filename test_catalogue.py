@@ -43,6 +43,17 @@ class QuestionIntroTests(unittest.TestCase):
         item = scrape_fixture(DrivingTheoryScraper, "1.1.02-038-M.en.html")
         self.assertEqual(item['question_intro'], "The boy on the bicycle will")
 
+    def test_published_questions_with_fragment_options_have_their_intro(self):
+        # Options such as "- auf die Fahrbahn fahren" only make sense after the intro.
+        # The English page of 2.7.01-150 lacks the intro its German page has ("Der Pkw kann").
+        for bank in BANKS:
+            for q in json.loads((ROOT / bank).read_text(encoding='utf-8')):
+                if q['question_id'] == '2.7.01-150':
+                    continue
+                if q['options'] and all(o['text'].startswith('- ') for o in q['options']):
+                    with self.subTest(bank=bank, question=q['question_id']):
+                        self.assertTrue(q.get('question_intro'))
+
     def test_only_paragraphs_between_title_and_options_count(self):
         from catalogue import question_intro
         page = (FIXTURES / "1.1.02-038-M.de.html").read_text(encoding='utf-8')
@@ -101,6 +112,20 @@ class RetiredQuestionTests(unittest.TestCase):
                         self.assertNotIn("1.1.02-038-M", Path(name + ext).read_text(encoding='utf-8'), name + ext)
             finally:
                 os.chdir(cwd)
+
+    def test_published_banks_leave_out_retired_questions(self):
+        from catalogue import retired_ids
+        retired = retired_ids()
+        for bank in BANKS:
+            with self.subTest(bank=bank):
+                published = {q['question_id'] for q in json.loads((ROOT / bank).read_text(encoding='utf-8'))}
+                self.assertEqual(published & retired, set())
+
+    def test_both_languages_hold_the_same_questions(self):
+        for en, de in (BANKS[0:2], BANKS[2:4]):
+            with self.subTest(bank=en):
+                ids = lambda f: [q['question_id'] for q in json.loads((ROOT / f).read_text(encoding='utf-8'))]
+                self.assertEqual(ids(en), ids(de))
 
 
 if __name__ == "__main__":

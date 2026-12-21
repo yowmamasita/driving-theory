@@ -82,6 +82,8 @@ Driving with foresight is essential when it comes to road safety. You should alw
 
 **You are to drive a motor vehicle with which you are unfamiliar. Why do you have to be particularly careful to begin with?**
 
+It is possible that I do not know enough about the special aspects …
+
 **Options:**
 - A. - of the arrangement and the function of the controls
 - B. - of its braking characteristics
@@ -104,6 +106,8 @@ Every driver is accustomed to the driving behaviour and characteristics of his o
 **Licenses:** Basic material
 
 **You are driving in a built-up area behind a vehicle with number plates that are not local. What could happen?**
+
+The driver in front …
 
 **Options:**
 - A. - could brake unexpectedly
@@ -163,28 +167,6 @@ One avoidable obstruction to road traffic is stalling the engine. This is especi
 
 **Explanation:**
 Road traffic regulations prohibit unnecessary slow driving, as it impedes the flow of traffic and greatly increases the risk of accidents: it tempts following road users to make risky overtaking manoeuvres at blind spots. In addition, the risk of rear-end collisions increases drastically due to the resulting speed differences.
-
----
-
-#### Question 1.1.01-104
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**What can present a danger?**
-
-**Options:**
-- A. Worn tyres
-- B. Headlights set too high
-- C. Vehicle in a spectacular colour
-
-**Correct Answer(s):**
-- A. Worn tyres
-- B. Headlights set too high
-
-**Explanation:**
-Safety risks include incorrectly adjusted headlamps. If they are set too low, they create poor visibility for the driver. Lights that are set too high can lead to extreme glare from oncoming traffic and cause serious accidents. The tread depth of the tires is an important safety factor. Worn tires have a much longer braking distance on wet roads. The legally prescribed tread depth of 1.6 millimeters is not sufficient in terms of safety. At this tread depth, the risk of aquaplaning is already very high. With aquaplaning, the vehicle slips uncontrollably.
 
 ---
 
@@ -278,28 +260,6 @@ Fatigue at the wheel increases the risk of accidents for the following reasons: 
 
 ---
 
-#### Question 1.1.01-111
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**How could a dangerous situation arise?**
-
-**Options:**
-- A. Through vehicles at a standstill
-- B. Through failure to maintain suitable speed
-- C. By having lights turned on during day
-
-**Correct Answer(s):**
-- A. Through vehicles at a standstill
-- B. Through failure to maintain suitable speed
-
-**Explanation:**
-A major cause of danger in road traffic is driving too fast. This is especially true for beginners, who then easily lose control of their vehicle. Other road users are often not prepared for an unexpectedly high speed. But driving too slowly can also be a hazard, as risky overtaking manoeuvres and rear-end collisions become more frequent in this case. In addition, stationary vehicles can become a dangerous obstacle. To be seen better by other drivers, it helps to switch on your vehicle's lights even during the day.
-
----
-
 #### Question 1.1.01-112
 
 **Points:** 4 Points
@@ -349,27 +309,6 @@ Serious accidents often result: from risky overtaking manoeuvres and rear-end co
 ### 1.1.02 Chapter Behavior Towards Pedestrians
 
 
-#### Question 1.1.02-004
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What should you reckon with when approaching children?**
-
-**Options:**
-- A. Rash behaviour on the part of the children
-- B. Fast and correct reactions of the children
-- C. Proper road conduct of the children
-
-**Correct Answer(s):**
-- A. Rash behaviour on the part of the children
-
-**Explanation:**
-Children can always behave ill-considered and are therefore exempt from the principle of trust towards other road users. Thus, when children approach you, you must reduce your speed to be ready to brake.
-
----
-
 #### Question 1.1.02-005
 
 **Points:** 5 Points
@@ -392,29 +331,6 @@ Children generally do not have the necessary training to always behave according
 
 ---
 
-#### Question 1.1.02-009-B
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**What must you do?**
-
-![Question Image](images/1_1_02-009-B.png)
-
-**Options:**
-- A. Brake heavily immediately and remain ready to brake
-- B. Continue at the same speed because the children will certainly stop
-- C. Proceed at the same speed so as not to obstruct the traffic following behind
-
-**Correct Answer(s):**
-- A. Brake heavily immediately and remain ready to brake
-
-**Explanation:**
-If a child suddenly runs across the road without paying attention to the traffic, you should immediately slow down and continue driving ready to brake. Also, make sure that other children follow. It is essential to stay at walking pace to be able to stop completely if necessary.
-
----
-
 #### Question 1.1.02-022
 
 **Points:** 4 Points
@@ -422,6 +338,8 @@ If a child suddenly runs across the road without paying attention to the traffic
 **Licenses:** Basic material, GM classes
 
 **What do you have to reckon with when children are waiting at traffic lights?**
+
+That the children …
 
 **Options:**
 - A. - will already start running when the traffic lights in my driving direction change from green to amber
@@ -435,75 +353,6 @@ If a child suddenly runs across the road without paying attention to the traffic
 
 **Explanation:**
 Due to a lack of life experience as well as insufficient education, children do not always behave according to the rules in road traffic and, for example, get into the lane during a scuffle. Furthermore, you must expect children to suddenly run across the road, even if the traffic lights are still red or the lights of the cross-traffic are just changing.
-
----
-
-#### Question 1.1.02-023
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**A group of children are cycling on a cycle path that ends. What do you have to reckon with?**
-
-**Options:**
-- A. - will move onto the roadway without paying attention
-- B. - will move too far onto the roadway
-- C. - will get off their bicycles and wait until the roadway is clear
-
-**Correct Answer(s):**
-- A. - will move onto the roadway without paying attention
-- B. - will move too far onto the roadway
-
-**Explanation:**
-Children in particular, who are generally not overly familiar with traffic rules, tend to make unpredictable manoeuvres. Therefore, especially at the end of a cycle path, you should be aware that the young road users could drive onto the road without warning. Furthermore, it often happens that children ride in groups next to each other and thus partially swerve into your lane.
-
----
-
-#### Question 1.1.02-024-B
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**Which statements are correct?**
-
-![Question Image](images/1_1_02-024-B.png)
-
-**Options:**
-- A. You may pass on the right-hand side at walking speed provided that passengers are not obstructed and you are sure no-one is endangered
-- B. If no-one is obstructed or endangered, you may pass on the right-hand side at a speed faster than walking speed
-- C. Passengers must allow moving traffic to pass before boarding
-
-**Correct Answer(s):**
-- A. You may pass on the right-hand side at walking speed provided that passengers are not obstructed and you are sure no-one is endangered
-
-**Explanation:**
-If you do not obstruct or endanger the passengers getting on or off the tram, you may pass the stopping tram slowly at walking speed. It is important to note that passengers have absolute priority in this situation and do not have to let moving traffic pass. If necessary, you as the vehicle driver must stop and wait.
-
----
-
-#### Question 1.1.02-026-B
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What must you heed in this situation?**
-
-![Question Image](images/1_1_02-026-B.png)
-
-**Options:**
-- A. - not overtake the bus while it is still moving
-- B. - pass the stationary bus at walking speed provided you are sure that passengers are not endangered
-- C. - overtake the bus while it is still moving
-
-**Correct Answer(s):**
-- A. - not overtake the bus while it is still moving
-- B. - pass the stationary bus at walking speed provided you are sure that passengers are not endangered
-
-**Explanation:**
-If a public bus or school bus has its hazard lights on and is still moving, you must not overtake it. If the bus has come to a halt at the stop, you may pass at walking pace and at an appropriate distance. This is necessary in order not to endanger the passengers getting on and off the bus. If you are travelling in the opposite lane, you must also slow down or stop to ensure the safety of the passengers.
 
 ---
 
@@ -597,77 +446,6 @@ You must expect a severe visual impairment in the case of persons with the follo
 
 ---
 
-#### Question 1.1.02-036
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What do you do?**
-
-![Question Image](images/1_1_02-036.png)
-
-**Options:**
-- A. Stop
-- B. Let the man cross the road
-- C. Make eye contact with the man
-
-**Correct Answer(s):**
-- A. Stop
-- B. Let the man cross the road
-
-**Explanation:**
-Visually impaired pedestrians often wear an armband and have a guide dog with a white driving harness with them. It is not possible to make eye contact with a visually impaired road user. Therefore, you are obliged to show special consideration here. You must stop to allow the pedestrian to cross the road safely.
-
----
-
-#### Question 1.1.02-037
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**What must you be aware of?**
-
-![Question Image](images/1_1_02-037.png)
-
-**Options:**
-- A. Pedestrians crossing the road in front of the bus
-- B. People crossing the road from left to right to get to the bus
-- C. The bus will reverse suddenly
-
-**Correct Answer(s):**
-- A. Pedestrians crossing the road in front of the bus
-- B. People crossing the road from left to right to get to the bus
-
-**Explanation:**
-Where buses or trams wait at stops, you must always assume that people will suddenly step onto the road. Some passengers run quickly across the street to reach the bus. When passengers get off the bus, they often enter the lane surprisingly without paying attention to the traffic. Because the reversing light is not lit, you as the driver behind you can be sure that the bus will leave the bus stop driving forwards.
-
----
-
-#### Question 1.1.02-038-M
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What risks must you be aware of?**
-
-![Question Image](images/1_1_02-038-M.png)
-
-**Options:**
-- A. - proceed onto the road
-- B. - continue on the cycle path
-- C. - stop moving
-
-**Correct Answer(s):**
-- A. - proceed onto the road
-
-**Explanation:**
-Cyclists do not always behave in a way that is appropriate for traffic. Here, even if the child has previously looked to your left, he or she could ride onto the roadway. To avoid a dangerous situation, you should therefore reduce your speed and be ready to brake.
-
----
-
 #### Question 1.1.02-039-M
 
 **Points:** 4 Points
@@ -689,30 +467,6 @@ Cyclists do not always behave in a way that is appropriate for traffic. Here, ev
 
 **Explanation:**
 Reduce speed and watch the two children very closely. Be careful and ready to brake. Stop if the children's behaviour makes this necessary.
-
----
-
-#### Question 1.1.02-040-M
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**What must you be aware of?**
-
-![Question Image](images/1_1_02-040-M.png)
-
-**Options:**
-- A. - turn to the left
-- B. - go to the other side of the road
-- C. - not impede me as I proceed
-
-**Correct Answer(s):**
-- A. - turn to the left
-- B. - go to the other side of the road
-
-**Explanation:**
-It is always possible that cyclists do not behave in a way that is appropriate for the traffic. A cyclist could turn left or change sides of the road without indicating this with a hand signal. If there are two cyclists, it is possible that the second will also follow the first without hand signals. Therefore, you should be ready to brake even if the cyclists continue straight ahead.
 
 ---
 
@@ -788,29 +542,6 @@ Most likely, a child will come running into the road after the ball without payi
 
 ---
 
-#### Question 1.1.02-046-M
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**In this situation, which vehicles may drive past, at walking speed only, while ensuring there is no danger to any passengers?**
-
-![Question Image](images/1_1_02-046-M.png)
-
-**Options:**
-- A. - are travelling in the same direction
-- B. - are oncoming
-
-**Correct Answer(s):**
-- A. - are travelling in the same direction
-- B. - are oncoming
-
-**Explanation:**
-When the hazard warning lights of a bus are switched on at a bus stop, all vehicles in both directions must pass the bus at walking speed. There shall be no danger to or obstruction of passengers boarding or alighting the bus.
-
----
-
 #### Question 1.1.02-048-M
 
 **Points:** 5 Points
@@ -832,31 +563,6 @@ When the hazard warning lights of a bus are switched on at a bus stop, all vehic
 
 **Explanation:**
 Since there are children both on the left and right on the street, you should brake to walking pace and remain ready to brake.
-
----
-
-#### Question 1.1.02-049
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**What should you do in this situation?**
-
-![Question Image](images/1_1_02-049.png)
-
-[Video: videos/1_1_02-049.mp4](videos/1_1_02-049.mp4)
-
-**Options:**
-- A. I perform an emergency braking manoeuvre
-- B. I sound my horn and continue driving
-- C. I accelerate
-
-**Correct Answer(s):**
-- A. I perform an emergency braking manoeuvre
-
-**Explanation:**
-Immediately perform emergency braking to prevent a collision with the cyclist coming from the left. Continuing to ride would be dangerous in the situation, even though the traffic lights are green in your direction.
 
 ---
 
@@ -917,6 +623,8 @@ The man is wearing a yellow armband and has a guide dog with him. He is blind or
 
 **Why must you anticipate that children might behave unpredictably in road traffic situations?**
 
+Because children …
+
 **Options:**
 - A. - are easily distracted
 - B. - are frequently unable to fully grasp the road traffic situation
@@ -933,28 +641,6 @@ In addition to the perception of the direction, the perception of distances, spe
 
 ---
 
-#### Question 1.1.02-107
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**A child is walking on the pavement with a dog on a lead. Can this cause a dangerous situation?**
-
-**Options:**
-- A. Yes, if the dog suddenly runs onto the roadway and pulls the child along behind
-- B. Yes, if the dog tears away and the child runs after the dog
-- C. No, because dogs are afraid of traffic
-
-**Correct Answer(s):**
-- A. Yes, if the dog suddenly runs onto the roadway and pulls the child along behind
-- B. Yes, if the dog tears away and the child runs after the dog
-
-**Explanation:**
-Dangerous situations can arise here. The dog could break loose, and the child could run after him. It would also be conceivable that the dog would run onto the road, and the child would pull along. They should, therefore, drive slowly and be ready to brake.
-
----
-
 #### Question 1.1.02-108-B
 
 **Points:** 4 Points
@@ -962,6 +648,8 @@ Dangerous situations can arise here. The dog could break loose, and the child co
 **Licenses:** Basic material
 
 **What must you heed in this situation?**
+
+You may …
 
 ![Question Image](images/1_1_02-108-B.png)
 
@@ -979,146 +667,6 @@ When public transport and school buses are at a stop and their hazard warning li
 
 ---
 
-#### Question 1.1.02-109-B
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**Which statements are correct in this situation?**
-
-![Question Image](images/1_1_02-109-B.png)
-
-**Options:**
-- A. Cars coming from the opposite direction may pass the bus provided that they do so with care
-- B. You may pass the bus provided that you do so with care
-- C. As you are coming from the opposite direction, you do not need to worry about the bus
-
-**Correct Answer(s):**
-- A. Cars coming from the opposite direction may pass the bus provided that they do so with care
-- B. You may pass the bus provided that you do so with care
-
-**Explanation:**
-Vehicles coming from both directions may only pass public buses, school buses and trams stopped at bus stops with caution. As the bus has not switched on its hazard warning lights, you do not have to slow your vehicle down to walking speed. Be especially attentive in the situation!
-
----
-
-#### Question 1.1.02-110-B
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**Which statements are correct in this situation?**
-
-![Question Image](images/1_1_02-110-B.png)
-
-**Options:**
-- A. The bus may be passed in either lane but no faster than at walking speed
-- B. Vehicles in both lanes must stop if passengers would otherwise be endangered
-- C. The vehicles in the left lane may pass the bus without paying any special attention
-
-**Correct Answer(s):**
-- A. The bus may be passed in either lane but no faster than at walking speed
-- B. Vehicles in both lanes must stop if passengers would otherwise be endangered
-
-**Explanation:**
-If a bus is at a stop and its hazard warning lights are switched on, you as the driver may only pass the bus at walking speed on the same carriageway. Keep a sufficient distance. If necessary, you must stop and wait. The reason for this is the safety of bus passengers, which must always be ensured. This also applies to road users travelling in oncoming traffic on the same carriageway.
-
----
-
-#### Question 1.1.02-112
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**In a residential area a ball rolls out in front of your vehicle. How must you react?**
-
-**Options:**
-- A. Brake
-- B. Continue driving
-- C. Avoid hitting it
-
-**Correct Answer(s):**
-- A. Brake
-
-**Explanation:**
-If a ball rolls in front of your vehicle in a residential area, you must expect a child to suddenly run into the road. You must therefore brake and be ready to stop, as the principle of trust does not apply in this case.
-
----
-
-#### Question 1.1.02-113
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**You are approaching children playing on the pavement. How must you behave?**
-
-**Options:**
-- A. Slow down and be ready to brake
-- B. Continue driving as before so as not to impede the traffic behind you
-- C. Sound your horn and continue driving
-
-**Correct Answer(s):**
-- A. Slow down and be ready to brake
-
-**Explanation:**
-Children playing on the pavement could unexpectedly run onto the roadway. The principle of trust is therefore suspended. You must reduce speed and be ready to brake.
-
----
-
-#### Question 1.1.02-114
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**What should you anticipate in this situation?**
-
-![Question Image](images/1_1_02-114.png)
-
-**Options:**
-- A. - will run onto the carriageway, pulling the child behind it
-- B. - will break free and the child will run after it
-- C. - will be kept securely under control by the child
-
-**Correct Answer(s):**
-- A. - will run onto the carriageway, pulling the child behind it
-- B. - will break free and the child will run after it
-
-**Explanation:**
-In this situation, you should be prepared for the danger of the dog running into the lane and dragging the child behind it, and of the dog breaking loose and the child running after it.
-
----
-
-#### Question 1.1.02-115
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**In this situation, do you have to proceed slowly and be ready to brake?**
-
-![Question Image](images/1_1_02-115.png)
-
-[Video: videos/1_1_02-115.mp4](videos/1_1_02-115.mp4)
-
-**Options:**
-- A. Yes, because passengers could cross the road from in front of the bus
-- B. Yes, because pedestrians not alighting from the bus could cross the road
-- C. Yes, because the bus will begin moving immediately
-
-**Correct Answer(s):**
-- A. Yes, because passengers could cross the road from in front of the bus
-- B. Yes, because pedestrians not alighting from the bus could cross the road
-
-**Explanation:**
-As the bus is at the stop and flashing on the right, you should only drive past it very carefully. In addition, there is a person standing directly in front of the bus and thus in your immediate vicinity. You must also expect passengers to get off the bus. Other people may approach the bus from the other side of the road and want to get on. You should therefore slow down in any case so that you can brake immediately if necessary.
-
----
-
 #### Question 1.1.02-116
 
 **Points:** 4 Points
@@ -1126,6 +674,8 @@ As the bus is at the stop and flashing on the right, you should only drive past 
 **Licenses:** Basic material, GM classes
 
 **The tram has just become stationary at the stop. What is the right course of action?**
+
+Passengers boarding or alighting …
 
 ![Question Image](images/1_1_02-116.png)
 
@@ -1140,31 +690,6 @@ As the bus is at the stop and flashing on the right, you should only drive past 
 
 **Explanation:**
 You may carefully pass a stopping tram at walking speed - but only if this does not endanger or obstruct any passengers.
-
----
-
-#### Question 1.1.02-117
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**Why must you pause here?**
-
-![Question Image](images/1_1_02-117.png)
-
-[Video: videos/1_1_02-117.mp4](videos/1_1_02-117.mp4)
-
-**Options:**
-- A. - the child
-- B. - the motorbike
-- C. - the off-road vehicle
-
-**Correct Answer(s):**
-- A. - the child
-
-**Explanation:**
-It's not clear what the child will do. It would be possible for the child to run onto the road without paying attention to the traffic. Therefore, you must carefully pass through: You should drive very slowly and be ready to brake.
 
 ---
 
@@ -1189,29 +714,6 @@ It's not clear what the child will do. It would be possible for the child to run
 
 **Explanation:**
 Special caution is always required towards children in road traffic. In this situation, you must expect that the small child will continue to drive onto the road behind the van. Slow down to walking speed and remain alert and ready to brake at all times. Stop if necessary if you are not sure how the child will behave. It would be grossly negligent to just honk your horn and drive on.
-
----
-
-#### Question 1.1.02-120-M
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**What should you do?**
-
-![Question Image](images/1_1_02-120-M.png)
-
-**Options:**
-- A. Brake early, to clearly indicate to the pedestrians that I am allowing them to cross
-- B. Continue driving, even if the pedestrians stop briefly
-- C. Arc around the pedestrians, to avoid impeding the following traffic
-
-**Correct Answer(s):**
-- A. Brake early, to clearly indicate to the pedestrians that I am allowing them to cross
-
-**Explanation:**
-Pedestrians always have absolute priority at pedestrian crossings. Therefore, brake your vehicle in good time and in a clearly visible manner. This way, pedestrians can easily see that you are fulfilling your obligation to wait and that they can enter the roadway. Even if the pedestrians are still standing at the roadside, it would be absolutely forbidden to simply drive on.
 
 ---
 
@@ -1360,28 +862,6 @@ Older road users see less well, hear less well, react more slowly and misjudge t
 
 ---
 
-#### Question 1.1.02-127
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What must you be aware of in residential areas with low traffic volumes?**
-
-**Options:**
-- A. That children playing run onto the road
-- B. That cyclists are inattentive
-- C. That all adults obey the road traffic regulations
-
-**Correct Answer(s):**
-- A. That children playing run onto the road
-- B. That cyclists are inattentive
-
-**Explanation:**
-In residential areas, low traffic levels often give children and adults a feeling of high safety. Some road users are thoughtless here, which often leads to inappropriate traffic behaviour. In such areas, always expect children playing, inattentive cyclists and pedestrians suddenly entering the road. Drive particularly carefully and attentively, as children in particular are unable to properly assess the dangers of road traffic.
-
----
-
 #### Question 1.1.02-128
 
 **Points:** 4 Points
@@ -1412,6 +892,8 @@ Zebra crossings have a protective function for pedestrians. They give them prior
 **Licenses:** Basic material, GM classes
 
 **A pedestrian with a white stick wants to cross the road in front of you. What should you do?**
+
+I have to …
 
 **Options:**
 - A. - reduce speed and stop if necessary
@@ -1521,31 +1003,6 @@ If you see a person at the side of the road wearing a yellow armband with three 
 
 ---
 
-#### Question 1.1.02-134-M
-
-**Points:** 5 Points
-
-**Licenses:** Basic material
-
-**Why do you have to reduce your speed here?**
-
-![Question Image](images/1_1_02-134-M.png)
-
-[Video: videos/1_1_02-134-M.mp4](videos/1_1_02-134-M.mp4)
-
-**Options:**
-- A. - child
-- B. - motorbike
-- C. - [SUV]
-
-**Correct Answer(s):**
-- A. - child
-
-**Explanation:**
-If a van is parked in front of a house and a child runs out of the house, the child may run into the road directly in front of the van. Children rarely pay attention to traffic. Therefore, you should be able to brake immediately in an emergency. To do this, you should reduce your driving speed.
-
----
-
 #### Question 1.1.02-135
 
 **Points:** 4 Points
@@ -1553,6 +1010,8 @@ If a van is parked in front of a house and a child runs out of the house, the ch
 **Licenses:** Basic material, GM classes
 
 **What should you anticipate when pedestrians are crossing the road?**
+
+Pedestrians can …
 
 **Options:**
 - A. - be inattentive
@@ -1601,6 +1060,8 @@ You must drive slowly and be ready to brake because passengers can cross the roa
 **Licenses:** Basic material
 
 **Why are you required to brake here?**
+
+Because of the …
 
 ![Question Image](images/1_1_02-137-M.png)
 
@@ -1721,29 +1182,6 @@ At junctions of dirt roads and at construction sites, the roadway is likely to b
 
 ---
 
-#### Question 1.1.03-002
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**Why must the safe distance maintained be much greater on a wet roadway than on a dry roadway?**
-
-**Options:**
-- A. The contact between the tyres and the roadway deteriorates
-- B. Wheel-spray can impair visibility
-- C. Braking distances are greater
-
-**Correct Answer(s):**
-- A. The contact between the tyres and the roadway deteriorates
-- B. Wheel-spray can impair visibility
-- C. Braking distances are greater
-
-**Explanation:**
-On wet roads, the adhesion between the tyre and the road is poorer due to the water film. As a result, the braking distance is considerably longer. In addition, the spray from the car in front worsens visibility. The same applies to rainy weather.
-
----
-
 #### Question 1.1.03-003
 
 **Points:** 4 Points
@@ -1763,28 +1201,6 @@ On wet roads, the adhesion between the tyre and the road is poorer due to the wa
 
 **Explanation:**
 You must expect increased icing on the road in the following areas: in damp, shady and windy locations that favour the formation of ice on the road. These include, above all, forest locations and bridges. In forests, the cold lasts longer than in open fields. Because of the shade, moisture takes longer to evaporate here. On bridges, roadways store less heat than on the ground. Bridge roadways are therefore colder and ice up faster. The moisture of the surrounding water and the increased wind due to the unprotected location also promote icing.
-
----
-
-#### Question 1.1.03-004
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What are the special conditions when driving along tree-lined avenues in the cold season?**
-
-**Options:**
-- A. Wet leaves as well as white frost, black ice and snowy surfaces are particularly dangerous above all on cambered roadways
-- B. White frost and black ice occur more frequently and more unexpectedly on cobbled roadways than on other roadways
-- C. Tree-lined avenues are particularly safe in winter because the treetops protect the road from snow
-
-**Correct Answer(s):**
-- A. Wet leaves as well as white frost, black ice and snowy surfaces are particularly dangerous above all on cambered roadways
-- B. White frost and black ice occur more frequently and more unexpectedly on cobbled roadways than on other roadways
-
-**Explanation:**
-The particularities of driving along avenues in the cold season result from the basic characteristics of an avenue: it is characterised by uniform rows of trees running parallel to the roadway on the right and left. The foliage of the trees creates shade on the roadway. This keeps moisture longer, which favours icing in cold weather. If the leaves fall on the roadway, it also significantly increases the risk of the vehicle slipping.
 
 ---
 
@@ -2050,31 +1466,6 @@ There is a long curve in front of you, the end of which you cannot see. A fast-m
 
 ---
 
-#### Question 1.1.03-115
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**You want to exit the motorway; to which must you pay particularly close attention?**
-
-![Question Image](images/1_1_03-115.png)
-
-[Video: videos/1_1_03-115.mp4](videos/1_1_03-115.mp4)
-
-**Options:**
-- A. The red motorbike
-- B. The yellow truck
-- C. The white van
-
-**Correct Answer(s):**
-- A. The red motorbike
-
-**Explanation:**
-In the video you see a red motorcycle on the deceleration lane. Later it is no longer visible, because it is located in the blind spot on the right side of you. Now if you also swing out on the deceleration lane, you'll cut the motorcyclist - a dangerous situation for him. Make sure that the rider passes right by you before changing lanes.
-
----
-
 #### Question 1.1.03-116
 
 **Points:** 4 Points
@@ -2097,81 +1488,6 @@ In the video you see a red motorcycle on the deceleration lane. Later it is no l
 
 **Explanation:**
 The winter weather makes the road slippery and increases the braking distance at the intersection. Your car or oncoming vehicles could skid or slide away uncontrollably. Therefore, reduce your speed in good time and do not brake abruptly. The road on the right is still full of snow and therefore even slicker. Watch out for pedestrians when turning. They always have priority when you turn.
-
----
-
-#### Question 1.1.03-117
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**You are driving on this road which is not inside a built-up area. What should you prepare yourself for?**
-
-![Question Image](images/1_1_03-117.png)
-
-**Options:**
-- A. Pedestrians using the road
-- B. The road is narrow
-- C. Pedestrians walking only off the road
-
-**Correct Answer(s):**
-- A. Pedestrians using the road
-- B. The road is narrow
-
-**Explanation:**
-On the right you will see the sign for a car park. Expect pedestrians walking away from or towards their parked cars. As the pavements are impassable due to the masses of snow, evasive pedestrians could use the roadway. The weather causes slippery conditions and increases your braking distance. Drive slowly.
-
----
-
-#### Question 1.1.03-118
-
-**Points:** 5 Points
-
-**Licenses:** Basic material
-
-**What must you be aware of?**
-
-![Question Image](images/1_1_03-118.png)
-
-[Video: videos/1_1_03-118.mp4](videos/1_1_03-118.mp4)
-
-**Options:**
-- A. - turn on the rear fog lights
-- B. - drive at 50 km/h maximum
-- C. - drive at 80 km/h maximum
-
-**Correct Answer(s):**
-- A. - turn on the rear fog lights
-- B. - drive at 50 km/h maximum
-
-**Explanation:**
-The fog is so dense here that you cannot see farther than 50 meters. With such a limited view, obstacles and dangerous situations cannot be detected in time when you're driving at high speed. Therefore, you must reduce your speed to a maximum of 50 km/h and drive very carefully. Turn on the rear fog-lamp of your vehicle.
-
----
-
-#### Question 1.1.03-119-M
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**Why is it necessary to maintain a larger safety distance to the vehicle ahead?**
-
-![Question Image](images/1_1_03-119-M.png)
-
-**Options:**
-- A. Because spray water could otherwise impede visibility
-- B. Because the braking distance is longer than on a dry road
-- C. Because uneven areas of the road will otherwise be detected later
-
-**Correct Answer(s):**
-- A. Because spray water could otherwise impede visibility
-- B. Because the braking distance is longer than on a dry road
-- C. Because uneven areas of the road will otherwise be detected later
-
-**Explanation:**
-There is a risk of aquaplaning on wet roads. The braking distance is longer than on dry surfaces. The vehicle in front creates a spray of dirty water that reduces your visibility. Also, you cannot see larger puddles of water in advance. To be able to react well to dangerous situations, keep a greater distance from the vehicle in front and adjust your speed.
 
 ---
 
@@ -2223,28 +1539,6 @@ Extra care should be taken when driving in heavy rain. This includes adjusting s
 
 ### 1.1.04 Chapter Darkness And Poor Visibility
 
-
-#### Question 1.1.04-001
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**You turn from a brightly lit road into an unlit road. What do you have to bear in mind?**
-
-**Options:**
-- A. Eyes adapt only slowly to darkness
-- B. Obstructions are harder to make out than before
-- C. Your eyes have already adapted to the darkness when you turned off
-
-**Correct Answer(s):**
-- A. Eyes adapt only slowly to darkness
-- B. Obstructions are harder to make out than before
-
-**Explanation:**
-Pupils are contracted in brightness and wide open in darkness. Immediately after turning from a bright road into a dark road, you will therefore find it even more difficult to see obstacles that are already difficult to see in the dark. Depending on your age, your eyes need more or less time to adjust to changing light conditions.
-
----
 
 #### Question 1.1.04-103-B
 
@@ -2316,31 +1610,6 @@ The numerous neon signs distract from traffic and in particular from traffic lig
 
 **Explanation:**
 If you are on a lighted roadway with dark sections, you must pay particular attention to pedestrians who might cross the road. Parked vehicles in the aforementioned dark sections are also often not seen in time. Therefore, drive slowly and carefully. Oncoming vehicles, on the other hand, are usually easy to spot.
-
----
-
-#### Question 1.1.04-109
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**Why is it possible that vehicle drivers do not take notice of the "Give way" sign?**
-
-![Question Image](images/1_1_04-109.png)
-
-**Options:**
-- A. The continuous lighting gives rise to the assumption of having the right of way at the junction
-- B. The layout of the road creates the impression of a priority road
-- C. Parked vehicles partially conceal the intersection
-
-**Correct Answer(s):**
-- A. The continuous lighting gives rise to the assumption of having the right of way at the junction
-- B. The layout of the road creates the impression of a priority road
-- C. Parked vehicles partially conceal the intersection
-
-**Explanation:**
-Even if the better lighting leads you to believe that you have priority over the less well-lit crossroads, you must observe the right of way. This is indicated by the corresponding sign at the intersection. This also doesn't change with the vehicles parked in the crossing area. That's why all three answers are correct.
 
 ---
 
@@ -2462,58 +1731,6 @@ You should reduce your speed before entering a tight bend and only accelerate ag
 
 ---
 
-#### Question 1.1.05-103
-
-**Points:** 5 Points
-
-**Licenses:** Basic material
-
-**What must you be aware of?**
-
-![Question Image](images/1_1_05-103.png)
-
-[Video: videos/1_1_05-103.mp4](videos/1_1_05-103.mp4)
-
-**Options:**
-- A. Pedestrians could cross the road
-- B. I may drive past the bus at walking speed
-- C. I may not drive past the bus
-
-**Correct Answer(s):**
-- A. Pedestrians could cross the road
-- B. I may drive past the bus at walking speed
-
-**Explanation:**
-You may only pass a bus at a bus stop with its hazard lights on at walking speed and with increased attention. Passengers may step out into the road in front of the bus or rush to catch it. They often do not pay attention to the traffic.
-
----
-
-#### Question 1.1.05-105
-
-**Points:** 5 Points
-
-**Licenses:** Basic material
-
-**What do you have to be aware of in this situation?**
-
-![Question Image](images/1_1_05-105.png)
-
-[Video: videos/1_1_05-105.mp4](videos/1_1_05-105.mp4)
-
-**Options:**
-- A. I look out for people who could walk onto the road
-- B. I may only pass the bus at walking speed
-- C. I may not drive past the bus
-
-**Correct Answer(s):**
-- A. I look out for people who could walk onto the road
-- B. I may only pass the bus at walking speed
-
-**Explanation:**
-If a bus stops at a bus stop, you must always approach carefully. You have to stop behind the bus and you are only allowed to go past it at walking pace when you are sure you're not endangering anyone. The set hazard warning lights show: The stop is dangerous. This way, school buses warn from children who are getting off. They could suddenly come out in front of the bus and cross the lane or run to the bus to catch it.
-
----
-
 #### Question 1.1.05-107-M
 
 **Points:** 4 Points
@@ -2588,28 +1805,6 @@ You are not allowed to overtake because the cyclist could turn and the oncoming 
 
 ---
 
-#### Question 1.1.06-103
-
-**Points:** 5 Points
-
-**Licenses:** Basic material
-
-**What mistakes make overtaking dangerous even on clear and straight roads?**
-
-**Options:**
-- A. The distance of an oncoming vehicle is overestimated
-- B. You underestimate your overtaking distance
-- C. You overestimate your overtaking distance
-
-**Correct Answer(s):**
-- A. The distance of an oncoming vehicle is overestimated
-- B. You underestimate your overtaking distance
-
-**Explanation:**
-Overtaking maneuvers are dangerous even on straight and open roads. This is especially true if oncoming traffic approaches you. The speed of oncoming vehicles is difficult to assess. Often the duration of the overtaking maneuver is underestimated. If you take too long, dangerous situations for you and for others can arise. Before you start overtaking another vehicle, make sure that the opposite lane is clear and you can finish the overtaking maneuver quickly. Otherwise you wait.
-
----
-
 #### Question 1.1.06-104
 
 **Points:** 5 Points
@@ -2617,6 +1812,8 @@ Overtaking maneuvers are dangerous even on straight and open roads. This is espe
 **Licenses:** Basic material
 
 **When are you in danger when overtaking?**
+
+When the road user being overtaken …
 
 **Options:**
 - A. - suddenly accelerates
@@ -2692,6 +1889,8 @@ Before overtaking, make sure that you do not endanger other road users and oncom
 
 **Why can it be dangerous to overtake even on clearly visible, straight roads?**
 
+Because the …
+
 **Options:**
 - A. - oncoming traffic is travelling faster than first thought
 - B. - the overtaking distance is longer than first thought
@@ -2703,31 +1902,6 @@ Before overtaking, make sure that you do not endanger other road users and oncom
 
 **Explanation:**
 On a straight stretch of road, you may be able to see oncoming traffic from a distance, but often underestimate their speed. If an overtaking manoeuvre takes too long, dangerous situations can arise. If there is oncoming traffic, it is better to wait until the road is clear before overtaking.
-
----
-
-#### Question 1.1.06-113
-
-**Points:** 5 Points
-
-**Licenses:** Basic material
-
-**What should you do in this situation?**
-
-![Question Image](images/1_1_06-113.png)
-
-[Video: videos/1_1_06-113.mp4](videos/1_1_06-113.mp4)
-
-**Options:**
-- A. I remain behind the cyclist
-- B. I overtake the cyclist
-- C. I sound my horn, so that the cyclist makes way
-
-**Correct Answer(s):**
-- A. I remain behind the cyclist
-
-**Explanation:**
-You must not overtake the cyclist: you must not cross the continuous centre line under any circumstances, not even partially. Likewise, you must not use a horn here.
 
 ---
 
@@ -2756,30 +1930,6 @@ You just want to start overtaking the cyclist, when the blue car suddenly drives
 
 ---
 
-#### Question 1.1.06-121-M
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**What must you anticipate in this situation?**
-
-![Question Image](images/1_1_06-121-M.png)
-
-**Options:**
-- A. The cyclist will drive past to the left of the parked car
-- B. Oncoming traffic
-- C. The cyclist will dismount to allow me to pass
-
-**Correct Answer(s):**
-- A. The cyclist will drive past to the left of the parked car
-- B. Oncoming traffic
-
-**Explanation:**
-Your lane is blocked by a stopped vehicle. You must swerve into the oncoming lane to get around it. Pay particular attention to oncoming traffic. The cyclist in front of you will also go around the obstacle and may not indicate this by hand signals.
-
----
-
 #### Question 1.1.06-122
 
 **Points:** 4 Points
@@ -2805,30 +1955,6 @@ On snow-covered roads, the braking and stopping distance is longer and there is 
 
 ---
 
-#### Question 1.1.06-123
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**You want to overtake. What should you prepare yourself for?**
-
-![Question Image](images/1_1_06-123.png)
-
-**Options:**
-- A. The cyclist will come to a sudden stop right in front of me
-- B. The cyclist farther in front will swerve to the left
-- C. Oncoming traffic will appear suddenly
-
-**Correct Answer(s):**
-- A. The cyclist will come to a sudden stop right in front of me
-- B. The cyclist farther in front will swerve to the left
-
-**Explanation:**
-A cyclist might shake as one-handed driving and the heavy load on the rack make his bike unstable. If the front cyclist turns around, it will likely make him swing to the left and take up more space than usual. You should only drive past the cyclists with a safe distance of at least two meters.
-
----
-
 #### Question 1.1.06-124
 
 **Points:** 5 Points
@@ -2850,28 +1976,6 @@ To avoid danger, as a vehicle driver you must always keep a sufficient safety di
 
 ---
 
-#### Question 1.1.06-125
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**You want to overtake cyclists. What should be noted when selecting the distance between the cyclists and the car?**
-
-**Options:**
-- A. How the cyclists are acting
-- B. The speed of my vehicle
-- C. 1.0 m between the cyclist and the car is always sufficient
-
-**Correct Answer(s):**
-- A. How the cyclists are acting
-- B. The speed of my vehicle
-
-**Explanation:**
-If you want to overtake a cyclist, you must consider the following with regard to the lateral distance: The side distance must be at least 1.5 m, more if the cyclist's behaviour is conspicuous. The reasons for this are possible oscillating movements of the cyclist, but also the possible suction effect of your vehicle at higher speed. Honking as well as overtaking at a lower lateral distance are considered gross negligence.
-
----
-
 #### Question 1.1.06-127-M
 
 **Points:** 4 Points
@@ -2879,6 +1983,8 @@ If you want to overtake a cyclist, you must consider the following with regard t
 **Licenses:** Basic material
 
 **What is the right course of action?**
+
+I overtake the cyclist …
 
 ![Question Image](images/1_1_06-127-M.png)
 
@@ -2905,6 +2011,8 @@ The cyclist will overtake the lorry and pull out to do so. It is too dangerous t
 
 **In which situation is overtaking prohibited?**
 
+If I …
+
 **Options:**
 - A. - cannot complete the overtaking manoeuvre before the start of a no-overtaking section
 - B. - cannot complete the overtaking manoeuvre before a hill crest
@@ -2920,30 +2028,6 @@ Overtaking is prohibited here, because in these situations you greatly increase 
 
 ---
 
-#### Question 1.1.06-129-M
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**You want to overtake. What should you be prepared for now?**
-
-![Question Image](images/1_1_06-129-M.png)
-
-**Options:**
-- A. [The cyclist] directly in front of me, stops on the roadway
-- B. [The] [cyclist] in the distance pulls out to the left
-- C. [The blue car] overtakes me
-
-**Correct Answer(s):**
-- A. [The cyclist] directly in front of me, stops on the roadway
-- B. [The] [cyclist] in the distance pulls out to the left
-
-**Explanation:**
-The cyclist directly in front of you wants to cross onto the pedestrian path, in order to cross the kerb the cyclist will most likely stop first. The distant cyclist shows by his hand gesture that he wants to move into the left turn lane.
-
----
-
 #### Question 1.1.06-130
 
 **Points:** 5 Points
@@ -2951,6 +2035,8 @@ The cyclist directly in front of you wants to cross onto the pedestrian path, in
 **Licenses:** Basic material
 
 **Why can it be dangerous to overtake on an unobscured, straight road?**
+
+Because I …
 
 **Options:**
 - A. - estimate the distance away of an oncoming vehicle as being too great
@@ -3054,6 +2140,8 @@ The cyclist swings to the left and looks over his shoulder. He will probably tur
 
 **What must you be prepared for when a truck in front of you wishes to turn right into a narrow street?**
 
+The truck will …
+
 **Options:**
 - A. - reduce speed drastically
 - B. - swing out to the left before turning
@@ -3089,30 +2177,6 @@ By driving on a wide and well-developed road, you don't automatically have the r
 
 ---
 
-#### Question 1.1.07-005-B
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**What must you be prepared for?**
-
-![Question Image](images/1_1_07-005-B.png)
-
-**Options:**
-- A. The appearance of a vehicle from the right
-- B. A longer braking distance on account of the wet, leaf-covered road
-- C. A vehicle coming from the right will give way despite having priority
-
-**Correct Answer(s):**
-- A. The appearance of a vehicle from the right
-- B. A longer braking distance on account of the wet, leaf-covered road
-
-**Explanation:**
-The wet leaves on the road significantly increase the braking distance of your vehicle. Adjust your speed accordingly. Also keep in mind that due to the non-existent priority traffic signs, the "Left yields to right" rule applies. You would have to give priority to a vehicle coming from the right, even if the driver is slow and hesitant to approach the intersection due to the weather.
-
----
-
 #### Question 1.1.07-006-B
 
 **Points:** 3 Points
@@ -3137,28 +2201,6 @@ The wet leaves on the road result in a longer braking distance and a high risk o
 
 ---
 
-#### Question 1.1.07-008
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**You want to pull out of a row of parked vehicles into the stream of moving traffic. Behind you is a parked truck and trailer. How do you assess this situation?**
-
-**Options:**
-- A. Because of your restricted view, you cannot see approaching vehicles until they are very close
-- B. Because of their restricted view, vehicles approaching from behind cannot see your vehicle until very late
-- C. It is safe to pull out here because you are protected by the truck and trailer behind you
-
-**Correct Answer(s):**
-- A. Because of your restricted view, you cannot see approaching vehicles until they are very close
-- B. Because of their restricted view, vehicles approaching from behind cannot see your vehicle until very late
-
-**Explanation:**
-Because of the truck, you can hardly see the traffic behind you. It also obscures the view of the flowing traffic on your vehicle. You must therefore be particularly careful and slowly feel your way on the road. You may need to go back to avoid hazards.
-
----
-
 #### Question 1.1.07-009
 
 **Points:** 5 Points
@@ -3166,6 +2208,8 @@ Because of the truck, you can hardly see the traffic behind you. It also obscure
 **Licenses:** Basic material, GM classes
 
 **You are approaching a school. Children are leaving the school grounds. What must you reckon with?**
+
+That children …
 
 **Options:**
 - A. - rush onto the road without thinking
@@ -3211,6 +2255,8 @@ The use of the hazard warning lights is subject to strict rules. You may only sw
 **Licenses:** Basic material, GM classes
 
 **A big combine harvester in front of you wishes to turn right. What is correct?**
+
+The combine harvester …
 
 **Options:**
 - A. - will swing far out to the left when turning
@@ -3297,32 +2343,6 @@ The driver of the vehicle coming out of the exit cannot see the cross traffic. H
 
 ---
 
-#### Question 1.1.07-016
-
-**Points:** 5 Points
-
-**Licenses:** Basic material
-
-**Why do you have to wait before turning right?**
-
-![Question Image](images/1_1_07-016.png)
-
-[Video: videos/1_1_07-016.mp4](videos/1_1_07-016.mp4)
-
-**Options:**
-- A. - the pedestrian
-- B. - the cyclist
-- C. - the van
-
-**Correct Answer(s):**
-- A. - the pedestrian
-- B. - the cyclist
-
-**Explanation:**
-If you want to turn right, you will need to let all the vehicles drive past that meet you. This also applies to bicycles that go into the same direction as you. Likewise, you must give priority to pedestrians who want to cross the road in front of you.
-
----
-
 #### Question 1.1.07-017
 
 **Points:** 5 Points
@@ -3330,6 +2350,8 @@ If you want to turn right, you will need to let all the vehicles drive past that
 **Licenses:** Basic material
 
 **What should you anticipate in this situation?**
+
+The oncoming car will now …
 
 ![Question Image](images/1_1_07-017.png)
 
@@ -3397,56 +2419,6 @@ You can see that the cycle path ends immediately in front of you. The cyclist wo
 
 ---
 
-#### Question 1.1.07-021
-
-**Points:** 5 Points
-
-**Licenses:** Basic material
-
-**What must you watch out for when turning right here?**
-
-![Question Image](images/1_1_07-021.png)
-
-[Video: videos/1_1_07-021.mp4](videos/1_1_07-021.mp4)
-
-**Options:**
-- A. For the cyclist
-- B. For oncoming traffic
-- C. For the motorbike
-
-**Correct Answer(s):**
-- A. For the cyclist
-
-**Explanation:**
-Before you can turn right, you have to let the cyclist on the bike path to your right pass by. Cyclists have priority when they drive in your direction. Cyclists in oncoming traffic have no priority. Nevertheless, watch out for them to avoid danger.
-
----
-
-#### Question 1.1.07-022
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What should you do?**
-
-![Question Image](images/1_1_07-022.png)
-
-[Video: videos/1_1_07-022.mp4](videos/1_1_07-022.mp4)
-
-**Options:**
-- A. I stop
-- B. I drive carefully past to the right of the truck
-- C. I move into the middle lane now
-
-**Correct Answer(s):**
-- A. I stop
-
-**Explanation:**
-Since there is a car in the blind spot to the left of you and on the other side a truck wants to turn right into the construction site, you should stop. Do not drive on the middle lane. Wait for the truck to clear the road. Then you can continue.
-
----
-
 #### Question 1.1.07-023
 
 **Points:** 3 Points
@@ -3454,6 +2426,8 @@ Since there is a car in the blind spot to the left of you and on the other side 
 **Licenses:** Basic material, GM classes
 
 **What should you note about electric bicycles (e-bikes) participating in road traffic?**
+
+E-bikes can …
 
 **Options:**
 - A. - be deceptively fast
@@ -3540,28 +2514,6 @@ Due to the height of the crest, it is not possible to see what is behind it. Exp
 
 ---
 
-#### Question 1.1.07-105-B
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**What do you do?**
-
-![Question Image](images/1_1_07-105-B.png)
-
-**Options:**
-- A. Brake and move to the right
-- B. Proceed without taking action so that the truck is forced to pull back over to the right
-
-**Correct Answer(s):**
-- A. Brake and move to the right
-
-**Explanation:**
-When a truck overtakes a cyclist crossing the continuous line, you must never try to push the truck back onto its lane. Brake instead and go far enough to the right.
-
----
-
 #### Question 1.1.07-107-B
 
 **Points:** 3 Points
@@ -3586,51 +2538,6 @@ In the area of ​​a construction site you have to drive carefully and reduce 
 
 ---
 
-#### Question 1.1.07-109-B
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What must you be prepared for in this situation?**
-
-![Question Image](images/1_1_07-109-B.png)
-
-**Options:**
-- A. - braking distance will be longer
-- B. - bus moves off immediately
-- C. - bus driver allows you to pass
-
-**Correct Answer(s):**
-- A. - braking distance will be longer
-- B. - bus moves off immediately
-
-**Explanation:**
-Due to the weather and the slush you have to expect a slippery road surface and a longer braking distance. The bus has priority over you and shows you by indicating that he wants to start driving. Carefully reduce the speed to allow it to veer. Under no circumstances may you overtake him.
-
----
-
-#### Question 1.1.07-111
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**You are waiting at a traffic light and want to turn right. What should you remember?**
-
-**Options:**
-- A. - make sure there is no road user beside you on the right intending to go straight on
-- B. - simply glance in the mirror to check that there is no cyclist behind you
-- C. - concentrate fully on the turning manoeuvre because any cyclist has to wait anyway
-
-**Correct Answer(s):**
-- A. - make sure there is no road user beside you on the right intending to go straight on
-
-**Explanation:**
-If other road users are next to you, you must give priority to them if you wish to drive straight ahead. So, also pay attention to people on bike and pedestrian paths. It is not enough to just keep track of the road through the rear-view mirror. In addition, you have to control your surroundings with a look back over your shoulder to be able to perceive those road users who are hidden in the blind spot of the mirror.
-
----
-
 #### Question 1.1.07-113
 
 **Points:** 3 Points
@@ -3650,28 +2557,6 @@ If other road users are next to you, you must give priority to them if you wish 
 
 **Explanation:**
 When roads are newly constructed in forested areas, they often pass through the natural habitat of various wild animals. Therefore, it is possible that their habitual paths cross your roadway. For this reason, you must expect wildlife crossings and obstacles due to frequent wildlife accidents on forest roads.
-
----
-
-#### Question 1.1.07-114
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**Several deer run across the road in front of your vehicle. What must you reckon with?**
-
-**Options:**
-- A. There could be stragglers following the herd
-- B. The herd may come back and cross the road again
-- C. There is no reason to expect any more animals
-
-**Correct Answer(s):**
-- A. There could be stragglers following the herd
-- B. The herd may come back and cross the road again
-
-**Explanation:**
-If several deer flee across the road in front of your vehicle, you have to expect the following: several animals could follow. The entire herd could also turn in the opposite direction and switch to the other side of the roadway again.
 
 ---
 
@@ -3809,29 +2694,6 @@ When passing through a tunnel, the following factors may interfere with your att
 
 ---
 
-#### Question 1.1.07-123
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**What must you observe particularly when driving through a tunnel?**
-
-**Options:**
-- A. You may be distracted by very loud noise
-- B. Signs for safety installations such as emergency exits and emergency telephones
-- C. You may be distracted by light effects
-
-**Correct Answer(s):**
-- A. You may be distracted by very loud noise
-- B. Signs for safety installations such as emergency exits and emergency telephones
-- C. You may be distracted by light effects
-
-**Explanation:**
-Driving noises in a tunnel are considerably louder due to the reverberation of the tunnel walls. You can also hear the noise of the ventilation system. This has an irritating effect on you as a driver. Your eyes first have to get used to the different visibility conditions. The increased light reflections from oncoming traffic make things more difficult. The emergency signage is also distracting.
-
----
-
 #### Question 1.1.07-125
 
 **Points:** 4 Points
@@ -3852,32 +2714,6 @@ Driving noises in a tunnel are considerably louder due to the reverberation of t
 
 **Explanation:**
 The following rules of conduct are mandatory in all tunnels: on the entire route no U-turns are allowed. Regardless of the lighting situation, the dim light must always be switched on. The instructions of the tunnel staff must always be followed. Personal protection antecedes the protection of vehicles and their security.
-
----
-
-#### Question 1.1.07-132
-
-**Points:** 5 Points
-
-**Licenses:** Basic material
-
-**Why are you required to stop here?**
-
-![Question Image](images/1_1_07-132.png)
-
-[Video: videos/1_1_07-132.mp4](videos/1_1_07-132.mp4)
-
-**Options:**
-- A. - the van
-- B. - the pedestrian
-- C. - the cyclist
-
-**Correct Answer(s):**
-- A. - the van
-- B. - the pedestrian
-
-**Explanation:**
-You want to turn left. A van approaching from the opposite lane also wants to turn into this road. The vehicle has priority. Likewise, you must pay attention to pedestrians who want to cross this street.
 
 ---
 
@@ -3980,28 +2816,6 @@ Car drivers often underestimate the speed of approaching motorcyclists; the same
 
 ---
 
-#### Question 1.1.07-140
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**You are driving quickly along a main road and some distance ahead you see a deer close to the carriageway. What should you do?**
-
-**Options:**
-- A. - reduce speed
-- B. - be ready to brake
-- C. - perform an emergency braking manoeuvre
-
-**Correct Answer(s):**
-- A. - reduce speed
-- B. - be ready to brake
-
-**Explanation:**
-If the deer is not yet on the road, you should under no circumstances perform emergency braking. This would unnecessarily endanger other road users and force them to unpredictable reactions. Nevertheless, you should reduce the speed of your vehicle and keep it ready to brake: the animal could run without warning on the road.
-
----
-
 #### Question 1.1.07-141
 
 **Points:** 4 Points
@@ -4068,29 +2882,6 @@ If there is a tunnel on your route, you should know the appropriate traffic sign
 
 ---
 
-#### Question 1.1.07-144
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**While driving through a tunnel, you notice a fire in your vehicle. You are not able to exit the tunnel. What should you do?**
-
-**Options:**
-- A. - turn on the hazard warning system
-- B. - switch off the engine
-- C. - leave the key in the ignition
-
-**Correct Answer(s):**
-- A. - turn on the hazard warning system
-- B. - switch off the engine
-- C. - leave the key in the ignition
-
-**Explanation:**
-If a fire in your vehicle prevents you from leaving a tunnel: Park the vehicle unlocked with the engine switched off and the ignition key remaining in the lock. Alarm the tunnel monitoring center. Take the next escape route on foot.
-
----
-
 #### Question 1.1.07-145
 
 **Points:** 4 Points
@@ -4120,6 +2911,8 @@ If you have to park your vehicle in a tunnel due to a fire, you should: stop the
 **Licenses:** Basic material
 
 **What should you anticipate?**
+
+That the truck in front of me …
 
 ![Question Image](images/1_1_07-146.png)
 
@@ -4212,57 +3005,6 @@ The cyclist must be given priority because she is on the right-of-way. Wait unti
 
 **Explanation:**
 The traffic on the main road is jammed. The red car drives around the parked vehicles to turn left. You have to wait and let this car pass as it has priority.
-
----
-
-#### Question 1.1.07-150
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What is the right course of action now?**
-
-![Question Image](images/1_1_07-150.png)
-
-[Video: videos/1_1_07-150.mp4](videos/1_1_07-150.mp4)
-
-**Options:**
-- A. I keep a tight hold of the steering wheel and keep it pointed straight ahead
-- B. I swerve to the left
-- C. I swerve to the right
-
-**Correct Answer(s):**
-- A. I keep a tight hold of the steering wheel and keep it pointed straight ahead
-
-**Explanation:**
-When an animal walks on the road from the right, an evasive maneuver is a natural reflex. However, this can have far more fatal consequences than keeping the track. An evasive maneuver to the right may lead into the roadside ditch, one to the left may lead to a collision with oncoming traffic. It's safest to continue straight ahead.
-
----
-
-#### Question 1.1.07-151
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What should you do now?**
-
-![Question Image](images/1_1_07-151.png)
-
-[Video: videos/1_1_07-151.mp4](videos/1_1_07-151.mp4)
-
-**Options:**
-- A. I perform an emergency braking manoeuvre
-- B. I sound my horn
-- C. I swerve to the left
-
-**Correct Answer(s):**
-- A. I perform an emergency braking manoeuvre
-- B. I sound my horn
-
-**Explanation:**
-You can see that the animal is about to run on the road. Horns may help stop it. In addition, you should initiate emergency braking to reduce a potential collision. Do not dodge! This rather leads to accidents with personal injury than a collision with an animal.
 
 ---
 
@@ -4425,6 +3167,8 @@ Please be prepared for people behind the bus to enter the lane and for the bus t
 
 **What kind of behaviour must you anticipate from cyclists?**
 
+Cyclists use …
+
 **Options:**
 - A. - one-way roads in both directions
 - B. - the wrong side of cycle paths
@@ -4525,6 +3269,8 @@ The electric scooter does not have right of way, so to avoid an accident you sho
 **Licenses:** Basic material
 
 **I want to re-join the road. What is the correct assessment of this situation?**
+
+When they approach me from the rear …
 
 ![Question Image](images/1_1_07-162-M.png)
 
@@ -4648,6 +3394,8 @@ Since the obstacle is on your side, you must wait in this case. In addition, the
 **Licenses:** Basic material
 
 **You are driving through a tunnel. What special aspect applies here?**
+
+In tunnels …
 
 **Options:**
 - A. - I can be distracted by loud vehicle noise
@@ -4889,31 +3637,6 @@ In this situation you have to brake to avoid a collision with the overtaking car
 
 ---
 
-#### Question 1.1.07-201-M
-
-**Points:** 4 Points
-
-**Licenses:** GM classes
-
-**What is the right course of action in this situation?**
-
-![Question Image](images/1_1_07-201-M.png)
-
-[Video: videos/1_1_07-201-M.mp4](videos/1_1_07-201-M.mp4)
-
-**Options:**
-- A. I brake very sharply
-- B. I sound my horn and continue driving
-- C. I steer to the right
-
-**Correct Answer(s):**
-- A. I brake very sharply
-
-**Explanation:**
-The cyclist from the left does not seem to slow down, so brake sharply.
-
----
-
 #### Question 1.1.07-202-M
 
 **Points:** 4 Points
@@ -5071,50 +3794,6 @@ The cyclist is obviously crossing the road without paying attention to the traff
 ### 1.1.09 Chapter Alcohol Drugs Medication
 
 
-#### Question 1.1.09-001
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**A motorist has had too much alcohol to drink and therefore must not drive. How is it not possible for him to recover his ability to drive in a short time?**
-
-**Options:**
-- A. - sleeping for half an hour
-- B. - drinking two cups of strong coffee
-- C. - going for a walk for half an hour
-
-**Correct Answer(s):**
-- A. - sleeping for half an hour
-- B. - drinking two cups of strong coffee
-- C. - going for a walk for half an hour
-
-**Explanation:**
-After heavy consumption of alcohol, there's no quick way to restore your ability to drive. Neither sleeping nor walking is enough. The alcohol concentration in the blood also does not change by drinking strong coffee. The body breaks down only about 0.1 permille alcohol per hour.
-
----
-
-#### Question 1.1.09-003
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**Which substances can impair fitness to drive in a similar way to alcohol?**
-
-**Options:**
-- A. Certain medicines and intoxicants
-- B. A cup of coffee
-- C. A cup of tea
-
-**Correct Answer(s):**
-- A. Certain medicines and intoxicants
-
-**Explanation:**
-Drugs, in particular, change perceptions and impair the ability to respond quickly and appropriately. Because of this, drug use of any kind make you unfit to drive. Even some medicines can impair your driving abilities. If you are prescribed medication by the doctor, pay attention to the instructions in the instruction leaflet.
-
----
-
 #### Question 1.1.09-004
 
 **Points:** 4 Points
@@ -5159,29 +3838,6 @@ The rule of thumb is: 0.1 permille is being broken down per hour. After 10 hours
 
 ---
 
-#### Question 1.1.09-007
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What can increase the intoxicating effect of alcohol?**
-
-**Options:**
-- A. Sleeping pills, pain killers or sedatives
-- B. Drinking on an "empty" stomach
-- C. Downing alcoholic drinks in one
-
-**Correct Answer(s):**
-- A. Sleeping pills, pain killers or sedatives
-- B. Drinking on an "empty" stomach
-- C. Downing alcoholic drinks in one
-
-**Explanation:**
-The effect of alcohol is enhanced by medication. Especially large amounts of alcohol in combination with sleeping pills, painkillers or tranquilizers can be life-threatening. If you drink alcohol on an empty stomach or consume a large amount of alcohol in a short period of time, the alcohol enters your blood immediately: you are suddenly dead drunk.
-
----
-
 #### Question 1.1.09-008
 
 **Points:** 4 Points
@@ -5202,72 +3858,6 @@ The effect of alcohol is enhanced by medication. Especially large amounts of alc
 
 **Explanation:**
 Even small amounts of alcohol affect your central nervous system and worsen your perception: your hearing and vision, your ability to react and perform, your sense of balance. Your willingness to take risks increases, dangers are no longer recognized by you. You think you are roadworthy, even if that is not true.
-
----
-
-#### Question 1.1.09-009
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What effects can drugs have?**
-
-**Options:**
-- A. Intoxication
-- B. Dependence, addiction
-- C. Prolonged improvement in physical and mental capabilities
-
-**Correct Answer(s):**
-- A. Intoxication
-- B. Dependence, addiction
-
-**Explanation:**
-Drug substances affect the central nervous system and distort sensory perception. Although you will feel more efficient under the influence of drugs, your real performance will be reduced and makes you unable to drive. Compared to other intoxicants, drugs are more addictive.
-
----
-
-#### Question 1.1.09-010
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**Which drugs can make a person temporarily unfit to drive even when consumed on a single occasion?**
-
-**Options:**
-- A. Hashish, marijuana
-- B. Heroin, cocaine, amphetamines
-- C. LSD
-
-**Correct Answer(s):**
-- A. Hashish, marijuana
-- B. Heroin, cocaine, amphetamines
-- C. LSD
-
-**Explanation:**
-The use of drugs even in small quantities leads to temporary inability to drive. Unlike alcohol, there are no limits for drugs. Driving under the influence of drugs can mean the loss of your driver's license.
-
----
-
-#### Question 1.1.09-014
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**When is a drug-dependent person fit to drive a motor vehicle again?**
-
-**Options:**
-- A. After he/she can be shown to have stopped taking drugs for at least one year and is not likely to have a relapse
-- B. If he/she has not taken drugs for one month
-- C. If he/she has not taken drugs for six months
-
-**Correct Answer(s):**
-- A. After he/she can be shown to have stopped taking drugs for at least one year and is not likely to have a relapse
-
-**Explanation:**
-Anyone who was caught driving under the influence of drugs had to hand in his driver's license. If he is a drug addict, the person must live drug-free for a full year before he can get back his driving license. Proof of this is given by the Appraisal Body (Ger. Begutachterstelle für Fahreignung (BfF)) in form of a report.
 
 ---
 
@@ -5425,28 +4015,6 @@ Even small amounts of alcohol have a negative effect on vision, responsiveness a
 
 ---
 
-#### Question 1.1.09-025
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**How can the consumption of cannabis products affect driving performance?**
-
-**Options:**
-- A. The awareness of other traffic decreases
-- B. Concentration on driving decreases
-- C. The glare sensitivity decreases
-
-**Correct Answer(s):**
-- A. The awareness of other traffic decreases
-- B. Concentration on driving decreases
-
-**Explanation:**
-The consumption of cannabis products is counterproductive to the ability to drive. Regardless of individually different manner of reactions and behaviors after consumption, the ability to focus on traffic generally decreases while the sensitivity to glare increases.
-
----
-
 #### Question 1.1.09-026
 
 **Points:** 4 Points
@@ -5454,6 +4022,8 @@ The consumption of cannabis products is counterproductive to the ability to driv
 **Licenses:** Basic material, GM classes
 
 **Why is consuming drugs even just once, dangerous for driving on public roads?**
+
+Because it …
 
 **Options:**
 - A. - can result in my unfitness to drive
@@ -5682,28 +4252,6 @@ Dizziness, nausea and fever affect your concentration and your ability to drive,
 ### 1.2.01 Chapter Basic Rules About Behaviour In Road Traffic
 
 
-#### Question 1.2.01-001
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**Participation in road traffic requires caution at all times and consideration towards other road users. What does this mean for you?**
-
-**Options:**
-- A. - reckon with improper conduct on the part of others
-- B. - drive with foresight
-- C. - insist on your right of priority at all times
-
-**Correct Answer(s):**
-- A. - reckon with improper conduct on the part of others
-- B. - drive with foresight
-
-**Explanation:**
-Always count on the mistakes of others as well as your own. Stick to an anticipatory driving style at all times and do not insist on your right of way in any case. This would violate the principles of traffic regulations and endanger other road users.
-
----
-
 #### Question 1.2.01-003
 
 **Points:** 4 Points
@@ -5806,6 +4354,8 @@ Slow-moving vehicles such as tractors, mopeds must use the hard shoulder. Other 
 
 **What should you do in this situation?**
 
+I move …
+
 ![Question Image](images/1_2_02-107.png)
 
 [Video: videos/1_2_02-107.mp4](videos/1_2_02-107.mp4)
@@ -5831,6 +4381,8 @@ In a street where vehicles park on both sides, the range of movement is limited.
 
 **A horse-drawn carriage is coming towards you. What should you do?**
 
+I should …
+
 **Options:**
 - A. - Avoid making noise
 - B. - drive as far to the right as possible
@@ -5852,6 +4404,8 @@ Drive as far to the right as possible when you encounter a horse-drawn carriage.
 **Licenses:** Basic material, GM classes
 
 **What is correct in this situation?**
+
+At the next junction …
 
 ![Question Image](images/1_2_02-109.png)
 
@@ -5875,6 +4429,8 @@ At the traffic sign "Intersection or junction with right-of-way", you must follo
 **Licenses:** Basic material, GM classes
 
 **What do you have to watch out for, when crossing a priority road?**
+
+I watch out for …
 
 **Options:**
 - A. - the width of the priority road
@@ -5916,6 +4472,8 @@ According to the German Road Traffic Regulations (Straßenverkehrsordnung - StVO
 **Licenses:** GM classes
 
 **You are driving in a built-up area on a cycle path on which mopeds are permitted. What should you anticipate?**
+
+I should anticipate that …
 
 **Options:**
 - A. - the doors of parked vehicles will be suddenly opened
@@ -5965,6 +4523,8 @@ The braking distance of a vehicle is extended: 1. on a steep hill, 2. on a wet o
 **Licenses:** Basic material, GM classes
 
 **What does the braking distance depend on?**
+
+The condition of the …
 
 **Options:**
 - A. - tyres
@@ -6112,6 +4672,8 @@ If you double your speed to 60 km/h, the braking distance will quadruple. Just p
 
 **You are driving on a wide road on which oncoming traffic can pass by you, unobstructed. Within what distance must you be able to stop in any event?**
 
+Within …
+
 **Options:**
 - A. - the distance readily visible to me
 - B. - half the distance readily visible to me
@@ -6174,31 +4736,6 @@ The distance to the vehicle in front depends on the speed as well as the visibil
 
 **Explanation:**
 If a driver in front of you suddenly intervenes and reduces the safety distance between him and your vehicle, you must brake until the distance is guaranteed again.
-
----
-
-#### Question 1.2.04-103
-
-**Points:** 5 Points
-
-**Licenses:** Basic material
-
-**What is the right course of action?**
-
-![Question Image](images/1_2_04-103.png)
-
-[Video: videos/1_2_04-103.mp4](videos/1_2_04-103.mp4)
-
-**Options:**
-- A. I reduce my speed
-- B. I maintain my speed
-- C. I accelerate
-
-**Correct Answer(s):**
-- A. I reduce my speed
-
-**Explanation:**
-If you are overtaken by a car, you must not increase your pace. On the contrary, you should slow down to let the overtaking car recoil as fast as possible.
 
 ---
 
@@ -6479,28 +5016,6 @@ Whenever you want to make a lane change or turn, you need to indicate. This also
 
 ---
 
-#### Question 1.2.05-115
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**Where is it forbidden to overtake?**
-
-**Options:**
-- A. At pedestrian crossings
-- B. At points in the road where visibility is poor
-- C. At special bus lanes
-
-**Correct Answer(s):**
-- A. At pedestrian crossings
-- B. At points in the road where visibility is poor
-
-**Explanation:**
-When overtaking, you must exclude dangerous situations for other road users. It is generally forbidden to overtake on pedestrian crossings and on roads that are difficult to observe. You might see oncoming vehicles too late. You may overtake the bus on the bus lane.
-
----
-
 #### Question 1.2.05-116
 
 **Points:** 4 Points
@@ -6508,6 +5023,8 @@ When overtaking, you must exclude dangerous situations for other road users. It 
 **Licenses:** Basic material, GM classes
 
 **You are driving a slow-moving vehicle on a main road. How can you facilitate faster-moving vehicles in overtaking?**
+
+By moving …
 
 **Options:**
 - A. - onto the hard shoulder
@@ -6521,28 +5038,6 @@ When overtaking, you must exclude dangerous situations for other road users. It 
 
 **Explanation:**
 To allow faster vehicles to overtake you on a country road, you can dodge on a suitable side stripe, a lay by or in a rest stop. It is also possible to slow down or even stop at a suitable location.
-
----
-
-#### Question 1.2.05-117
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**When overtaking, what do you have to observe regarding spacing?**
-
-**Options:**
-- A. Maintain an adequate space to the side, particularly between the vehicle and persons
-- B. To maintain an adequate space to the side between the vehicle and other road users
-- C. To maintain a greater side spacing towards multi-lane vehicles than towards single-lane vehicles
-
-**Correct Answer(s):**
-- A. Maintain an adequate space to the side, particularly between the vehicle and persons
-- B. To maintain an adequate space to the side between the vehicle and other road users
-
-**Explanation:**
-When overtaking, you must ensure that you have sufficient lateral distance to other road users: at least 1 meter to cars, trucks, buses, trams. For pedestrians and cyclists, the minimum distance is 1.5 meters. When we go back into lane you must not cut in on the driver you just overtook. (Check: Is he visible in the rearview mirror?)
 
 ---
 
@@ -6577,6 +5072,8 @@ When a horse-drawn carriage wants to change its driving direction, it can be rec
 
 **You want to overtake a horse-drawn carriage on a rural road. What should you do?**
 
+I overtake with …
+
 **Options:**
 - A. - as little noise as possible
 - B. - the most space to the side as possible
@@ -6588,50 +5085,6 @@ When a horse-drawn carriage wants to change its driving direction, it can be rec
 
 **Explanation:**
 Drive past the horses at an appropriate speed and with as much distance as possible. The animals may be frightened by sudden and loud noises such as a car horn or high engine speed, and may bolt. Therefore, avoid noise and proximity.
-
----
-
-#### Question 1.2.05-121
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**You want to overtake a horse-drawn carriage on a rural road. What should you do?**
-
-**Options:**
-- A. I maintain the most space to the side possible
-- B. I pay attention to the driver's hand signals
-- C. I overtake with a high engine speed
-
-**Correct Answer(s):**
-- A. I maintain the most space to the side possible
-- B. I pay attention to the driver's hand signals
-
-**Explanation:**
-If you want to overtake a horse-drawn carriage on a country road, you must do the following: Avoid unnecessary noise such as honking or driving at high engine speeds so as not to scare the horses. Pay attention to the hand gestures of the coachman, as he can assess the behavior of his horses. Keep a safe distance.
-
----
-
-#### Question 1.2.05-122
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**You are driving a slow-moving vehicle on a rural road. A line of vehicles is forming behind you. What should you do?**
-
-**Options:**
-- A. I allow the vehicles behind me to overtake
-- B. I come to a stop at a suitable place, if this is the only way the vehicles behind me can overtake
-- C. I switch on my hazard lights and drive as far to the right as possible
-
-**Correct Answer(s):**
-- A. I allow the vehicles behind me to overtake
-- B. I come to a stop at a suitable place, if this is the only way the vehicles behind me can overtake
-
-**Explanation:**
-A long queue behind a slow-moving vehicle leads to dangerous overtaking maneuvers. To make overtaking easier for the vehicles jamming behind you, reduce your speed. If the queue still does not disappear, you may need to stop on a side strip. This does not apply to highways! You must not use the hazard lights.
 
 ---
 
@@ -6664,6 +5117,8 @@ When overtaking a carriage, you must pay attention to hand signals from the coac
 **Licenses:** Basic material
 
 **What amount of side clearance must you maintain when overtaking pedestrians and cyclists?**
+
+I must …
 
 **Options:**
 - A. - maintain a minimum side clearance of 1.5 m within a built-up area
@@ -6753,79 +5208,6 @@ If you want to drive past a parked car or a barrier on your side of the street, 
 
 ---
 
-#### Question 1.2.06-002-B
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**Who must wait?**
-
-![Question Image](images/1_2_06-002-B.png)
-
-**Options:**
-- A. I must wait
-- B. The oncoming vehicle must wait
-
-**Correct Answer(s):**
-- A. I must wait
-
-**Explanation:**
-If you want to drive past a parked car or a barrier on the left side of the road, you must give priority to vehicles that meet you.
-
----
-
-#### Question 1.2.06-004
-
-**Points:** 5 Points
-
-**Licenses:** Basic material
-
-**Why should you drive especially slowly here?**
-
-![Question Image](images/1_2_06-004.png)
-
-[Video: videos/1_2_06-004.mp4](videos/1_2_06-004.mp4)
-
-**Options:**
-- A. - the truck is narrowing the lane
-- B. - people are proceeding onto the road
-- C. - I am approaching a traffic light junction
-
-**Correct Answer(s):**
-- A. - the truck is narrowing the lane
-- B. - people are proceeding onto the road
-
-**Explanation:**
-In front of you, a standing truck narrows the road. The view of traffic is limited. In front of the truck, pedestrians cross the street, which you may perceive too late, as their view is also blocked. Therefore, avoid the obstacle very slowly and carefully.
-
----
-
-#### Question 1.2.06-005
-
-**Points:** 5 Points
-
-**Licenses:** Basic material
-
-**What is the right course of action?**
-
-![Question Image](images/1_2_06-005.png)
-
-[Video: videos/1_2_06-005.mp4](videos/1_2_06-005.mp4)
-
-**Options:**
-- A. Wait, because otherwise there would not be enough space between the cyclist and the car
-- B. Continue driving at a moderate speed, because there is very little space between the cyclist and the car
-- C. Continue driving as before, because there is sufficient space between the cyclist and the car
-
-**Correct Answer(s):**
-- A. Wait, because otherwise there would not be enough space between the cyclist and the car
-
-**Explanation:**
-You want to drive around the vehicles parked on the right side of the road. But that is only possible when the oncoming cyclist has passed you by. Otherwise you would not be able to maintain the necessary lateral distance and therefore have to wait.
-
----
-
 #### Question 1.2.06-006
 
 **Points:** 5 Points
@@ -6833,6 +5215,8 @@ You want to drive around the vehicles parked on the right side of the road. But 
 **Licenses:** Basic material
 
 **What should you do now?**
+
+I continue driving, …
 
 ![Question Image](images/1_2_06-006.png)
 
@@ -6899,49 +5283,6 @@ Turn the turn signal on and make sure that you do not endanger other road users 
 
 ---
 
-#### Question 1.2.07-103
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**On a road with several lanes in one direction, one of the lanes ends ahead. You are driving on the lane which is coming to an end. What should you do?**
-
-**Options:**
-- A. Only move over just before the road starts to narrow by following the zipper feed-in method
-- B. Move into the through lane immediately after you see the first sign indicating that the road will narrow
-- C. Always be the first to move over into the through lane
-
-**Correct Answer(s):**
-- A. Only move over just before the road starts to narrow by following the zipper feed-in method
-
-**Explanation:**
-If there is an obstacle on a road or if a multi-lane road narrows, then zip merging applies to all vehicles traveling in the same direction. Drive to the end of your lane. Do not change lanes earlier to prevent tailback. Wait here until a vehicle on the adjacent lane lets you enter.
-
----
-
-#### Question 1.2.07-104
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**What do you do in a tunnel with oncoming traffic?**
-
-**Options:**
-- A. Do not drive over the lane boundary markings
-- B. Do not make a U-turn
-- C. Drive over the lane boundary markings when overtaking
-
-**Correct Answer(s):**
-- A. Do not drive over the lane boundary markings
-- B. Do not make a U-turn
-
-**Explanation:**
-In a tunnel with oncoming traffic, you must behave as follows: Orient yourself on the right side of the road and avoid looking directly into the light of oncoming traffic. You must not drive over or turn on the road edge marking. If necessary, increase the safety distance, drive anticipatory and pay attention to restriction on overtaking.
-
----
-
 #### Question 1.2.07-105-M
 
 **Points:** 4 Points
@@ -6968,28 +5309,6 @@ You drive as close as possible to the barrier and only change to the right-hand 
 
 ---
 
-#### Question 1.2.07-112
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**In what situations is the alternate merging procedure to be used?**
-
-**Options:**
-- A. When lanes come to an end
-- B. If lanes are not continuously free to traffic due to an obstacle
-- C. Where merging lanes join
-
-**Correct Answer(s):**
-- A. When lanes come to an end
-- B. If lanes are not continuously free to traffic due to an obstacle
-
-**Explanation:**
-If the road narrows or if there is an obstacle on it so that a lane ends, zipper merging applies. It does not apply to acceleration lanes of slip roads. Here you have to wait.
-
----
-
 #### Question 1.2.07-113
 
 **Points:** 3 Points
@@ -6997,6 +5316,8 @@ If the road narrows or if there is an obstacle on it so that a lane ends, zipper
 **Licenses:** Basic material
 
 **A lane terminates on a road with several lanes heading in the same direction. What should you do when driving on the through-lane?**
+
+I have to …
 
 **Options:**
 - A. - allow traffic on the terminating lane to merge in accordance with the alternate merging procedure
@@ -7008,30 +5329,6 @@ If the road narrows or if there is an obstacle on it so that a lane ends, zipper
 
 **Explanation:**
 You must allow the driver, who is prevented from continuing to drive on the terminating lane, to safely change to the adjacent lane. It is mandatory that the vehicles of the ending lane and the vehicles on the continuous lane alternately merge into the lane immediately before the beginning of the lane narrowing. This is called zipper merging.
-
----
-
-#### Question 1.2.07-115
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**You want to continue driving straight ahead. What should you do?**
-
-![Question Image](images/1_2_07-115.png)
-
-[Video: videos/1_2_07-115.mp4](videos/1_2_07-115.mp4)
-
-**Options:**
-- A. I change lanes just before the narrowing of the road
-- B. I move into the right-hand lane now
-
-**Correct Answer(s):**
-- A. I change lanes just before the narrowing of the road
-
-**Explanation:**
-If a lane ends, vehicles should only merge into the lane right before the beginning of the constriction. This should be done alternately: Each vehicle from the continuing lane lets a vehicle from the ending lane go into the lane. This is called zipper merging. Practically, vehicles often go into the lane themselves too early out of fear of not being let in, thus narrowing the lane earlier than necessary.
 
 ---
 
@@ -7062,112 +5359,6 @@ You would have to switch to the right lane, that is blocked by the waiting vehic
 
 ### 1.2.09 Chapter Turning Turning And Reversing
 
-
-#### Question 1.2.09-006
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**You want to turn left. When must you check for traffic behind?**
-
-**Options:**
-- A. Before getting into lane and again immediately before turning
-- B. Only once before turning
-
-**Correct Answer(s):**
-- A. Before getting into lane and again immediately before turning
-
-**Explanation:**
-If you want to turn left, you must indicate this in a first step by pressing the direction-indictor control in order to make it clear for the follow-up traffic. Both before merge into the lane and immediately before the turn, you should make sure that the follow-up traffic has registered your intention by looking into the rearview mirror and looking over the shoulder.
-
----
-
-#### Question 1.2.09-009
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**Two vehicles are approaching each other. Both want to turn left. What must they do as a rule?**
-
-**Options:**
-- A. They turn in front of each other
-- B. They pass each other in a wide arc and turn behind each other
-
-**Correct Answer(s):**
-- A. They turn in front of each other
-
-**Explanation:**
-Oncoming vehicles, each of which want to turn left from their direction of travel, have to turn in front of each other. This traffic situation is called tangent turns. This is the required rule. There are exceptional situations at narrow intersections or intersections with safety islands, which allow a turn in a wider arc.
-
----
-
-#### Question 1.2.09-010
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**Two vehicles are approaching each other. Both want to turn left. In which cases are you not allowed to turn left in front of each other?**
-
-**Options:**
-- A. When you notice that the approaching vehicle wanting to turn left wishes to turn behind your vehicle
-- B. When this is forbidden by lane markings
-- C. When the approaching vehicle wanting to turn left stops just before the middle of the crossroads
-
-**Correct Answer(s):**
-- A. When you notice that the approaching vehicle wanting to turn left wishes to turn behind your vehicle
-- B. When this is forbidden by lane markings
-
-**Explanation:**
-As a rule, you have to turn left before the oncoming vehicle (tangent turning). However, drive in a wide arc behind the other vehicle if this is prescribed by lane markings on the lane. If the driving style of the other vehicle driver indicates that he wants to turn behind you, you also have to do without a turn in front of each other.
-
----
-
-#### Question 1.2.09-012-M
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**What is the right course of action?**
-
-![Question Image](images/1_2_09-012-M.png)
-
-**Options:**
-- A. I have to allow [the yellow vehicle] to pass through
-- B. I may make the turn before the [yellow vehicle]
-
-**Correct Answer(s):**
-- A. I have to allow [the yellow vehicle] to pass through
-
-**Explanation:**
-If you want to turn left, you have to give the oncoming vehicles right of way. The oncoming vehicles have right of way, even cyclists.
-
----
-
-#### Question 1.2.09-013-M
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What driving line should you maintain up to the left turn?**
-
-![Question Image](images/1_2_09-013-M.png)
-
-**Options:**
-- A. The right
-- B. The left
-
-**Correct Answer(s):**
-- A. The right
-
-**Explanation:**
-Left-turning drivers get themselves up to the middle of the roadway. The vehicle must not protrude into the lane of oncoming traffic and thereby hinder the flow of traffic. In one-way streets driving on the left lane side is allowed.
-
----
 
 #### Question 1.2.09-016
 
@@ -7220,6 +5411,8 @@ Always turn in front of each other. If the traffic situation or the design of th
 **Licenses:** Basic material, GM classes
 
 **Two vehicles approach one another at an intersection. Both vehicles want to turn left. What must both drivers do in the normal case?**
+
+They must …
 
 **Options:**
 - A. - turn in front of one another
@@ -7385,6 +5578,8 @@ Only the yellow car merged into the lane correctly. He passed right, as it says 
 
 **After turning left, you want to turn immediately right. How should you position your vehicle?**
 
+Like …
+
 ![Question Image](images/1_2_09-104-B.png)
 
 **Options:**
@@ -7518,29 +5713,6 @@ The change of the direction of travel must always be indicated early enough. All
 
 ---
 
-#### Question 1.2.09-116-M
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**Who is required to indicate a change of driving direction here?**
-
-![Question Image](images/1_2_09-116-M.png)
-
-**Options:**
-- A. Me
-- B. The oncoming [car]
-
-**Correct Answer(s):**
-- A. Me
-- B. The oncoming [car]
-
-**Explanation:**
-The intention to change the direction of travel must be announced at an early stage by indicating. You follow the turning priority road; this change of direction needs to be indicated.
-
----
-
 #### Question 1.2.09-117
 
 **Points:** 4 Points
@@ -7570,6 +5742,8 @@ If you want to turn into a T-junction or a property, you have to indicate. The s
 **Licenses:** Basic material
 
 **Why are you required to stop now?**
+
+Because of the …
 
 ![Question Image](images/1_2_09-119.png)
 
@@ -7631,29 +5805,6 @@ If you want to turn left, prepare the turn in the following order: 1. look, 2. i
 
 **Explanation:**
 In front of the traffic sign "Stop! Give way!", colloquially also called stop sign, you must always stop. Mostly there is a stop line. The wheels must be stationary for at least a short amount of time. The cross traffic has right of way - then the cyclists on the opposite side. As a driver turning left, you have to grant him the right of way.
-
----
-
-#### Question 1.2.09-122
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**How should you behave?**
-
-![Question Image](images/1_2_09-122.png)
-
-**Options:**
-- A. Give way to both cyclists
-- B. Only give way to the cyclist travelling in the same direction
-- C. Sound your horn and take the turn before the two cyclists
-
-**Correct Answer(s):**
-- A. Give way to both cyclists
-
-**Explanation:**
-Turning drivers generally have to wait for oncoming vehicles. These include cyclists. Cyclists who drive in their own direction on or next to the lane you also need to let pass.
 
 ---
 
@@ -7736,6 +5887,8 @@ You are on a priority road and therefore you're allowed to drive before the whit
 
 **What is the right course of action here?**
 
+I may …
+
 ![Question Image](images/1_2_09-126.png)
 
 [Video: videos/1_2_09-126.mp4](videos/1_2_09-126.mp4)
@@ -7812,6 +5965,8 @@ If you want to turn, you must give priority to road users traveling straight ahe
 
 **What must you be aware of here?**
 
+I have to …
+
 ![Question Image](images/1_2_09-129.png)
 
 [Video: videos/1_2_09-129.mp4](videos/1_2_09-129.mp4)
@@ -7827,29 +5982,6 @@ If you want to turn, you must give priority to road users traveling straight ahe
 
 **Explanation:**
 Since the blue car is already in the roundabout, you have to slow down. Only when leaving the roundabout, you must indicate.
-
----
-
-#### Question 1.2.09-130-M
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**You want to turn left. What driving line should you maintain?**
-
-![Question Image](images/1_2_09-130-M.png)
-
-**Options:**
-- A. The left-hand one
-- B. The central one
-- C. The right-hand one
-
-**Correct Answer(s):**
-- A. The left-hand one
-
-**Explanation:**
-Since you are on a one-way street, you don't need to fear oncoming traffic. Indicate in time. Then merge left and stay on the left lane until you reach the turn.
 
 ---
 
@@ -7958,6 +6090,8 @@ The motorbike behind you has already changed to the left lane and will overtake 
 **Licenses:** Basic material
 
 **Why are you not allowed to take the turn now?**
+
+Because of the …
 
 ![Question Image](images/1_2_09-135-M.png)
 
@@ -8111,6 +6245,8 @@ When turning, you must give priority to longitudinal traffic, for this reason yo
 
 **Why can you not turn off the road here?**
 
+Because of the …
+
 ![Question Image](images/1_2_09-203-M.png)
 
 [Video: videos/1_2_09-203-M.mp4](videos/1_2_09-203-M.mp4)
@@ -8185,6 +6321,8 @@ A motorbike is driving behind a red car; due to your change of direction, you mu
 **Licenses:** GM classes
 
 **Why are you required to wait now?**
+
+Because of the …
 
 ![Question Image](images/1_2_09-206-M.png)
 
@@ -8282,6 +6420,8 @@ Anyone who wants to go from the edge of the lane into the moving traffic must ma
 **Licenses:** Basic material, GM classes
 
 **You want to leave a traffic-calming zone and begin driving along a road. What should you do?**
+
+I have to …
 
 **Options:**
 - A. - allow pedestrians on the footpath to walk past
@@ -8433,51 +6573,6 @@ In the case of stagnant traffic, the following areas must be kept free for examp
 
 ---
 
-#### Question 1.2.11-004
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**Which are the areas you must not drive into when there is traffic congestion?**
-
-**Options:**
-- A. Junctions
-- B. Pedestrian crossings
-- C. 'Bus stops with "zig-zag lines"'
-
-**Correct Answer(s):**
-- A. Junctions
-- B. Pedestrian crossings
-
-**Explanation:**
-If traffic slows down, you may only enter intersections if you can leave them quickly. Otherwise you have to wait. Also, junctions of cross streets, cross-walks and level crossings are to be kept free. However, this does not apply to bus stops.
-
----
-
-#### Question 1.2.11-005-B
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What do you do?**
-
-![Question Image](images/1_2_11-005-B.png)
-
-**Options:**
-- A. Reduce speed and, if necessary, stop
-- B. Proceed, pulling over onto the pavement
-- C. Speed up and proceed since the oncoming traffic must wait
-
-**Correct Answer(s):**
-- A. Reduce speed and, if necessary, stop
-
-**Explanation:**
-Due to the traffic sign you have to wait here. The red arrow in your direction indicates that priority is given to oncoming vehicles. In no case may you drive onto the sidewalk. This is reserved solely for pedestrians.
-
----
-
 #### Question 1.2.11-006
 
 **Points:** 4 Points
@@ -8599,31 +6694,6 @@ If a cyclist who moves to the left drives in front of you, you must not overtake
 
 ---
 
-#### Question 1.2.11-107
-
-**Points:** 2 Points
-
-**Licenses:** Basic material
-
-**What is the right course of action?**
-
-![Question Image](images/1_2_11-107.png)
-
-[Video: videos/1_2_11-107.mp4](videos/1_2_11-107.mp4)
-
-**Options:**
-- A. Slow down
-- B. Accelerate
-- C. Swerve to the left
-
-**Correct Answer(s):**
-- A. Slow down
-
-**Explanation:**
-On your side the road narrows. The cyclist will therefore move to the left. Because of oncoming traffic, you cannot overtake him with the required safety distance of 1.5 to 2 meters. That's why you have to wait and stay behind him.
-
----
-
 #### Question 1.2.11-108
 
 **Points:** 4 Points
@@ -8646,28 +6716,6 @@ In the following cases, you must not enter a crossroad, even though the traffic 
 
 ---
 
-#### Question 1.2.11-109
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**In what instances may you not enter a junction, even though you have right of way?**
-
-**Options:**
-- A. - would have to wait in the junction because the traffic in my direction is backing up
-- B. - would impede a vehicle with flashing blue lights and siren
-- C. - want to turn left and would have to wait in the junction because of oncoming traffic
-
-**Correct Answer(s):**
-- A. - would have to wait in the junction because the traffic in my direction is backing up
-- B. - would impede a vehicle with flashing blue lights and siren
-
-**Explanation:**
-If the traffic slows down, you may enter a crossroad with a green traffic light or right of way only if you can leave it quickly without blocking it. This is particularly important in order to keep the intersection free for police, fire and ambulance emergency vehicles. If you hear a siren, you have to drive carefully to the crossroad and may only continue if you hinder no emergency vehicle. When turning left, you must slowly enter the intersection and wait there until you can drive freely without oncoming traffic.
-
----
-
 #### Question 1.2.11-110-M
 
 **Points:** 5 Points
@@ -8675,6 +6723,8 @@ If the traffic slows down, you may enter a crossroad with a green traffic light 
 **Licenses:** Basic material
 
 **Why must you slow down here and be ready to brake?**
+
+Because of the …
 
 ![Question Image](images/1_2_11-110-M.png)
 
@@ -8700,6 +6750,8 @@ You don't have to slow down because of pedestrians. He is far enough away from t
 **Licenses:** Basic material
 
 **Why do you have to continue to brake?**
+
+Because of the …
 
 ![Question Image](images/1_2_11-111.png)
 
@@ -8727,6 +6779,8 @@ A garbage truck comes towards the blue truck and forces him to stop. Since the g
 
 **You want to drive straight ahead. What should you do?**
 
+I stop …
+
 ![Question Image](images/1_2_11-112.png)
 
 [Video: videos/1_2_11-112.mp4](videos/1_2_11-112.mp4)
@@ -8741,32 +6795,6 @@ A garbage truck comes towards the blue truck and forces him to stop. Since the g
 
 **Explanation:**
 In case of halting traffic, you are not allowed to block any intersection or T-junction despite the green traffic light or right of way. You may need to wait at the stop line and cannot close up until the front vehicles are far enough away.
-
----
-
-#### Question 1.2.11-113-M
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**When may you begin driving?**
-
-![Question Image](images/1_2_11-113-M.png)
-
-[Video: videos/1_2_11-113-M.mp4](videos/1_2_11-113-M.mp4)
-
-**Options:**
-- A. Once the truck driver has made a hand signal clearly yielding his right of way
-- B. If I do not endanger or significantly impede the cross traffic
-- C. Immediately because the truck driver is urging me to do so
-
-**Correct Answer(s):**
-- A. Once the truck driver has made a hand signal clearly yielding his right of way
-- B. If I do not endanger or significantly impede the cross traffic
-
-**Explanation:**
-The truck was signaled by flasher that he waives his right of way. Therefore, is after the truck driver has clearly waived with hands on his priority right and if you do not endangering the cross traffic or not substantially behinderst.
 
 ---
 
@@ -9034,25 +7062,6 @@ On a pedestrian crossing and up to 5 m in front no stopping or parking is allowe
 
 ---
 
-#### Question 1.2.12-109
-
-**Points:** 2 Points
-
-**Licenses:** Basic material
-
-**Up to what distances before and behind crossroads and junctions is parking prohibited?**
-
-**Options:**
-
-**Correct Answer(s):**
-- 5 
-
-**Explanation:**
-Parking is prohibited in areas that could endanger others.
-A distance of 5 meters before and after a crossing or junction is required to garantee a sufficient visibility of the traffic.
-
----
-
 #### Question 1.2.12-110
 
 **Points:** 2 Points
@@ -9123,49 +7132,6 @@ It is not allowed to park 15 meters before and after the stop sign to allow publ
 
 **Explanation:**
 The stopping time is limited to a maximum of 3 minutes. If a vehicle is stopped for more than 3 minutes, the vehicle is considered as parked. Thus it is only alowed to stop for 3 minutes
-
----
-
-#### Question 1.2.12-118
-
-**Points:** 2 Points
-
-**Licenses:** Basic material
-
-**Which vehicles are allowed to stop in the second row alongside other vehicles?**
-
-**Options:**
-- A. Taxis, to let passengers board or alight, traffic conditions permitting
-- B. Any vehicle, provided the hazard warning lights are switched on
-
-**Correct Answer(s):**
-- A. Taxis, to let passengers board or alight, traffic conditions permitting
-
-**Explanation:**
-Even with the hazard lights on, waiting in the second row is only permitted for taxis. They count to public transport. Exceptions are tolerated if you let an old or handicapped person get off or on.
-
----
-
-#### Question 1.2.12-120-M
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**Who has stopped wrongly?**
-
-![Question Image](images/1_2_12-120-M.png)
-
-**Options:**
-- A. [The dark-coloured car]
-- B. [The light-coloured car]
-- C. [Both cars]
-
-**Correct Answer(s):**
-- A. [The dark-coloured car]
-
-**Explanation:**
-On the hard shoulder, the right vehicle is allowed to wait. However, it's not permitted to wait on the left of the solid line. The left vehicle stops illegally.
 
 ---
 
@@ -9313,6 +7279,8 @@ On pedestrian crossings and five meters before, waiting is prohibited. The aim o
 
 **Where may you park here?**
 
+In my direction of travel …
+
 ![Question Image](images/1_2_12-128-M.png)
 
 **Options:**
@@ -9325,42 +7293,6 @@ On pedestrian crossings and five meters before, waiting is prohibited. The aim o
 
 **Explanation:**
 In one-way streets you're only allowed to drive in one direction. If you have a side strip on the left and right, you may park both left and right.
-
----
-
-#### Question 1.2.12-129
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**A cycle path runs alongside your carriageway on the right. How many metres before and after an intersection are you prohibited from parking?**
-
-**Options:**
-
-**Correct Answer(s):**
-- 8 
-
-**Explanation:**
-Parking is prohibited here up to 8 metres in front of a junction and intersection.
-
----
-
-#### Question 1.2.12-130
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**A cycle path runs alongside your carriageway on the right. How many metres are you prohibited from parking before and after a T-junction?**
-
-**Options:**
-
-**Correct Answer(s):**
-- 8 
-
-**Explanation:**
-Parking is prohibited here up to 8 metres in front of a junction and intersection.
 
 ---
 
@@ -9423,29 +7355,6 @@ To avoid obstructing visibility, you are not allowed to park 8 meters in front o
 
 ### 1.2.16 Chapter Warning Signs
 
-
-#### Question 1.2.16-001
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What must you reckon with when you see a hazard warning light flash?**
-
-**Options:**
-- A. - a school bus with children alighting
-- B. - a car being towed
-- C. - a truck broken down
-
-**Correct Answer(s):**
-- A. - a school bus with children alighting
-- B. - a car being towed
-- C. - a truck broken down
-
-**Explanation:**
-A driver must exercise special caution when perceiving a hazard light. Drivers of a car can use this for a variety of reasons. One example are regular buses that want to allow children to get in and out. Also, when a vehicle is towed, both the towed car and the towing vehicle will turn on their hazard light. A breakdown is also indicated by pressing the warning light and coming to a stop as soon as possible on the edge of the road.
-
----
 
 #### Question 1.2.16-002
 
@@ -9581,29 +7490,6 @@ The car driver must properly install the lighting equipment on the vehicle. In a
 
 ---
 
-#### Question 1.2.17-101
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What can cause even dipped headlights to dazzle oncoming traffic?**
-
-**Options:**
-- A. Headlights set too high
-- B. Incorrectly inserted bulbs
-- C. An overloaded vehicle
-
-**Correct Answer(s):**
-- A. Headlights set too high
-- B. Incorrectly inserted bulbs
-- C. An overloaded vehicle
-
-**Explanation:**
-Head lamps set too high, wrongly installed bulbs, or loading a car the wrong way can dazzle oncoming traffic as well as the car driver driving in front. Back-heavy loads change the radius of the light cone of the low beam; he goes upwards and leads to dangerous glares. You should know the headlamp beam height control on your car.
-
----
-
 #### Question 1.2.17-102
 
 **Points:** 3 Points
@@ -9630,27 +7516,6 @@ In order not to dazzle oncoming traffic, you should pay attention to how your lo
 ### 1.2.19 Chapter Level Crossings
 
 
-#### Question 1.2.19-001
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**A railway employee is waving a white-red-white flag at a level crossing. What does this mean?**
-
-**Options:**
-- A. You must wait in front of the level crossing
-- B. You may cross the rails carefully
-- C. The flag is only meant for the train driver
-
-**Correct Answer(s):**
-- A. You must wait in front of the level crossing
-
-**Explanation:**
-If a railroad employee waves a white-red-white flag in front of a railroad crossing, you must wait at a safe distance before the crossing. Waving the flag means that the railroad crossing is blocked until the train has passed and the railroad employee stops the blockage.
-
----
-
 #### Question 1.2.19-002
 
 **Points:** 3 Points
@@ -9674,27 +7539,6 @@ All road users are required to stop and wait immediately before a level crossing
 
 ---
 
-#### Question 1.2.19-003
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**You are approaching a level crossing with half barriers and flashing lights. The red light is flashing but the barrier is still open. What do you do?**
-
-**Options:**
-- A. Wait in front of the St. Andrew's Cross
-- B. Proceed as long as the half barrier is open
-- C. If no rail vehicle is in sight, cross the level crossing
-
-**Correct Answer(s):**
-- A. Wait in front of the St. Andrew's Cross
-
-**Explanation:**
-When the red flashing light of a barrier system lights up before rail traffic, all road users must stop in front of the diagonal cross. Driving on is strictly prohibited even if the half barrier is still open. The barriers have fast closing times and can jam vehicles. Rail vehicles are approaching at high speeds and have a very long braking distance of several hundred meters. Therefore, they cannot react situationally to obstacles.
-
----
-
 #### Question 1.2.19-004
 
 **Points:** 3 Points
@@ -9713,28 +7557,6 @@ When the red flashing light of a barrier system lights up before rail traffic, a
 
 **Explanation:**
 All car drivers and other road users must wait at a safe distance before the crossing if a member of the railway staff secures a low-traffic level crossing with a red light. Waving the red light means that the tracks are inaccessible and trains have priority.
-
----
-
-#### Question 1.2.19-005
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**You are approaching a level crossing where the barriers are open. What do you do?**
-
-**Options:**
-- A. Approach at moderate speed, look along the railway line
-- B. Wait in front of the level crossing if you would have to wait on it because of traffic congestion
-- C. Proceed at the same speed as road traffic always has precedence in such cases
-
-**Correct Answer(s):**
-- A. Approach at moderate speed, look along the railway line
-- B. Wait in front of the level crossing if you would have to wait on it because of traffic congestion
-
-**Explanation:**
-Nevertheless, as you approach a railroad crossing with the barriers open, you must reduce speed and be aware of the track. The car driver should make sure that the transition is possible without danger and that no rail vehicle is approaching. When you see that a traffic jam could occur, it is necessary to keep a distance so that no car will end up standing on the rails. Rail transport always has priority.
 
 ---
 
@@ -9871,28 +7693,6 @@ If you are unable to pass the railroad crossing quickly due to slow traffic, the
 
 ---
 
-#### Question 1.2.19-106-B
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What do you do here?**
-
-![Question Image](images/1_2_19-106-B.png)
-
-**Options:**
-- A. Approach at moderate speed and wait
-- B. Proceed as the roadway is only blocked for oncoming traffic
-
-**Correct Answer(s):**
-- A. Approach at moderate speed and wait
-
-**Explanation:**
-All car drivers and other road users must wait at a safe distance if railway staff guards a low-traffic level crossing with a white-red-white flag. Under no circumstances should you cross the tracks here, as the transition is blocked by the swinging of the flag and trains have priority.
-
----
-
 #### Question 1.2.19-107
 
 **Points:** 3 Points
@@ -9971,6 +7771,8 @@ In the event of a red light, the car driver must stop in any case. In order not 
 
 **What must you do in this situation?**
 
+I have to …
+
 ![Question Image](images/1_2_19-111.png)
 
 **Options:**
@@ -10014,6 +7816,8 @@ A diagonal cross with a red flashing light in the form of an arrow to the right 
 **Licenses:** Basic material
 
 **What does this traffic sign combination indicate?**
+
+A rail crossing …
 
 ![Question Image](images/1_2_19-113.png)
 
@@ -10130,6 +7934,8 @@ Even when the barriers are open, you must always approach level crossings with c
 
 **What should you do now?**
 
+I must …
+
 ![Question Image](images/1_2_19-118-M.png)
 
 [Video: videos/1_2_19-118-M.mp4](videos/1_2_19-118-M.mp4)
@@ -10149,51 +7955,6 @@ Level crossings may not be crossed when the flashing lights above the St. Andrew
 
 ### 1.2.20 Chapter Public Transport And School Buses
 
-
-#### Question 1.2.20-001
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**At a tramstop, passengers are getting on and off a tram onto the roadway. What do you do if you want to drive past on the right?**
-
-**Options:**
-- A. Wait if passengers can be endangered or inconvenienced
-- B. Drive cautiously at walking speed past if this is possible without endangering or inconveniencing passengers
-- C. Give a clear warning signal and proceed
-
-**Correct Answer(s):**
-- A. Wait if passengers can be endangered or inconvenienced
-- B. Drive cautiously at walking speed past if this is possible without endangering or inconveniencing passengers
-
-**Explanation:**
-Tram passengers who get off the tram at one stop and walk to the sidewalk or walk from the sidewalk to the tram have absolute priority over vehicle traffic. You as a car driver have to wait. Only when an obstruction or threat to passengers is ruled out, you may pass by the tram carefully at walking pace.
-
----
-
-#### Question 1.2.20-003
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**What do you do when a bus has stopped at a bus stop with its hazard warning lights switched on?**
-
-**Options:**
-- A. Drive past at walking speed only and, if necessary, stop
-- B. Drive past at a sufficient distance in order to exclude endangering pedestrians
-- C. Wait if passengers could be inconvenienced
-
-**Correct Answer(s):**
-- A. Drive past at walking speed only and, if necessary, stop
-- B. Drive past at a sufficient distance in order to exclude endangering pedestrians
-- C. Wait if passengers could be inconvenienced
-
-**Explanation:**
-A bus that stops at a stop with the hazard light on may only be passed at walking pace. Walking speed also applies to oncoming traffic. Drive past the bus at a distance that preempts any danger or obstruction to passengers. Wait, if necessary. A sufficient distance improves the visibility to see pedestrians stepping forward.
-
----
 
 #### Question 1.2.20-004
 
@@ -10217,74 +7978,6 @@ You have to give priority to public and school buses that want to drive away fro
 
 ---
 
-#### Question 1.2.20-005
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**A regular bus in the oncoming traffic has stopped at a bus stop on the same roadway with hazard warning lights switched on. What do you do?**
-
-**Options:**
-- A. Slow down to walking speed
-- B. Only proceed at walking speed if passengers want to cross the roadway
-- C. Proceed at the same speed since the bus has stopped on the other side of the roadway
-
-**Correct Answer(s):**
-- A. Slow down to walking speed
-
-**Explanation:**
-Even if the bus is on the side of oncoming traffic, you are obliged to drive past the bus at walking pace as soon as it stops with the hazard light on. This is also the case when no pedestrians want to cross the street. Likewise, a sufficiently large safety distance must be maintained in order not to endanger persons entering or leaving. The car driver must guarantee all pedestrians safe crossing of the road and, if necessary, wait for them.
-
----
-
-#### Question 1.2.20-101
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**You are approaching a regular bus which has stopped in the opposite direction at a bus stop on your roadway and its hazard warning lights are switched on. What must you expect?**
-
-**Options:**
-- A. Passengers will cross the roadway in order to catch the bus
-- B. Passengers leaving the bus will suddenly cross the roadway
-- C. Passengers will cross the roadway only after the hazard warning lights of the bus are switched off
-
-**Correct Answer(s):**
-- A. Passengers will cross the roadway in order to catch the bus
-- B. Passengers leaving the bus will suddenly cross the roadway
-
-**Explanation:**
-It is to be expected that passers-by carelessly and without paying any attention to traffic will cross the street because they still want to reach the bus. Likewise, it can be expected with people exiting the bus who walk on the road in front of or behind the bus.
-
----
-
-#### Question 1.2.20-102
-
-**Points:** 5 Points
-
-**Licenses:** Basic material
-
-**What is the right course of action now?**
-
-![Question Image](images/1_2_20-102.png)
-
-[Video: videos/1_2_20-102.mp4](videos/1_2_20-102.mp4)
-
-**Options:**
-- A. I remain behind the bus for the moment
-- B. I overtake the bus at a moderate speed
-- C. I switch lane without overtaking immediately
-
-**Correct Answer(s):**
-- A. I remain behind the bus for the moment
-
-**Explanation:**
-You have to slow down and stay behind the bus first. As long as the bus is driving with the hazard lights on, you must not overtake the it. You also can not change the lane because to the left of you is a vehicle that is just overtaking you.
-
----
-
 #### Question 1.2.20-103
 
 **Points:** 4 Points
@@ -10292,6 +7985,8 @@ You have to slow down and stay behind the bus first. As long as the bus is drivi
 **Licenses:** Basic material, GM classes
 
 **You would like to drive past a local transport bus, which has come to a stop at a bus stop. What must you be aware of?**
+
+I have to …
 
 **Options:**
 - A. - drive past maintaining sufficient space to the side
@@ -10305,78 +8000,6 @@ You have to slow down and stay behind the bus first. As long as the bus is drivi
 
 **Explanation:**
 It is allowed to drive past a public bus that stops at a bus stop. When passing by, you will usually get into the traffic lane of oncoming traffic. Therefore, pay particular attention to oncoming traffic. It is still wrong to drive as close to the bus as possible though. Because this way you might endanger pedestrians. It is not necessary to drive at walking speed, but drive very carefully.
-
----
-
-#### Question 1.2.20-104
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**You are approaching a local transport bus, which has come to a stop at a bus stop. What must you watch out for when driving past it?**
-
-**Options:**
-- A. That there is sufficient space to the side
-- B. My speed
-- C. For pedestrians on the road
-
-**Correct Answer(s):**
-- A. That there is sufficient space to the side
-- B. My speed
-- C. For pedestrians on the road
-
-**Explanation:**
-You may drive past a public bus, a tram or a designated school bus only with caution and sufficient lateral distance when the vehicle is waiting at a stop. The same rule applies if the bus is standing in oncoming traffic. Careless people may be on the road, and you, as a car driver, must pay particular attention to this.
-
----
-
-#### Question 1.2.20-105
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**What must you be prepared for?**
-
-![Question Image](images/1_2_20-105.png)
-
-[Video: videos/1_2_20-105.mp4](videos/1_2_20-105.mp4)
-
-**Options:**
-- A. Oncoming vehicles will move onto my side of the road
-- B. As it begins moving, the bus will swing onto my side of the road
-- C. Passengers walking in front of the bus onto the road
-
-**Correct Answer(s):**
-- A. Oncoming vehicles will move onto my side of the road
-- B. As it begins moving, the bus will swing onto my side of the road
-
-**Explanation:**
-The omnibus standing opposite of you will start driving. Thereby he could swing on your side of the road. Even vehicles behind the omnibus could come on your side of the road, while trying to overtake. Brake as a car driver, keep to the right and stop if necessary.
-
----
-
-#### Question 1.2.20-106
-
-**Points:** 2 Points
-
-**Licenses:** Basic material, GM classes
-
-**All vehicles have been waiting at the junction for a few seconds. What should you do in this situation?**
-
-![Question Image](images/1_2_20-106.png)
-
-**Options:**
-- A. I use clear hand signals to forego my right of way
-- B. I am the first to drive to the centre of the junction, where I stop
-- C. I am the first to pass through the junction
-
-**Correct Answer(s):**
-- A. I use clear hand signals to forego my right of way
-
-**Explanation:**
-Here, the traffic rule "left yields to right" applies and every driver must give priority to the vehicle on the right. In order for the situation to dissolve, a car driver must refrain from his/her right of way. By clearly recognizable hand signals you should give up your right of way, so that all vehicles can continue.
 
 ---
 
@@ -10605,6 +8228,8 @@ The entire vehicle design, the drivability and the center of gravity of a car ar
 
 **What is the significance of orange warning plates on a vehicle?**
 
+It is transporting …
+
 **Options:**
 - A. - dangerous goods
 - B. - cattle
@@ -10625,6 +8250,8 @@ An orange warning sign indicates vehicles that are loaded with dangerous goods a
 **Licenses:** Basic material
 
 **What must you be aware of if you want to transport a load?**
+
+The load …
 
 **Options:**
 - A. - may not interfere with me
@@ -10830,6 +8457,8 @@ You may only use a vehicle on public roads if it is roadworthy and if there is l
 
 **What applies immediately before and on zebra crossings?**
 
+You may not …
+
 **Options:**
 - A. - overtake
 - B. - stop
@@ -10877,6 +8506,8 @@ At a pedestrian crossing you have to allow the pedestrians to cross the road. Th
 **Licenses:** Basic material
 
 **What is correct in this situation?**
+
+Here I may …
 
 ![Question Image](images/1_2_26-008-M.png)
 
@@ -10962,50 +8593,6 @@ If the driver wants to turn right and the traffic light signals "green", he must
 
 ---
 
-#### Question 1.2.26-109
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**How do you respond to pedestrians wishing to cross the road into which you want to turn?**
-
-**Options:**
-- A. Allow the pedestrians to cross the road
-- B. Make the turn quickly before the pedestrians
-- C. Only wait if the pedestrians are using a marked crossing
-
-**Correct Answer(s):**
-- A. Allow the pedestrians to cross the road
-
-**Explanation:**
-If a car driver wants to turn into a street that is crossed by pedestrians, or pedestrians want to cross it, the driver has to give precedence to the pedestrians and has to stop. Therefore, fast driving is wrong. It does not matter if the cross-walk is marked or not.
-
----
-
-#### Question 1.2.26-110-M
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What is the right course of action?**
-
-![Question Image](images/1_2_26-110-M.png)
-
-**Options:**
-- A. Wait, because the two pedestrians have priority
-- B. Continue driving, because the two pedestrians have to give way to me
-- C. Proceed in front of the oncoming pedestrian, because he is required to wait
-
-**Correct Answer(s):**
-- A. Wait, because the two pedestrians have priority
-
-**Explanation:**
-The car has to wait until the pedestrians have crossed the street. If you want to turn into a road that is being crossed by pedestrians, the pedestrians have priority over the car. You as a car driver have to show consideration and need to stop.
-
----
-
 #### Question 1.2.26-111
 
 **Points:** 5 Points
@@ -11026,28 +8613,6 @@ The car has to wait until the pedestrians have crossed the street. If you want t
 
 **Explanation:**
 Generally, motorists have to approach a pedestrian crossing cautiously. Particular caution is advised when people want to cross the road or the view of the pedestrian crossing is limited, for example by an already waiting vehicle in front of the pedestrian crossing. Under no circumstances should you overtake this vehicle.
-
----
-
-#### Question 1.2.26-112
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**A pedestrian crossing is covered in snow; only the sign "Pedestrian crossing" is visible. A pedestrian wants to cross the road. What is the right thing to do?**
-
-**Options:**
-- A. Brake carefully
-- B. Allow the pedestrian to cross
-- C. Continue driving carefully, because no road markings are visible
-
-**Correct Answer(s):**
-- A. Brake carefully
-- B. Allow the pedestrian to cross
-
-**Explanation:**
-The sign makes it clear that there is a pedestrian crossing. As a car driver, you must behave just like you do on a visible pedestrian crossing, when the road is covered in snow. Approach the cross-walk particularly careful, brake and stop if necessary.
 
 ---
 
@@ -11208,27 +8773,6 @@ If you want to turn and you encounter pedestrians who want to cross the road, yo
 ### 1.2.34 Chapter Accident
 
 
-#### Question 1.2.34-002
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**You have damaged a parked vehicle. Though you have waited for a reasonable length of time, the injured party has not appeared. What must you do?**
-
-**Options:**
-- A. Leave your name and address on the damaged vehicle and immediately report the accident to the police
-- B. You may leave the scene of the accident without taking further action
-- C. It is sufficient to give your name and address to a witness who was not involved
-
-**Correct Answer(s):**
-- A. Leave your name and address on the damaged vehicle and immediately report the accident to the police
-
-**Explanation:**
-After leaving the personal data on the damaged vehicle, you must inform a nearby police station about the incident. This can also be done by phone. Default is considered as a hit and run and is a criminal offense that may cost more than the driving license. The often-quoted reasonable waiting time on the damaged vehicle is relative and not a legally specified time. Direct contact can only facilitate the transaction.
-
----
-
 #### Question 1.2.34-004
 
 **Points:** 4 Points
@@ -11236,6 +8780,8 @@ After leaving the personal data on the damaged vehicle, you must inform a nearby
 **Licenses:** Basic material
 
 **What is the right course of action now?**
+
+I stop, switch off the engine and …
 
 ![Question Image](images/1_2_34-004.png)
 
@@ -11252,28 +8798,6 @@ After leaving the personal data on the damaged vehicle, you must inform a nearby
 
 **Explanation:**
 If there has been an accident in the tunnel and if at least one car burns and there's smoke, you have to stop and leave your car. You can leave the tunnel via the emergency exit and follow the emergency lights. If none exist, you have to feel your way along the tunnel wall. Since the fire department may need to move your car away, the ignition key or transponder should be left in the car.
-
----
-
-#### Question 1.2.34-005
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**Under what emergency numbers can you call the police and the emergency services in Germany?**
-
-**Options:**
-- A. 110
-- B. 112
-- C. 115
-
-**Correct Answer(s):**
-- A. 110
-- B. 112
-
-**Explanation:**
-In Germany emergency numbers for the police are 110 as well as 112 for the accident ambulance and the fire department. The numbers also work if your mobile phone has no more credit.
 
 ---
 
@@ -11306,6 +8830,8 @@ In the event of a traffic accident, all parties involved must show the following
 **Licenses:** Basic material, GM classes
 
 **You are the first to arrive at the scene of the accident where there are injured people. You secure the scene of the accident and have gained an overview of the situation. What else do you have to do?**
+
+I have to …
 
 **Options:**
 - A. - deliver first aid to the injured
@@ -11351,6 +8877,8 @@ You should exchange the most important information with the other party involved
 **Licenses:** Basic material, GM classes
 
 **Your vehicle has damaged someone else’s parked vehicle. Despite waiting a reasonable period of time, the owner of the damaged car fails to appear. What is the right course of action now?**
+
+I have to …
 
 **Options:**
 - A. - leave my name and address at the scene of the accident
@@ -11407,27 +8935,6 @@ In the event of an accident involving a hazardous goods transport, you must stat
 
 **Explanation:**
 You can reach the emergency call centre free of charge anywhere in Europe by dialling 112. This will take you directly to the emergency services, police and fire brigade
-
----
-
-#### Question 1.2.34-102
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**You are the first person to arrive at the scene of an accident with injured persons. In which order do you proceed?**
-
-**Options:**
-- A. Make the scene of the accident safe - give first aid - call the rescue service
-- B. Give first aid - call the rescue service - make the scene of the accident safe
-- C. Call the rescue service - make the scene of the accident safe - give first aid
-
-**Correct Answer(s):**
-- A. Make the scene of the accident safe - give first aid - call the rescue service
-
-**Explanation:**
-The correct order of the necessary action steps is: 1. Secure the accident site so that no following vehicles drive into the accident. 2. Provide first aid to the injured, 3. Alert the accident ambulance. If you are not traveling alone and have passengers, these three steps or some of them can be processed at the same time. For example, you provide first aid while a passenger informs the ambulance.
 
 ---
 
@@ -11505,6 +9012,8 @@ In the event of an accident in a tunnel, the driver is obliged to immediately us
 
 **You are involved in a traffic accident. What are you obliged to do?**
 
+I have to …
+
 **Options:**
 - A. - move promptly to the side of the roadway if damage is minor
 - B. - inform the other persons involved that I was also involved in the accident
@@ -11551,6 +9060,8 @@ Switching on the hazard light is the first measure, but insufficient to protect 
 
 **How can you tell the shortest way to the next emergency telephone on federal motorways?**
 
+By the …
+
 **Options:**
 - A. - black arrows on the delineators
 - B. - direction markings on the guardrails
@@ -11571,6 +9082,8 @@ You can recognize the shortest route to the nearest emergency call post using th
 **Licenses:** Basic material
 
 **What are you obliged to do, if you are involved in a road traffic accident?**
+
+I have to …
 
 **Options:**
 - A. - stop and determine the consequences of the accident
@@ -11635,27 +9148,6 @@ Road traffic regulations have a defined ranking, which you must observe. Thus, a
 
 ---
 
-#### Question 1.2.36-002
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**A police officer is regulating the traffic at a crossroads where there are also traffic signs governing priority. What applies?**
-
-**Options:**
-- A. The police officer's signals
-- B. The traffic signs governing priority
-- C. 'The rule "right before left"'
-
-**Correct Answer(s):**
-- A. The police officer's signals
-
-**Explanation:**
-The instructions of the policeman have the highest priority. You have to obey, no matter what the signs say. The following order of priority of the traffic regulation applies: The police officer has the highest authority. Traffic lights are superior to traffic signs. Traffic signs are superior to the basic rule "left yields to right".
-
----
-
 #### Question 1.2.36-003
 
 **Points:** 4 Points
@@ -11701,50 +9193,6 @@ The police officer gives the traffic instructions by his body position and with 
 
 ---
 
-#### Question 1.2.36-005-B
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What is correct?**
-
-![Question Image](images/1_2_36-005-B.png)
-
-**Options:**
-- A. Wait at the crossroads
-- B. Turn without stopping
-
-**Correct Answer(s):**
-- A. Wait at the crossroads
-
-**Explanation:**
-The police officer regulates traffic by the help of body gestures. A transversely outstretched arm to the engine means you have to stop at the intersection. If the officer stands with his chest looking towards you, your direction of travel is locked. With two outstretched arms or arms pressed to the body, he can release the direction of travel. If the policeman is standing sideways towards you and you can see his profile, you are allowed to drive slowly. If his arm is stretched upwards, you have to stop and if the traffic is closed, you may continue driving soon. Vehicles in an intersection must leave.
-
----
-
-#### Question 1.2.36-006-B
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What is correct?**
-
-![Question Image](images/1_2_36-006-B.png)
-
-**Options:**
-- A. Cross the crossroads at a brisk pace
-- B. Wait at the crossroads for further instructions from the police officer
-
-**Correct Answer(s):**
-- A. Cross the crossroads at a brisk pace
-
-**Explanation:**
-The car driver, who sees the policeman from the side, can cross the intersection. He/she can drive through the intersection without stopping because the policeman has cleared the direction of travel for him/her. It is not necessary for the policeman to spread his arms.
-
----
-
 #### Question 1.2.36-007
 
 **Points:** 3 Points
@@ -11766,27 +9214,6 @@ Since the request is displayed to the front and you are directly front of the po
 
 ---
 
-#### Question 1.2.36-008
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**The words "BITTE FOLGEN" (PLEASE FOLLOW) are illuminated on a police car immediately preceding your car. What does this mean?**
-
-**Options:**
-- A. Only you must follow the police car
-- B. All cars driving in the same direction must follow the police car
-- C. Only heavy goods transports must follow the police car
-
-**Correct Answer(s):**
-- A. Only you must follow the police car
-
-**Explanation:**
-Policemen are allowed to stop car drivers to carry out traffic checks and to check their ability to drive. The request to stop can be made through the PLEASE FOLLOW sign on the police vehicle in front of you. By law, you must comply with this directive.
-
----
-
 #### Question 1.2.36-011
 
 **Points:** 3 Points
@@ -11794,6 +9221,8 @@ Policemen are allowed to stop car drivers to carry out traffic checks and to che
 **Licenses:** Basic material, GM classes
 
 **You are overtaken by a police vehicle, which pulls in immediately in front of you. The words "BITTE FOLGEN" (PLEASE FOLLOW) appear illuminated in red on the roof. What should you do?**
+
+I have to …
 
 **Options:**
 - A. - follow the police vehicle
@@ -11906,6 +9335,8 @@ The traffic is regulated by the police so that the red car is allowed to drive f
 
 **What is the right thing to do in this situation?**
 
+I must …
+
 ![Question Image](images/1_2_36-016-M.png)
 
 **Options:**
@@ -11968,51 +9399,6 @@ The traffic policeman's gesture dictates the behavior in traffic. If the officer
 
 **Explanation:**
 The traffic light system regulates the right of way for the traffic moving straight ahead. The turning lane on the left does not have its own traffic light. When turning left, you must therefore enter the intersection area and wait until a gap in the oncoming straight traffic allows you to pass. On the lane previously branching off for right-turning drivers, the traffic sign applies instead of the traffic light. Note the cross traffic when turning.
-
----
-
-#### Question 1.2.37-004-B
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**The traffic lights are on flashing amber. What is the correct procedure?**
-
-![Question Image](images/1_2_37-004-B.png)
-
-**Options:**
-- A. Approach with greater caution, giving way if necessary
-- B. Wait until the lights change
-
-**Correct Answer(s):**
-- A. Approach with greater caution, giving way if necessary
-
-**Explanation:**
-The yellow flashing light indicates that the traffic light is out of order. Instead, the traffic signs are valid that regulate the right of way and you must give priority here. Without traffic signs, the rule "left yields to right" applies.
-
----
-
-#### Question 1.2.37-007
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What is permitted at these traffic lights with green arrow sign?**
-
-![Question Image](images/1_2_37-007.png)
-
-**Options:**
-- A. Turn right from the right lane after having stopped first, when there is no obstruction or danger to others
-- B. Turn right without stopping
-- C. Turn right only when the traffic lights are green
-
-**Correct Answer(s):**
-- A. Turn right from the right lane after having stopped first, when there is no obstruction or danger to others
-
-**Explanation:**
-The additional sign with green arrow on a black background allows you to turn right after stopping at the red traffic light. Despite the additional sign, the car driver has to make sure that the cross traffic is not endangered. This includes pedestrians and cyclists. Turning is permitted only on the right lane and may only be performed after stopping and ensuring that you can turn safely.
 
 ---
 
@@ -12156,30 +9542,6 @@ Basically, when turning left, you as a car driver have to grant the oncoming tra
 
 ---
 
-#### Question 1.2.37-016
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**You want to turn right at these traffic lights with a green arrow sign. What is the right course of action?**
-
-![Question Image](images/1_2_37-016.png)
-
-**Options:**
-- A. I stop before the junction
-- B. I have to ensure that other road users are not impeded
-- C. I may turn right into any lane
-
-**Correct Answer(s):**
-- A. I stop before the junction
-- B. I have to ensure that other road users are not impeded
-
-**Explanation:**
-Thanks to the green arrow sign, you can turn at this traffic light even when it's red. To do this, merge right and come to a brief stop in front of the traffic light. Afterwards, make sure that you do not obstruct or endanger other road users. Also note that cross traffic still has priority.
-
----
-
 #### Question 1.2.37-017
 
 **Points:** 5 Points
@@ -12283,6 +9645,8 @@ If there is a green arrow sign at a traffic light, you are allowed to cross a re
 
 **What is the rule at this traffic-light-controlled junction with additional signage?**
 
+At this junction …
+
 ![Question Image](images/1_2_37-021.png)
 
 **Options:**
@@ -12377,6 +9741,8 @@ Due to the solid line, you must not change the lane here. Follow only the arrows
 
 **What is the right behaviour now?**
 
+I drive …
+
 ![Question Image](images/1_2_37-104.png)
 
 [Video: videos/1_2_37-104.mp4](videos/1_2_37-104.mp4)
@@ -12421,50 +9787,6 @@ The traffic lights are out of order, therefore the right-of-way traffic signs ap
 
 ### 1.2.38 Chapter Blue Flashing Light And Yellow Flashing Light
 
-
-#### Question 1.2.38-001
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**A vehicle with flashing blue light and siren is approaching. What do you do?**
-
-**Options:**
-- A. Clear the way for the vehicle
-- B. Drive carefully onto the pavement if necessary
-- C. At all events, brake hard and stop
-
-**Correct Answer(s):**
-- A. Clear the way for the vehicle
-- B. Drive carefully onto the pavement if necessary
-
-**Explanation:**
-A blue flashing light and siren are used in emergency situations such as car accidents or house fires. For this reason, you have to clear a passage for the emergency vehicles as fast as you can. Therefore, slowly reduce your speed and drive to the right edge of the road. If necessary, drive on the sidewalk and stay there.
-
----
-
-#### Question 1.2.38-002
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**You hear a siren. Which questions must you ask yourself?**
-
-**Options:**
-- A. Where is the emergency vehicle coming from?
-- B. Could I obstruct the emergency vehicle?
-- C. Is this vehicle allowed to use a siren at all?
-
-**Correct Answer(s):**
-- A. Where is the emergency vehicle coming from?
-- B. Could I obstruct the emergency vehicle?
-
-**Explanation:**
-If you hear a siren, you should first determine which direction the emergency vehicle is coming from. Then you have to consider where you can go, without hindering the emergency vehicle from continuing and without endangering yourself.
-
----
 
 #### Question 1.2.38-003
 
@@ -12754,6 +10076,8 @@ The traffic sign "Give way" suspends the left yields to right regulation. Thus, 
 
 **What is the right course of action?**
 
+I may …
+
 ![Question Image](images/1_3_01-021-M.png)
 
 **Options:**
@@ -13038,6 +10362,8 @@ You are on the turning priority road and follow its course. Therefore, you must 
 
 **What is the right course of action here?**
 
+I have to …
+
 ![Question Image](images/1_3_01-047-M.png)
 
 **Options:**
@@ -13193,30 +10519,6 @@ If you turn right into a priority road, you must give priority to all road users
 
 ---
 
-#### Question 1.3.01-055-M
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**What is the right course of action?**
-
-![Question Image](images/1_3_01-055-M.png)
-
-**Options:**
-- A. - after the [blue truck]
-- B. - after the [yellow car]
-- C. - before the [yellow car]
-
-**Correct Answer(s):**
-- A. - after the [blue truck]
-- B. - after the [yellow car]
-
-**Explanation:**
-Since the right of way at this intersection is not determined by appropriate signage, the principle "left yields to right" applies. Thus, you must give priority to the yellow car coming from the right. The blue truck also has priority over you, as you would cross the lane as a left-turning driver.
-
----
-
 #### Question 1.3.01-056-M
 
 **Points:** 5 Points
@@ -13224,6 +10526,8 @@ Since the right of way at this intersection is not determined by appropriate sig
 **Licenses:** Basic material, GM classes
 
 **What is the right course of action?**
+
+I move …
 
 ![Question Image](images/1_3_01-056-M.png)
 
@@ -13334,28 +10638,6 @@ If no traffic signs have been erected to regulate the right of way, this is so-c
 
 ---
 
-#### Question 1.3.01-101-M
-
-**Points:** 5 Points
-
-**Licenses:** Basic material
-
-**Who is required to wait?**
-
-![Question Image](images/1_3_01-101-M.png)
-
-**Options:**
-- A. [The car that] is exiting the dirt track
-- B. I have to wait
-
-**Correct Answer(s):**
-- A. [The car that] is exiting the dirt track
-
-**Explanation:**
-If a vehicle wants to turn from a field or forest path into a road, the car driver in question must wait. The rule "left yields to right" does not apply here.
-
----
-
 #### Question 1.3.01-103-M
 
 **Points:** 5 Points
@@ -13446,29 +10728,6 @@ Here, "left yields to right" applies as well as the rules for left turns. The ca
 
 ---
 
-#### Question 1.3.01-115
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**What is the right course of action?**
-
-![Question Image](images/1_3_01-115.png)
-
-**Options:**
-- A. I have to wait
-- B. The cyclist has to wait
-- C. I have to wait at the line of sight
-
-**Correct Answer(s):**
-- A. I have to wait
-
-**Explanation:**
-If a road user comes from the right, you must pay attention to the "left yields to right" rule and wait. This also applies if it is a cyclist.
-
----
-
 #### Question 1.3.01-116
 
 **Points:** 5 Points
@@ -13499,6 +10758,8 @@ At this spot, the right of way is not regulated by traffic signs. Therefore, at 
 **Licenses:** Basic material, GM classes
 
 **What is the right course of action?**
+
+I have to …
 
 ![Question Image](images/1_3_01-117-M.png)
 
@@ -13583,95 +10844,6 @@ If visibility is limited you should only proceed with caution. Slowly get into t
 
 **Explanation:**
 If you are on a priority road and you want to turn left, you will have to let oncoming cars drive by. If a vehicle drives next to you, which contrary to you remains on the priority road, then this car driver has priority. However, if a vehicle from another street with the traffic sign "Give way" wishes to turn into your priority road, he/she may only drive last.
-
----
-
-#### Question 1.3.01-121-M
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**What is the right course of action?**
-
-![Question Image](images/1_3_01-121-M.png)
-
-**Options:**
-- A. I have to allow the tram to pass through
-- B. I have to allow the tractor to pass through
-- C. I may not stop and wait on the rails
-
-**Correct Answer(s):**
-- A. I have to allow the tram to pass through
-
-**Explanation:**
-You are on the priority road. The tractor must therefore wait and let you turn left first. However, you must first let the tram that continues straight ahead on the priority road pass, since straight-ahead traffic always takes precedence over traffic that wants to turn.
-
----
-
-#### Question 1.3.01-122-M
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**What is the right course of action?**
-
-![Question Image](images/1_3_01-122-M.png)
-
-**Options:**
-- A. I have to wait
-- B. [The green car] has to wait
-
-**Correct Answer(s):**
-- A. I have to wait
-
-**Explanation:**
-If you are at an intersection and you see the "Give way" traffic sign, you must wait and let the car driver pass through on the priority road.
-
----
-
-#### Question 1.3.01-123-M
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**What is the right course of action?**
-
-![Question Image](images/1_3_01-123-M.png)
-
-**Options:**
-- A. I have to wait
-- B. [The yellow car] has to wait
-
-**Correct Answer(s):**
-- A. I have to wait
-
-**Explanation:**
-You and another road user are on a turning priority road. The other vehicle follows the course of the priority road, you want to leave. Therefore, you must let the other road user drive through first.
-
----
-
-#### Question 1.3.01-124-M
-
-**Points:** 5 Points
-
-**Licenses:** Basic material, GM classes
-
-**What is the right course of action?**
-
-![Question Image](images/1_3_01-124-M.png)
-
-**Options:**
-- A. I have to wait
-- B. I may pass through the junction before [the motorbike]
-
-**Correct Answer(s):**
-- A. I have to wait
-
-**Explanation:**
-You want to cross a turning priority road. Here you must give priority to all vehicles on the priority road and wait until the priority road is free for you to cross.
 
 ---
 
@@ -13845,78 +11017,6 @@ This traffic sign alerts you about an approaching, confusing intersection or T-j
 
 ---
 
-#### Question 1.4.40-002
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**What should you remember when you see this traffic sign?**
-
-![Question Image](images/1_4_40-002.png)
-
-**Options:**
-- A. Braking distance is greater on downhill slopes than on level ground
-- B. The brakes may become less efficient with prolonged use
-- C. The brakes become more efficient when no gear is selected
-
-**Correct Answer(s):**
-- A. Braking distance is greater on downhill slopes than on level ground
-- B. The brakes may become less efficient with prolonged use
-
-**Explanation:**
-This traffic sign warns you of an incline of up to 10%. This means that you must be aware of the longer braking distance, which arises at this incline in contrast to a plane road. Since the brakes may become hot during extended braking and may lose function, it is important that the driver shifts to a lower gear to take advantage of the engine braking effect. Under no circumstances should you disengage.
-
----
-
-#### Question 1.4.40-004
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**What do you do when you see this traffic sign?**
-
-![Question Image](images/1_4_40-004.png)
-
-**Options:**
-- A. Give precedence to oncoming traffic
-- B. When there are two lanes in one direction, employ the zipper feed-in method
-- C. Where there are two lanes in one direction and you are driving on the left lane, you take absolute precedence
-
-**Correct Answer(s):**
-- A. Give precedence to oncoming traffic
-- B. When there are two lanes in one direction, employ the zipper feed-in method
-
-**Explanation:**
-Warning sign: It warns you of a narrowing of the lane in your direction of travel. If two lanes narrow to one, the zip merging takes effect. This means: there is no absolute priority; The driver of the narrowing lane must be able to merge seamlessly into the traffic.
-
----
-
-#### Question 1.4.40-005
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**You see this traffic sign. What must you reckon with?**
-
-![Question Image](images/1_4_40-005.png)
-
-**Options:**
-- A. Oncoming traffic
-- B. Dazzle from oncoming traffic at night
-- C. Oncoming traffic taking precedence
-
-**Correct Answer(s):**
-- A. Oncoming traffic
-- B. Dazzle from oncoming traffic at night
-
-**Explanation:**
-If you see this traffic sign, you as a driver will have to expect on oncoming traffic and glare from headlights. It warns you where you would not normally expect oncoming traffic: when driving on one-way streets, along construction sites or at barriers of individual lanes on highways. For black arrows, no direction has priority.
-
----
-
 #### Question 1.4.40-006
 
 **Points:** 5 Points
@@ -13939,29 +11039,6 @@ If you see this traffic sign, you as a driver will have to expect on oncoming tr
 
 **Explanation:**
 The sign will point you to a school, kindergarten or playground nearby. Here you have to drive with adapted speed and increased attention. Children could suddenly run onto the road without paying attention to the traffic. Always be ready to brake.
-
----
-
-#### Question 1.4.40-008
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What does this traffic sign combination indicate?**
-
-![Question Image](images/1_4_40-008.png)
-
-**Options:**
-- A. Danger in connection with horses
-- B. That people on horseback have priority over motor vehicles
-- C. No through-traffic because of a bridle-path
-
-**Correct Answer(s):**
-- A. Danger in connection with horses
-
-**Explanation:**
-The exclamation mark indicates danger ahead. The sign with a rider shows that you have to expect horses and riders on the road.
 
 ---
 
@@ -14019,6 +11096,8 @@ This is a danger sign warning you of a pedestrian crossing. The pedestrian cross
 **Licenses:** Basic material, GM classes
 
 **What must you do upon seeing this traffic sign?**
+
+I have to …
 
 ![Question Image](images/1_4_40-011.png)
 
@@ -14122,6 +11201,8 @@ The sign warns of danger ahead. Expect the dangerous area outside of built-up ar
 
 **What must you be prepared for when you pass these traffic signs?**
 
+That …
+
 ![Question Image](images/1_4_40-103.png)
 
 **Options:**
@@ -14182,29 +11263,6 @@ The sign warns you of a double bend. First expect a right turn, then a left turn
 
 **Explanation:**
 After this traffic sign, an incline of 10% starts. The additional sign informs about the length of the danger zone of 800 meters. The arrows to the right and left indicate that the incline starts from the sign. Without arrows it would mean that the incline begins at a distance of 800 meters.
-
----
-
-#### Question 1.4.40-107
-
-**Points:** 2 Points
-
-**Licenses:** Basic material
-
-**What do you do when you see this traffic sign?**
-
-![Question Image](images/1_4_40-107.png)
-
-**Options:**
-- A. Change down gear, if necessary
-- B. Change to a higher gear in order to maintain your speed
-- C. Brake so that your speed will not increase too much on the downhill slope
-
-**Correct Answer(s):**
-- A. Change down gear, if necessary
-
-**Explanation:**
-The traffic sign informs about a strong incline of 12%. Depending on the vehicle performance, it is necessary to shift down to a lower gear, so that you do not create a traffic obstruction and a danger to others due to driving too slowly. When you accelerate while going uphill and you don't get faster, you need to gear down.
 
 ---
 
@@ -14477,6 +11535,8 @@ The traffic sign shown is a one-lane distance beacon. The single red stripe mean
 
 **What does this traffic sign combination indicate?**
 
+A rail crossing …
+
 ![Question Image](images/1_4_40-132.png)
 
 **Options:**
@@ -14489,54 +11549,6 @@ The traffic sign shown is a one-lane distance beacon. The single red stripe mean
 
 **Explanation:**
 About 240 meters in front of you there is a railroad crossing. The level crossing ahead marker warns from this danger. Each line represents a distance of 80 m.
-
----
-
-#### Question 1.4.40-133
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What does this traffic sign combination indicate?**
-
-![Question Image](images/1_4_40-133.png)
-
-**Options:**
-- A. Icy conditions
-- B. Snowy conditions
-- C. Avalanches
-
-**Correct Answer(s):**
-- A. Icy conditions
-- B. Snowy conditions
-
-**Explanation:**
-Pay attention to sudden snow or ice in this area. Individual road sections can be unexpectedly slippery. Adjust your speed to the prevailing weather conditions.
-
----
-
-#### Question 1.4.40-134
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What must you anticipate with this road sign combination?**
-
-![Question Image](images/1_4_40-134.png)
-
-**Options:**
-- A. A dirt covered roadway
-- B. Farm livestock on the roadway
-- C. Wild animals crossing
-
-**Correct Answer(s):**
-- A. A dirt covered roadway
-- B. Farm livestock on the roadway
-
-**Explanation:**
-This combination of traffic signs indicates cattle drive, as the animals are polluting the road when passing it. For wild animals crossing there's another traffic sign.
 
 ---
 
@@ -14564,29 +11576,6 @@ The traffic signs warn you of a railroad crossing 240 meters away. From the thre
 
 ---
 
-#### Question 1.4.40-136
-
-**Points:** 2 Points
-
-**Licenses:** Basic material
-
-**What awaits you with this traffic sign combination?**
-
-![Question Image](images/1_4_40-136.png)
-
-**Options:**
-- A. A work site, commencing at a distance of approximately 100 m
-- B. A work site, ending at a distance of approximately 100 m
-- C. A work site that is approximately 100 m in length
-
-**Correct Answer(s):**
-- A. A work site, commencing at a distance of approximately 100 m
-
-**Explanation:**
-The traffic sign warns you of a construction site in a distance of 100 meters. Pay close attention to the danger zone and be ready to brake in case of traffic congestion.
-
----
-
 #### Question 1.4.40-137
 
 **Points:** 3 Points
@@ -14607,103 +11596,6 @@ The traffic sign warns you of a construction site in a distance of 100 meters. P
 
 **Explanation:**
 The combination of these traffic signs warns of sudden ice formation on this section. This often happens on bridges. Snow and ice extend the braking distance. Therefore, reduce the speed and increase the distance to the vehicle in front of you.
-
----
-
-#### Question 1.4.40-138
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What should you avoid when you see this danger sign?**
-
-![Question Image](images/1_4_40-138.png)
-
-**Options:**
-- A. Accelerating heavily
-- B. Sudden steering manoeuvres
-- C. Driving close to the vehicle in front
-
-**Correct Answer(s):**
-- A. Accelerating heavily
-- B. Sudden steering manoeuvres
-- C. Driving close to the vehicle in front
-
-**Explanation:**
-The combination of these traffic signs warns of loose chippings or gravel on this section of the route. Stones and chippings can be whirled up. Therefore, avoid strong acceleration and heavy steering movements. Keep a safe distance from the vehicle in front of you.
-
----
-
-#### Question 1.4.40-139
-
-**Points:** 2 Points
-
-**Licenses:** Basic material
-
-**What does this traffic sign combination indicate?**
-
-![Question Image](images/1_4_40-139.png)
-
-**Options:**
-- A. A moveable bridge
-- B. A ferry
-- C. Drainage works
-
-**Correct Answer(s):**
-- A. A moveable bridge
-
-**Explanation:**
-In this combination, the traffic signs warn you of a moving bridge. Watch out for passing ships, for which the bridge can be tilted up or moved.
-
----
-
-#### Question 1.4.40-140
-
-**Points:** 2 Points
-
-**Licenses:** Basic material
-
-**What must you be aware of when you see this traffic sign combination?**
-
-![Question Image](images/1_4_40-140.png)
-
-**Options:**
-- A. The road leads to the bank of a waterway
-- B. There is a risk of confusing the water surface and roadway in darkness or in poor visibility
-- C. An entrance exit point must be kept clear for amphibian vehicles
-
-**Correct Answer(s):**
-- A. The road leads to the bank of a waterway
-- B. There is a risk of confusing the water surface and roadway in darkness or in poor visibility
-
-**Explanation:**
-The combination of these traffic signs informs the car driver that the road leads to a shore. In poor visibility conditions such as fog or darkness, the water surface can be confused with a roadway.
-
----
-
-#### Question 1.4.40-141
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What must you be aware of when you see this traffic sign combination?**
-
-![Question Image](images/1_4_40-141.png)
-
-**Options:**
-- A. Avoid stopping and parking
-- B. Stones may be lying on the roadway
-- C. Vehicles in front may break suddenly
-
-**Correct Answer(s):**
-- A. Avoid stopping and parking
-- B. Stones may be lying on the roadway
-- C. Vehicles in front may break suddenly
-
-**Explanation:**
-The combination of these traffic signs warns of falling or fallen rocks, meaning stones may fall on the road or are already on the road. It is to be expected that vehicles driving ahead will brake suddenly to avoid falling rocks. In your own interest, you should not stop or park in these areas.
 
 ---
 
@@ -14775,53 +11667,6 @@ This traffic sign warns of a sharp right turn. You should be aware that oncoming
 
 **Explanation:**
 This traffic sign warns that cyclists can cross the road and could get into your lane, for example when a bike path ends and leads to the road.
-
----
-
-#### Question 1.4.40-145
-
-**Points:** 2 Points
-
-**Licenses:** Basic material
-
-**What must you anticipate with this road sign combination?**
-
-![Question Image](images/1_4_40-145.png)
-
-**Options:**
-- A. Suddenly occurring noise from aeroplanes
-- B. Other road users becoming distracted
-- C. An entrance to or exit from an aerodrome
-
-**Correct Answer(s):**
-- A. Suddenly occurring noise from aeroplanes
-- B. Other road users becoming distracted
-
-**Explanation:**
-This traffic sign informs about flying over the road. Sudden aircraft noise can scare a driver. Road users may be distracted by the aircraft and get distracted.
-
----
-
-#### Question 1.4.40-146
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What does this traffic sign combination indicate?**
-
-![Question Image](images/1_4_40-146.png)
-
-**Options:**
-- A. A pedestrian crossing
-- B. An underpass for pedestrians
-- C. An overpass for pedestrians
-
-**Correct Answer(s):**
-- A. A pedestrian crossing
-
-**Explanation:**
-This combination of road signs indicates a pedestrian crossing. At a pedestrian crossing, pedestrians have priority. The car driver has to allow them to cross the road.
 
 ---
 
@@ -14903,6 +11748,8 @@ This sign indicates that the road is very dirty and that you must watch out for 
 **Licenses:** Basic material
 
 **How should you act at a point of danger indicated by this sign?**
+
+I should …
 
 ![Question Image](images/1_4_40-150.png)
 
@@ -15018,29 +11865,6 @@ This sign says that you should expect distractions from other road users, sudden
 
 ---
 
-#### Question 1.4.40-155
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What does this traffic sign indicate?**
-
-![Question Image](images/1_4_40-155.png)
-
-**Options:**
-- A. A pedestrian crossing
-- B. An underpass for pedestrians
-- C. An overpass for pedestrians
-
-**Correct Answer(s):**
-- A. A pedestrian crossing
-
-**Explanation:**
-This shield (Attention) indicates a pedestrian crossing.
-
----
-
 #### Question 1.4.40-156
 
 **Points:** 3 Points
@@ -15141,30 +11965,6 @@ The traffic sign "Turn right here in front of the sign" only allows you to drive
 
 ---
 
-#### Question 1.4.41-005
-
-**Points:** 2 Points
-
-**Licenses:** Basic material, GM classes
-
-**What do you do when you see this traffic sign?**
-
-![Question Image](images/1_4_41-005.png)
-
-**Options:**
-- A. You must indicate left
-- B. You may only proceed to the left
-- C. You may not proceed to the left
-
-**Correct Answer(s):**
-- A. You must indicate left
-- B. You may only proceed to the left
-
-**Explanation:**
-The traffic sign "Turn left here in front of the sign" only allows to continue the drive to the left. Although there is only this one option, the change of the direction of travel needs to be indicated.
-
----
-
 #### Question 1.4.41-006
 
 **Points:** 2 Points
@@ -15235,29 +12035,6 @@ This stop is a bus stop where school buses operate at the times indicated. If yo
 
 ---
 
-#### Question 1.4.41-010
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What must you remember when you see this traffic sign?**
-
-![Question Image](images/1_4_41-010.png)
-
-**Options:**
-- A. You may not drive a motor vehicle in this pedestrian precinct
-- B. You may drive a motor vehicle at walking speed in this pedestrian precinct
-- C. Residents may drive motor vehicles in this pedestrian precinct
-
-**Correct Answer(s):**
-- A. You may not drive a motor vehicle in this pedestrian precinct
-
-**Explanation:**
-The traffic sign "pedestrian area" prohibits motor vehicles entering this area, even walking speed is prohibited. This also applies to residents. In shopping areas, additional signs often allow entry at certain times. That is not given here.
-
----
-
 #### Question 1.4.41-012
 
 **Points:** 2 Points
@@ -15278,53 +12055,6 @@ The traffic sign "pedestrian area" prohibits motor vehicles entering this area, 
 
 **Explanation:**
 The traffic sign "No Motorbikes Permitted" only applies to mopeds. It does not apply to mopeds and light motorcycles. The low speed of motorbikes would hinder the flow of traffic on this road.
-
----
-
-#### Question 1.4.41-013
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**What must you remember when you see this traffic sign?**
-
-![Question Image](images/1_4_41-013.png)
-
-**Options:**
-- A. Vehicles may come out of this road
-- B. You may not enter this road
-- C. You may enter this road
-
-**Correct Answer(s):**
-- A. Vehicles may come out of this road
-- B. You may not enter this road
-
-**Explanation:**
-The traffic sign "Do not enter" forbids the entrance to the street or road without exception for all vehicles including bicycles. Bicycles may only enter if permitted by an additional sign. Vehicles come out of this lane. It always appears at the exit of a one-way street or the end of a motorway exit.
-
----
-
-#### Question 1.4.41-014
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**What must you remember when you see this traffic sign?**
-
-![Question Image](images/1_4_41-014.png)
-
-**Options:**
-- A. You may not stop
-- B. You may stop for loading and unloading
-- C. You may stop to let passengers out
-
-**Correct Answer(s):**
-- A. You may not stop
-
-**Explanation:**
-The traffic sign "Absolutely no stopping" prohibits drivers to wait or stop, unless it is due to the traffic situation, such as a red traffic light or another compelling traffic situation. It's prohibited to let people enter or exit or to load/unload the vehicle.
 
 ---
 
@@ -15352,30 +12082,6 @@ The sign "No parking. Waiting is allowed." sign allows you to wait for up to thr
 
 ---
 
-#### Question 1.4.41-016
-
-**Points:** 2 Points
-
-**Licenses:** Basic material, GM classes
-
-**What is permitted where you see these traffic signs?**
-
-![Question Image](images/1_4_41-016.png)
-
-**Options:**
-- A. Severely disabled persons with the appropriate numbered parking permit may park here
-- B. Anyone is allowed to stop to pick up or drop passengers
-- C. With a parking ticket from a parking-ticket machine (Parkscheinautomat), anyone is allowed to park here for an unlimited period
-
-**Correct Answer(s):**
-- A. Severely disabled persons with the appropriate numbered parking permit may park here
-- B. Anyone is allowed to stop to pick up or drop passengers
-
-**Explanation:**
-The sign "No parking. Waiting is allowed." allows you to stop in order to let people get in and out, or to load and unload. The parking lot is reserved for a car driver with a disability card and a personalized parking card. Only these people have the right to park in this place and are allowed to let illegally parked vehicles be towed away.
-
----
-
 #### Question 1.4.41-017
 
 **Points:** 3 Points
@@ -15383,6 +12089,8 @@ The sign "No parking. Waiting is allowed." allows you to stop in order to let pe
 **Licenses:** Basic material, GM classes
 
 **What is true in the case of this traffic sign combination?**
+
+I have to give way while also …
 
 ![Question Image](images/1_4_41-017.png)
 
@@ -15431,6 +12139,8 @@ Vehicular traffic other than cyclists is not allowed to use cycle lanes unless p
 
 **What is true in relation to yellow road markings?**
 
+Yellow road markings …
+
 **Options:**
 - A. - are only applied temporarily (at construction sites for example)
 - B. - replace the validity of white road markings
@@ -15452,6 +12162,8 @@ Yellow lane markings are placed temporarily, e.g. to change the course of the la
 **Licenses:** Basic material, GM classes
 
 **What is true in this situation?**
+
+I may …
 
 ![Question Image](images/1_4_41-020-M.png)
 
@@ -15525,6 +12237,8 @@ The one-way street sign also applies to cyclists, but with this traffic sign com
 
 **This traffic sign is displayed on the right-hand kerbside. What does it mean?**
 
+I may …
+
 ![Question Image](images/1_4_41-023.png)
 
 **Options:**
@@ -15549,6 +12263,8 @@ The traffic sign indicates an absolute no-stopping zone in the area in front of 
 
 **This traffic sign is displayed on the right-hand kerbside. What does it indicate?**
 
+It indicates …
+
 ![Question Image](images/1_4_41-024.png)
 
 **Options:**
@@ -15572,6 +12288,8 @@ The traffic sign signals the beginning of an absolute prohibition to stop from t
 
 **What do you have to be aware of when you see with this traffic sign?**
 
+In the area after this traffic sign, I …
+
 ![Question Image](images/1_4_41-025.png)
 
 **Options:**
@@ -15594,6 +12312,8 @@ The traffic sign indicates an absolute no-stopping zone in this area. You are no
 **Licenses:** Basic material, GM classes
 
 **What is the right thing in this situation?**
+
+I may pass through the narrow point …
 
 ![Question Image](images/1_4_41-026-M.png)
 
@@ -15642,6 +12362,8 @@ The absolute stopping ban only applies on working days. You are allowed to stop 
 
 **What applies at this junction?**
 
+I may cautiously …
+
 ![Question Image](images/1_4_41-028-M.png)
 
 **Options:**
@@ -15665,6 +12387,8 @@ You do not necessarily have to stop at the traffic sign “Give way” and you c
 **Licenses:** Basic material, GM classes
 
 **What does this road sign indicate?**
+
+On this road, vehicles of any kind may …
 
 ![Question Image](images/1_4_41-029.png)
 
@@ -15793,29 +12517,6 @@ The “green arrow” next to the red traffic light signals that you can turn ri
 You are not allowed to enter a street with this traffic sign because it indicates a pedestrian zone. This may only be used by pedestrians. 
 
 The traffic sign means “Entry prohibited”. Driving into the signposted area is therefore prohibited.
-
----
-
-#### Question 1.4.41-102
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What do you do when you see this traffic sign?**
-
-![Question Image](images/1_4_41-102.png)
-
-**Options:**
-- A. You must give precedence to oncoming traffic
-- B. You are not allowed to turn
-- C. You take precedence over oncoming traffic
-
-**Correct Answer(s):**
-- A. You must give precedence to oncoming traffic
-
-**Explanation:**
-The road is too narrow for two lanes. The traffic sign regulates the right of way. The oncoming traffic is granted priority. If you are met by vehicles, you must stop early and allow oncoming traffic to pass.
 
 ---
 
@@ -16038,6 +12739,8 @@ The traffic sign "Do not enter" forbids car drivers to enter this road with vehi
 
 **What does this traffic sign indicate?**
 
+The start of a zone with …
+
 ![Question Image](images/1_4_41-124.png)
 
 **Options:**
@@ -16085,6 +12788,8 @@ In a traffic calming zone with shops, road users are often distracted by the dis
 
 **What does this traffic sign indicate?**
 
+The end of a zone with …
+
 ![Question Image](images/1_4_41-126.png)
 
 **Options:**
@@ -16119,30 +12824,6 @@ This traffic sign indicates the end of an area in which the permitted speed was 
 
 **Explanation:**
 Due to the additional sign, the maximum permissible speed of 60 km/h applies only in wet conditions. Decrease the speed of your vehicle accordingly, if the entire roadway is covered with a thin film of water and therefore counts as wet. If the road is dry or only damp, you are also allowed to drive faster than 60 km/h as a car driver.
-
----
-
-#### Question 1.4.41-128
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What do you do when you see this traffic sign?**
-
-![Question Image](images/1_4_41-128.png)
-
-**Options:**
-- A. You must drive at least at a speed of 60 km/h, weather and traffic conditions permitting
-- B. You may not use this road if you cannot or are not allowed to drive at least 60 km/h
-- C. You are not allowed to drive faster than 60 km/h
-
-**Correct Answer(s):**
-- A. You must drive at least at a speed of 60 km/h, weather and traffic conditions permitting
-- B. You may not use this road if you cannot or are not allowed to drive at least 60 km/h
-
-**Explanation:**
-This traffic sign dictates that you have to drive here at least at a speed of 60 km/h. Driving slower is only allowed if traffic safety requires it. A car driver may not use this road if he/she cannot or is not allowed to drive that fast due to the vehicle or its load or due to lack of personal abilities.
 
 ---
 
@@ -16215,29 +12896,6 @@ With this traffic sign the car driver is prohibited to overtake multi-lane vehic
 
 ---
 
-#### Question 1.4.41-132
-
-**Points:** 2 Points
-
-**Licenses:** Basic material
-
-**What does this traffic sign indicate?**
-
-![Question Image](images/1_4_41-132.png)
-
-**Options:**
-- A. End of speed restriction
-- B. A prohibition to drive faster than 60 km/h
-- C. Start of speed restriction
-
-**Correct Answer(s):**
-- A. End of speed restriction
-
-**Explanation:**
-This traffic sign indicates the end of the speed limit of 60 km/h. The car driver may drive at the usual speed again.
-
----
-
 #### Question 1.4.41-133
 
 **Points:** 2 Points
@@ -16269,6 +12927,8 @@ This traffic sign cancels all road restrictions. For example, road restrictions 
 **Licenses:** Basic material
 
 **What do these traffic signs indicate?**
+
+No stopping …
 
 ![Question Image](images/1_4_41-134.png)
 
@@ -16378,77 +13038,6 @@ Vehicles driving in the roundabout have right of way. Indicating when entering t
 
 ---
 
-#### Question 1.4.41-142
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What does this traffic sign mean?**
-
-![Question Image](images/1_4_41-142.png)
-
-**Options:**
-- A. Stopping on the roundabout is forbidden
-- B. You must indicate when entering the roundabout
-- C. You are only allowed to drive at walking speed
-
-**Correct Answer(s):**
-- A. Stopping on the roundabout is forbidden
-
-**Explanation:**
-You have to give priority to the vehicles driving in the roundabout. In the roundabout there is always an absolute stopping restriction. You only indicate when you leave a roundabout. This helps other cars to enter the roundabout. A general driving with walking speed in the roundabout is not required.
-
----
-
-#### Question 1.4.41-143
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**What does this traffic sign mean?**
-
-![Question Image](images/1_4_41-143.png)
-
-**Options:**
-- A. You must give way to vehicles in the roundabout
-- B. You must indicate when leaving the roundabout
-- C. You must indicate when entering the roundabout
-
-**Correct Answer(s):**
-- A. You must give way to vehicles in the roundabout
-- B. You must indicate when leaving the roundabout
-
-**Explanation:**
-The traffic signs indicate that the drivers in the roundabout have priority. They also show that you do not need to indicate when entering the roundabout, as motorists can only enter the circle to the right. As soon as you leave the roundabout, you will need to indicate that to make it easier for other road users to enter the roundabout.
-
----
-
-#### Question 1.4.41-144
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**What must you do when you see this combination of traffic signs?**
-
-![Question Image](images/1_4_41-144.png)
-
-**Options:**
-- A. You must indicate right to leave the roundabout
-- B. When entering the roundabout, you must give way
-- C. You must enter to the left
-
-**Correct Answer(s):**
-- A. You must indicate right to leave the roundabout
-- B. When entering the roundabout, you must give way
-
-**Explanation:**
-When driving in, you must give priority to the vehicles in that are already in the roundabout. The circle may only be entered through the right. You only indicate when leaving the roundabout. This regulation makes it easier for drivers to enter the roundabout. When recognizing the turn signal, they can decide whether they can already enter the circle with due regard for due diligence.
-
----
-
 #### Question 1.4.41-145
 
 **Points:** 2 Points
@@ -16479,6 +13068,8 @@ This traffic sign identifies a cycle path that cyclists must use but is prohibit
 **Licenses:** Basic material
 
 **What does this traffic sign combination indicate?**
+
+100 m ahead is a traffic sign saying …
 
 ![Question Image](images/1_4_41-146.png)
 
@@ -16519,29 +13110,6 @@ The traffic sign "Footway" marks paths which may be used exclusively by pedestri
 
 ---
 
-#### Question 1.4.41-148
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**What vehicles are permitted to use this road?**
-
-![Question Image](images/1_4_41-148.png)
-
-**Options:**
-- A. Cycles and motorcycles that are pushed
-- B. Motor vehicles
-- C. Electric-powered vehicles
-
-**Correct Answer(s):**
-- A. Cycles and motorcycles that are pushed
-
-**Explanation:**
-The traffic sign "No vehicles of any kind permitted" includes all vehicles. Only motor bicycles such as motorcycles and scooters and bicycles may be pushed here.
-
----
-
 #### Question 1.4.41-149
 
 **Points:** 3 Points
@@ -16563,52 +13131,6 @@ The traffic sign "No vehicles of any kind permitted" includes all vehicles. Only
 
 **Explanation:**
 Since the traffic sign "Footway" is combined here with the additional sign "Delivery vehicles only", a distributor may drive on a road that is marked this way. You have to drive at walking speed, regardless of whether pedestrians are visible or not. Pedestrians have priority, you should be especially considerate of them.
-
----
-
-#### Question 1.4.41-150
-
-**Points:** 2 Points
-
-**Licenses:** Basic material
-
-**What must you do upon seeing this traffic sign?**
-
-![Question Image](images/1_4_41-150.png)
-
-**Options:**
-- A. I may not perform a U-turn here
-- B. I am in a cul-de-sac and have to turn around
-- C. I may not turn left here
-
-**Correct Answer(s):**
-- A. I may not perform a U-turn here
-
-**Explanation:**
-This traffic sign indicates the prohibition to turn in order to drive in the opposite direction. Turning left, however, is allowed. This traffic sign does not only apply to dead ends.
-
----
-
-#### Question 1.4.41-151
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What does this traffic sign indicate?**
-
-![Question Image](images/1_4_41-151.png)
-
-**Options:**
-- A. I may not drive faster than 60 km/h
-- B. There is absolutely no problem in driving at 60 km/h
-- C. The recommended minimum speed is 60 km/h
-
-**Correct Answer(s):**
-- A. I may not drive faster than 60 km/h
-
-**Explanation:**
-Starting from these traffic signs a maximum of 60 km/h may be driven, regardless of the weather conditions. In bad weather conditions, the speed must be reduced further. However, the traffic sign does not say that 60 km/h must always be driven in order to stay safe. There is no traffic sign for a recommended minimum speed.
 
 ---
 
@@ -16683,29 +13205,6 @@ This traffic sign shows you a riding path. Here riders move with their horses. O
 
 ---
 
-#### Question 1.4.41-155
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What must you do upon seeing this traffic sign?**
-
-![Question Image](images/1_4_41-155.png)
-
-**Options:**
-- A. - stop and give way
-- B. - stop only if there is a stop line
-- C. - stop only if there is cross-wise moving traffic
-
-**Correct Answer(s):**
-- A. - stop and give way
-
-**Explanation:**
-The sign "Stop! Yield to cross traffic" requires you to stop and thereby slow down the vehicle to a complete stop. It doesn't matter if there is a stop line or if cross traffic is coming.
-
----
-
 #### Question 1.4.41-156
 
 **Points:** 4 Points
@@ -16713,6 +13212,8 @@ The sign "Stop! Yield to cross traffic" requires you to stop and thereby slow do
 **Licenses:** Basic material, GM classes
 
 **What do you have to do in this traffic situation?**
+
+I have to …
 
 ![Question Image](images/1_4_41-156.png)
 
@@ -16726,52 +13227,6 @@ The sign "Stop! Yield to cross traffic" requires you to stop and thereby slow do
 
 **Explanation:**
 At the traffic sign "Stop! Yield to cross traffic" you have to stop and give way. You always have to stop, even if there is no cross traffic. Since there is no stop line, stop at the line of sight. From the line of sight, you can see the street you want to enter.
-
----
-
-#### Question 1.4.41-157
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What do you have to do in this traffic situation?**
-
-![Question Image](images/1_4_41-157.png)
-
-**Options:**
-- A. - stop at the stop line and give way
-- B. - stop only at the stop sign
-- C. - stop only if there is cross-wise moving traffic
-
-**Correct Answer(s):**
-- A. - stop at the stop line and give way
-
-**Explanation:**
-The traffic sign "Stop! Yield to cross traffic!" requires that you stop and give way. Since there is a stop line, you must stop at the stop line. If there is no stop line, you must stop at the line of sight and your wheels have to stop completely. You always have to stop, even if there is no cross traffic.
-
----
-
-#### Question 1.4.41-158
-
-**Points:** 2 Points
-
-**Licenses:** Basic material, GM classes
-
-**You are driving along a priority road. Which traffic sign ends your right of way?**
-
-![Question Image](images/1_4_41-158.png)
-
-**Options:**
-- A. 1
-- B. 2
-- C. 3
-
-**Correct Answer(s):**
-- A. 1
-
-**Explanation:**
-Example 1 means "Yield", you must give priority to other road users. Sign 2 grants you right of way at the next intersection. Sign 3 only warns of a danger zone.
 
 ---
 
@@ -16829,6 +13284,8 @@ This traffic sign prescribes from which side you have to circuit the obstacle. Y
 **Licenses:** Basic material
 
 **What applies in the area 15 m in front of and behind this traffic sign?**
+
+I may …
 
 ![Question Image](images/1_4_41-161.png)
 
@@ -16901,6 +13358,8 @@ The traffic sign indicates a taxi stand. There is basically a stopping restricti
 
 **What does this traffic sign combination indicate?**
 
+The road signposted like this …
+
 ![Question Image](images/1_4_41-164.png)
 
 **Options:**
@@ -16924,6 +13383,8 @@ This sign means "Danger zone" and the additional sign stands for "Winter sports 
 
 **What do you have to be aware of in this traffic situation?**
 
+I may …
+
 ![Question Image](images/1_4_41-165.png)
 
 **Options:**
@@ -16939,30 +13400,6 @@ You must not drive over the lane boundary (solid line) to the left, which is loc
 
 ---
 
-#### Question 1.4.41-166
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**What must you be aware of on this priority road?**
-
-![Question Image](images/1_4_41-166.png)
-
-**Options:**
-- A. Parking is prohibited
-- B. You may not cross the lane marking
-- C. Parking is permitted if there is a clear space of at least 3 m between a parked car and the lane marking
-
-**Correct Answer(s):**
-- A. Parking is prohibited
-- B. You may not cross the lane marking
-
-**Explanation:**
-The solid line in the middle between the two lanes prohibits crossing or crossing this line. It also prohibits parking on priority roads outside of built-up areas.
-
----
-
 #### Question 1.4.41-167
 
 **Points:** 3 Points
@@ -16970,6 +13407,8 @@ The solid line in the middle between the two lanes prohibits crossing or crossin
 **Licenses:** Basic material
 
 **You want to overtake. What is the right thing to do?**
+
+I may …
 
 ![Question Image](images/1_4_41-167.png)
 
@@ -17087,6 +13526,8 @@ Cyclists, light electric vehicles and other authorized vehicles may not drive mo
 
 **What situation applies according to this traffic sign?**
 
+A maximum speed limit of 30 km/h, which …
+
 ![Question Image](images/1_4_41-172.png)
 
 **Options:**
@@ -17109,6 +13550,8 @@ The additional sign limits the speed limit between 10 pm and 6 am.
 **Licenses:** Basic material
 
 **What should you do when you see this road sign?**
+
+I must …
 
 ![Question Image](images/1_4_41-173.png)
 
@@ -17201,6 +13644,8 @@ On a road with such a traffic sign you are not allowed to exceed the maximum per
 
 **What does this traffic sign indicate?**
 
+Priority …
+
 ![Question Image](images/1_4_42-001.png)
 
 **Options:**
@@ -17247,6 +13692,8 @@ The traffic sign indicates that the motorway starts here. This also gives effect
 
 **What do the white markings on the road mean in this situation?**
 
+The white markings …
+
 ![Question Image](images/1_4_42-009-M.png)
 
 **Options:**
@@ -17269,6 +13716,8 @@ At intersections and junctions with “right before left” regulation, especial
 **Licenses:** Basic material, GM classes
 
 **What is the rule created by the road markings in this situation?**
+
+I have to …
 
 ![Question Image](images/1_4_42-010-M.png)
 
@@ -17342,29 +13791,6 @@ The traffic sign “One-time right of way” signals to you that you have the ri
 
 ---
 
-#### Question 1.4.42-101
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**Which traffic sign gives right of way at the next crossroads?**
-
-![Question Image](images/1_4_42-101.png)
-
-**Options:**
-- A. Traffic sign 1
-- B. Traffic sign 2
-- C. Traffic sign 3
-
-**Correct Answer(s):**
-- A. Traffic sign 1
-
-**Explanation:**
-Only the first traffic sign gives you right of way at the next intersection. The second traffic sign, however, indicates the end of the priority road and traffic sign number three regulates the right of way at a bottleneck.
-
----
-
 #### Question 1.4.42-102
 
 **Points:** 3 Points
@@ -17409,29 +13835,6 @@ The correct traffic sign to observe the right of way is number two. Number one i
 
 **Explanation:**
 On priority roads outside of built-up areas, you may: 1. wait at the right side of the road; 2. park on a hard shoulder. On the other hand, parking on the road is prohibited. Parking vehicles constitute a hindrance and/or danger to flowing traffic, since vehicles are traveling much faster here than within the closed local area. Since a hard shoulder is not considered a lane, you may use it for parking. If there is a possibility to dodge on a hard shoulder, you should also use this for waiting shortly.
-
----
-
-#### Question 1.4.42-106
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What ends here?**
-
-![Question Image](images/1_4_42-106.png)
-
-**Options:**
-- A. A priority road
-- B. A controlled parking zone
-- C. All previous zonal prohibitions
-
-**Correct Answer(s):**
-- A. A priority road
-
-**Explanation:**
-This traffic sign announces the change of a priority rule. It marks the end of the previous priority route. The signs "Give way" and "Stop! Give way!" that you can find on intersections and T-junctions, have a similar meaning.
 
 ---
 
@@ -17692,77 +14095,6 @@ The diversion arrow points out to you as a car driver that you are on a traffic 
 
 ---
 
-#### Question 1.4.42-129
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**During daylight, you enter a lit tunnel marked like this. What do you do?**
-
-![Question Image](images/1_4_42-129.png)
-
-**Options:**
-- A. I switch on the dipped headlights
-- B. I do not have to switch on the lights
-- C. I switch on the side lights
-
-**Correct Answer(s):**
-- A. I switch on the dipped headlights
-
-**Explanation:**
-As the car driver, you must turn on the low beam. The daytime lights are not enough, because the light conditions in the tunnel cannot be compared to daylight. You are obliged to make your vehicle seen.
-
----
-
-#### Question 1.4.42-130
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**What does this traffic sign indicate?**
-
-![Question Image](images/1_4_42-130.png)
-
-**Options:**
-- A. There may be a vehicle in the next emergency bay
-- B. In case of breakdown, you should stop in the emergency bay indicated
-- C. You may stop here to have a break
-
-**Correct Answer(s):**
-- A. There may be a vehicle in the next emergency bay
-- B. In case of breakdown, you should stop in the emergency bay indicated
-
-**Explanation:**
-This traffic sign shows you an emergency lay-by. There you can and should wait if you have a breakdown. It's possible that there's already a vehicle there. For breaks an emergency lay-by may not be used.
-
----
-
-#### Question 1.4.42-131
-
-**Points:** 4 Points
-
-**Licenses:** Basic material
-
-**What do you have to do when you see this traffic sign?**
-
-![Question Image](images/1_4_42-131.png)
-
-**Options:**
-- A. Take off your sunglasses
-- B. Switch on dipped headlights
-- C. Switch on the hazard warning lights
-
-**Correct Answer(s):**
-- A. Take off your sunglasses
-- B. Switch on dipped headlights
-
-**Explanation:**
-This traffic sign is located in front of the entrance to a tunnel. Turn on the low beam and remove sunglasses for unrestricted visibility.
-
----
-
 #### Question 1.4.42-132
 
 **Points:** 4 Points
@@ -17794,6 +14126,8 @@ Even a brightly lit tunnel cannot reach daylight conditions, so you need to driv
 
 **What does this traffic sign combination indicate?**
 
+The end of …
+
 ![Question Image](images/1_4_42-133.png)
 
 **Options:**
@@ -17806,30 +14140,6 @@ Even a brightly lit tunnel cannot reach daylight conditions, so you need to driv
 
 **Explanation:**
 The traffic sign points to the end of the traffic-calming zone. Now higher speed rules apply again. As a car driver, you have no right of way when you leave and must be careful when entering.
-
----
-
-#### Question 1.4.42-134
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What does this traffic road sign mean?**
-
-![Question Image](images/1_4_42-134.png)
-
-**Options:**
-- A. Priority road
-- B. No parking on the carriageway outside of settlements
-- C. Expressway
-
-**Correct Answer(s):**
-- A. Priority road
-- B. No parking on the carriageway outside of settlements
-
-**Explanation:**
-You drive on a priority road. The traffic sign is repeated at each intersection or T-junction where you have priority. Outside built-up areas, parking on priority roads is prohibited. On these roads people drive relatively fast and parking vehicles would be a hindrance or a threat.
 
 ---
 
@@ -17879,29 +14189,6 @@ The priority road is turning due to the additional sign. It's a turning priority
 
 ---
 
-#### Question 1.4.42-137
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**What is the correct action on roads with these types of protective cycle lanes?**
-
-![Question Image](images/1_4_42-137.png)
-
-**Options:**
-- A. - drive on the protective lanes when necessary, if there is no risk to cyclists
-- B. - in no event drive on the protective lanes
-- C. - use the protective lanes to assist parking
-
-**Correct Answer(s):**
-- A. - drive on the protective lanes when necessary, if there is no risk to cyclists
-
-**Explanation:**
-The directional sign indicates the safe area for cyclists. As the vehicle driver, you may only drive on the designated bicycle lane if a risk to cyclists is ruled out. Parking is strictly prohibited here.
-
----
-
 #### Question 1.4.42-138
 
 **Points:** 4 Points
@@ -17948,31 +14235,6 @@ On pedestrian crossings pedestrians have precedence, so vehicles should always d
 
 **Explanation:**
 The traffic sign 'crossing guard', formerly school crossing guards, means that traffic assistance regulates traffic. They are allowed to stop traffic to allow children to cross the road. You need to be prepared for the flow of traffic to stop and for children to walk on the road more often than usual.
-
----
-
-#### Question 1.4.42-140
-
-**Points:** 4 Points
-
-**Licenses:** Basic material, GM classes
-
-**What applies according to this traffic sign?**
-
-![Question Image](images/1_4_42-140.png)
-
-**Options:**
-- A. I have to drive at walking speed
-- B. I may not impede pedestrians
-- C. I may only park on designated places
-
-**Correct Answer(s):**
-- A. I have to drive at walking speed
-- B. I may not impede pedestrians
-- C. I may only park on designated places
-
-**Explanation:**
-Within traffic calming zones you are allowed to travel at a maximum walking speed of 4 to 7 km/h, which means first gear, without giving gas. The street may be used completely by pedestrians. Children are allowed to play in the street. Be especially attentive and ready to brake. Pedestrians must not be impeded or endangered, you may have to wait. Since playing on the street is allowed here, you have to pay more attention to children. You are only allowed to park on marked areas.
 
 ---
 
@@ -18055,6 +14317,8 @@ When you see this traffic sign, you approach a customs office. This means that y
 
 **What is correct in this situation?**
 
+At this point …
+
 ![Question Image](images/1_4_42-144.png)
 
 **Options:**
@@ -18077,6 +14341,8 @@ The village sign indicates the end of a closed village in the lower part. The up
 **Licenses:** Basic material
 
 **What do you have to observe in a traffic situation like this one?**
+
+I may …
 
 ![Question Image](images/1_4_42-145.png)
 
@@ -18126,6 +14392,8 @@ If you are driving a vehicle, you may only stop in an emergency stop and breakdo
 
 **You are driving on a road that has a protective lane for cyclists. How may you use the protective lane?**
 
+If there is no risk to cyclists, I may …
+
 ![Question Image](images/1_4_42-147-M.png)
 
 **Options:**
@@ -18172,51 +14440,6 @@ Red and white warning signs point to vehicles with excess width (e.g., abnormal 
 ### 1.5.01 Chapter Environmental Protection
 
 
-#### Question 1.5.01-001
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**What must you remember in the interests of environmental protection?**
-
-**Options:**
-- A. To avoid running the engine unnecessarily when you are stationary
-- B. To avoid driving back and forth unnecessarily
-- C. To drive with high revolutions per minute too often
-
-**Correct Answer(s):**
-- A. To avoid running the engine unnecessarily when you are stationary
-- B. To avoid driving back and forth unnecessarily
-
-**Explanation:**
-In the interests of environmental protection, you as a car driver must pay attention to the following: 1. Avoid driving unnecessarily; 2. Operate the engine evenly at medium speed; 3. Shut off the engine during extended periods of idling - after about a minute. In general, running the engine at idle will result in faster engine wear and wastes energy. You should therefore warm the engine in medium speed range and possibly stay in this area. High engine speeds lead to increased fuel consumption and therefore pollute the environment.
-
----
-
-#### Question 1.5.01-003
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**What must be regularly serviced to prevent high fuel consumption and excessive pollutant emission?**
-
-**Options:**
-- A. Engine air filter
-- B. Carburettor or fuel-injection system
-- C. Ignition system
-
-**Correct Answer(s):**
-- A. Engine air filter
-- B. Carburettor or fuel-injection system
-- C. Ignition system
-
-**Explanation:**
-The fuel consumption of a vehicle should be as low as possible. As a car driver, you should therefore regularly check and maintain all the components of your vehicle that are important for fuel consumption. These are, for example, the ignition and injection system and the engine air filter and the carburetor.
-
----
-
 #### Question 1.5.01-004
 
 **Points:** 3 Points
@@ -18239,28 +14462,6 @@ Too low air pressure in the tire as well leads to increased fuel consumption. Th
 
 ---
 
-#### Question 1.5.01-005
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**When should you switch off the engine to save fuel and reduce pollution?**
-
-**Options:**
-- A. When you have to wait in a traffic jam for a long time
-- B. When you have to wait at level crossings or building sites
-- C. When you stop at a "STOP" sign
-
-**Correct Answer(s):**
-- A. When you have to wait in a traffic jam for a long time
-- B. When you have to wait at level crossings or building sites
-
-**Explanation:**
-In order to avoid unnecessary consumption of gasoline, the engine should be switched off in certain situations. These include, for example, moments in traffic jams or in front of level crossings. Although there is an increased consumption during starting, it is compensated again starting from a downtime of one minute. You should not turn off the engine at a stop sign.
-
----
-
 #### Question 1.5.01-006
 
 **Points:** 4 Points
@@ -18268,6 +14469,8 @@ In order to avoid unnecessary consumption of gasoline, the engine should be swit
 **Licenses:** Basic material, GM classes
 
 **Your vehicle loses oil. How much drinking water can be polluted by a single drop of oil?**
+
+Up to …
 
 **Options:**
 - A. 600 litres
@@ -18304,49 +14507,6 @@ Inhaling fuel vapors is harmful to your health. Therefore, make sure that the di
 
 ---
 
-#### Question 1.5.01-008
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**The engine and exhaust system of a vehicle have been "souped up". What could be the effects?**
-
-**Options:**
-- A. Increased noise pollution
-- B. Increased pollutant emission
-- C. Considerable reduction in fuel consumption
-
-**Correct Answer(s):**
-- A. Increased noise pollution
-- B. Increased pollutant emission
-
-**Explanation:**
-A souped-up engine and muffler provide increased noise pollution. In addition, the vehicle consumes more fuel. On top of that, exhaust emissions are increased and pollute the environment. In the worst case, the driver can expect a withdrawal of the operating license.
-
----
-
-#### Question 1.5.01-009
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**How can you reduce the noise made by a car?**
-
-**Options:**
-- A. By driving at a low engine speed
-- B. By using all-terrain tyres
-- C. By removing the air filter
-
-**Correct Answer(s):**
-- A. By driving at a low engine speed
-
-**Explanation:**
-In the low-speed speed range, the engine runs quieter than in high-revving areas. Deep-tread tires and driving without air filters also cause noise pollution. A driving style predominantly in the low-speed range saves fuel, is environmentally friendly and quiet. The minimum speeds must, however, be met, otherwise the engine runs twitchy, is cogging and sputtering. The lower the speed at which the engine is still running without cogging, the lower the noise.
-
----
-
 #### Question 1.5.01-010
 
 **Points:** 3 Points
@@ -18369,69 +14529,6 @@ Waste oils, lubricants and vehicle batteries can be disposed of properly in the 
 
 ---
 
-#### Question 1.5.01-011
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**How can you drive fuel-efficiently when travelling at a constant speed?**
-
-**Options:**
-- A. By using cruise control
-- B. By driving at a low engine speed
-- C. By driving at a high engine speed
-
-**Correct Answer(s):**
-- A. By using cruise control
-- B. By driving at a low engine speed
-
-**Explanation:**
-At constant speed, you can save fuel with the following measures: 1. by driving evenly in the low speed range; 2. by using the cruise control. The low speed range is just above the minimum speed that the engine needs for its optimal performance. If you drive below that, the engine is cogging; if you drive over it the fuel consumption increases in the high-speed range due to the engine performance. With steady driving in the low-speed speed range, the engine runs smoothly and with low fuel consumption. Cruise control allows a uniform driving style and relieves the / the car driver.
-
----
-
-#### Question 1.5.01-012
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**At which engine speed range will fuel consumption be lower?**
-
-**Options:**
-- A. At low engine speed
-- B. At high engine speed
-
-**Correct Answer(s):**
-- A. At low engine speed
-
-**Explanation:**
-An engine consumes the least fuel in the speed range just above the minimum speed. This is the so-called low-speed speed range. When driving in the low-speed range, the speed should always be above the idle speed. An engine below the minimum speed runs twitchy, is cogging, sputtering or turns off. As a rule of thumb, the lower the speed at which the engine runs without cogging, the more fuel can be saved.
-
----
-
-#### Question 1.5.01-013
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**You have to wait because of a closed rail-crossing barrier. How can you now help protect the environment and save fuel?**
-
-**Options:**
-- A. By switching off the engine
-- B. By switching off the automatic start-stop
-- C. By letting the engine idle
-
-**Correct Answer(s):**
-- A. By switching off the engine
-
-**Explanation:**
-When waiting in front of closed gates it is recommended to switch off the engine. On the one hand you save fuel and thus money, on the other hand, a switched-off engine is environmentally friendly. A pure gearshift to idle is not recommended, as even at idle the engine does not turn off and continues to use fuel.
-
----
-
 #### Question 1.5.01-014
 
 **Points:** 3 Points
@@ -18439,6 +14536,8 @@ When waiting in front of closed gates it is recommended to switch off the engine
 **Licenses:** Basic material
 
 **What measures help protect the environment?**
+
+Using …
 
 **Options:**
 - A. - low-resistance tyres
@@ -18451,28 +14550,6 @@ When waiting in front of closed gates it is recommended to switch off the engine
 
 **Explanation:**
 Turning the air conditioning off saves fuel as well. Low rolling resistance tires are designed for lower rolling resistance and can save fuel. Low-friction oils are synthetic oils with improved flow behavior, the so-called viscosity. This lubricates the engine faster and better and reduces friction. This also leads to a noticeable saving of fuel. Only oils approved by the engine/vehicle manufacturer should be used to prevent engine damage.
-
----
-
-#### Question 1.5.01-015
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**What should you do to protect the environment?**
-
-**Options:**
-- A. - a lot of smoke is coming from the exhaust, I should arrange for the motor vehicle to be checked
-- B. - waiting for prolonged periods, I should switch off the engine
-- C. - driving, I should use the upper engine speed range
-
-**Correct Answer(s):**
-- A. - a lot of smoke is coming from the exhaust, I should arrange for the motor vehicle to be checked
-- B. - waiting for prolonged periods, I should switch off the engine
-
-**Explanation:**
-You should avoid driving at high speeds. If the vehicle develops smoke, have it checked and repaired in a workshop.
 
 ---
 
@@ -18507,6 +14584,8 @@ Regular vehicle maintenance helps to ensure road safety, low fuel consumption an
 
 **In which situations should you switch off the engine to save fuel and reduce environmental pollution?**
 
+When …
+
 **Options:**
 - A. - it is foreseeable that I will have to wait longer in a traffic jam
 - B. - I have to wait at a gated level crossing
@@ -18518,137 +14597,6 @@ Regular vehicle maintenance helps to ensure road safety, low fuel consumption an
 
 **Explanation:**
 You should turn off the engine before a gated railway crossing or if you are in a traffic jam, as you cannot accurately estimate the length of the waiting time. This way you can reduce your environmental impact and save fuel at the same time.
-
----
-
-#### Question 1.5.01-102
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What can cause unnecessary noise pollution when driving?**
-
-**Options:**
-- A. Unnecessarily fast acceleration
-- B. A defective exhaust
-- C. Driving at low revolutions per minute
-
-**Correct Answer(s):**
-- A. Unnecessarily fast acceleration
-- B. A defective exhaust
-
-**Explanation:**
-If you drive at high speed or your muffler is defective, the noise level is increased. Low-speed driving also reduces fuel consumption. A defective muffler should be repaired in a workshop.
-
----
-
-#### Question 1.5.01-103
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**How should you change gears in order to drive with particular consideration to the environment and fuel saving?**
-
-**Options:**
-- A. Change to a higher gear as early as possible
-- B. Change to a lower gear as late as possible
-- C. Change gears only when reaching the upper revolution limit
-
-**Correct Answer(s):**
-- A. Change to a higher gear as early as possible
-- B. Change to a lower gear as late as possible
-
-**Explanation:**
-Changing gears environmentally friendly means to upshift early and shift down late. Do not drive the gears into the upper speeds, because this leads to the highest fuel consumption. You should start in first gear and then switch directly to second gear if possible. However, in some traffic situations, such as on the highway acceleration lane or while overtaking, it is necessary to drive with high speed. Of course you should do this in such a situation.
-
----
-
-#### Question 1.5.01-104
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What is important to avoid pollution and to save energy when driving?**
-
-**Options:**
-- A. Check the fuel consumption regularly
-- B. Have the engine tuning checked regularly
-- C. Wash the engine regularly, at least four times a year
-
-**Correct Answer(s):**
-- A. Check the fuel consumption regularly
-- B. Have the engine tuning checked regularly
-
-**Explanation:**
-Low fuel consumption defines environmentally friendly and energy-saving driving. This requires the regular examination of consumption values ​​in order to optimize engine timing and to detect errors in good time.
-
----
-
-#### Question 1.5.01-106
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**How is fuel wasted and the environment polluted?**
-
-**Options:**
-- A. By driving in a hectic manner
-- B. By "playing with the accelerator" while waiting at traffic lights
-- C. Using a high gear driving downhill
-
-**Correct Answer(s):**
-- A. By driving in a hectic manner
-- B. By "playing with the accelerator" while waiting at traffic lights
-
-**Explanation:**
-If you drive hectically, switching constantly between braking and accelerating and "playing with the gas", your vehicle consumes too much unnecessary fuel. Especially when accelerating a lot of energy is needed. When driving downhill in high gear, vehicle drivers burden the brakes unnecessarily. However, this does not result in increased fuel consumption.
-
----
-
-#### Question 1.5.01-108
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What indicates excessive petrol consumption due to high wear or wrong tuning of the engine?**
-
-**Options:**
-- A. A lot of dark exhaust smoke
-- B. Condensation water from the exhaust
-
-**Correct Answer(s):**
-- A. A lot of dark exhaust smoke
-
-**Explanation:**
-Dark smoke indicates increased fuel consumption. It may be causally related to a fault of the engine control. You should definitely visit a workshop. Condensation, which drips from the exhaust, or white water vapor in cold weather, however, are normal.
-
----
-
-#### Question 1.5.01-109
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What kind of driving results in high fuel consumption?**
-
-**Options:**
-- A. Fast starts and unnecessary acceleration
-- B. Revving up all gears
-- C. Driving at high speed
-
-**Correct Answer(s):**
-- A. Fast starts and unnecessary acceleration
-- B. Revving up all gears
-- C. Driving at high speed
-
-**Explanation:**
-High speeds require more power due to the increased air resistance. As a result, the fuel consumption increases. If the driver drives rapidly or accelerates unnecessarily, this driving style also leads to an increased consumption. The same applies if gears are driven at full speed.
 
 ---
 
@@ -18671,28 +14619,6 @@ High speeds require more power due to the increased air resistance. As a result,
 
 **Explanation:**
 Avoid constant acceleration and braking. Accelerating consumes unnecessary fuel and can be avoided, for example, in front of red lights by laying off the gas pedal. Maximum acceleration leads to high pollutant emissions and high noise as well as environmental pollution.
-
----
-
-#### Question 1.5.01-112
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**How can you cover more kilometres on less fuel?**
-
-**Options:**
-- A. Accelerate in such a way that the highest possible gear is quickly reached
-- B. Think ahead when driving in order to avoid unnecessary acceleration and braking
-- C. By pushing all gears to the highest possible revolutions
-
-**Correct Answer(s):**
-- A. Accelerate in such a way that the highest possible gear is quickly reached
-- B. Think ahead when driving in order to avoid unnecessary acceleration and braking
-
-**Explanation:**
-The least fuel is consumed in the low-speed range. Timely upshifting avoids high-speed, fuel-intensive driving. Anticipatory driving saves fuel, as you can lay off the gas pedal early and let the vehicle roll out with its existing momentum.
 
 ---
 
@@ -18727,6 +14653,8 @@ Before buying a car, the driver can check which model consumes little fuel. In a
 
 **What can you do to help protect the environment?**
 
+I should avoid …
+
 **Options:**
 - A. - driving short distances
 - B. - driving at flat-out speed
@@ -18742,49 +14670,6 @@ The best way to protect the environment is to drive less. All journeys that are 
 
 ---
 
-#### Question 1.5.01-116
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**How can you achieve efficient fuel consumption and low pollutant emissions?**
-
-**Options:**
-- A. By having the proper tyre pressure
-- B. By maintaining an even driving style at low engine speeds
-- C. By using the total capacity of every gear
-
-**Correct Answer(s):**
-- A. By having the proper tyre pressure
-- B. By maintaining an even driving style at low engine speeds
-
-**Explanation:**
-Before you drive off, you should make sure that the correct tire pressure is set. All important information about this topic can be found in the operating instructions of your vehicle. If the tire internal pressure is too high or too low, there will be an increase in pollutant emissions. Even unbalanced driving can lead to high fuel consumption. Therefore, instead of accelerating to the upper rotational speed limit and only change gears then, you should shift up in the lower or middle rotational speed limit range. This means you consume less fuel and at the same time reduce the exhaust emissions of your car.
-
----
-
-#### Question 1.5.01-117
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**Other road users draw your attention to the persistent thick smoke coming from your exhaust. What do you have to do?**
-
-**Options:**
-- A. Have the vehicle promptly checked
-- B. Change down gears early
-- C. Change up gears early
-
-**Correct Answer(s):**
-- A. Have the vehicle promptly checked
-
-**Explanation:**
-You should visit a workshop that checks the damage. Because the strong smoke is a sign that the engine or the fuel system has a defect. In addition, the escaping gases are harmful to the environment and the smoke can obstruct the view of other road users.
-
----
-
 #### Question 1.5.01-118
 
 **Points:** 3 Points
@@ -18792,6 +14677,8 @@ You should visit a workshop that checks the damage. Because the strong smoke is 
 **Licenses:** Basic material
 
 **Why is it beneficial to use low viscosity engine oil?**
+
+Because these oils …
 
 **Options:**
 - A. - generate less friction in the engine
@@ -18804,50 +14691,6 @@ You should visit a workshop that checks the damage. Because the strong smoke is 
 
 **Explanation:**
 Low-friction oils are characterized by a better flow behavior. These are synthetic oils that reduce friction in the engine through their improved viscosity and optimize oiling. This saves fuel. When using low-friction oils, attention must be paid to the approval of the manufacturer of the engine or vehicle.
-
----
-
-#### Question 1.5.01-119
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**What should you do after starting the vehicle?**
-
-**Options:**
-- A. - drive off as promptly as possible
-- B. - drive at low engine speeds where possible
-- C. - if possible, allow the engine of the stationary vehicle to warm up
-
-**Correct Answer(s):**
-- A. - drive off as promptly as possible
-- B. - drive at low engine speeds where possible
-
-**Explanation:**
-After starting the car, you should drive off directly in the low-speed range. Warming up the engine while standing is prohibited and wastes fuel. In the low-speed range, the engine can be warmed up gently. Driving at high-revving directly is not good for the engine. Generally, the engine consumes more fuel at high speed. At too low speeds, the engine is cogging and sputtering. The consumption of an engine is the lowest just above the minimum speed.
-
----
-
-#### Question 1.5.01-120
-
-**Points:** 3 Points
-
-**Licenses:** Basic material
-
-**How can you save fuel?**
-
-**Options:**
-- A. - removing any non-essential roof boxes etc
-- B. - driving in a foresighted manner
-- C. - driving with winter tyres the whole year round
-
-**Correct Answer(s):**
-- A. - removing any non-essential roof boxes etc
-- B. - driving in a foresighted manner
-
-**Explanation:**
-You can save fuel by: 1. driving smoothly and anticipatory while avoiding high engine speeds; 2. remove unused roof structures, as they increase fuel consumption with air resistance; 3. swap winter tires for summer tires in the warm season. Driving smoothly means avoiding unnecessary acceleration and deceleration. For example, by slowly rolling toward a red light, you can use the rest of the momentum to drive on if it is already green when you reach the traffic light. Only having to give gas, saves fuel compared to starting from standing completely still.
 
 ---
 
@@ -18895,28 +14738,6 @@ A traffic ban for "environmental zones" does not apply to ambulances that are on
 
 ---
 
-#### Question 1.5.01-123
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**When is it sensible to switch off a combustion engine?**
-
-**Options:**
-- A. During lengthy waits at rail crossings
-- B. When loading and unloading the vehicle
-- C. When stopping at intersections with a stop sign
-
-**Correct Answer(s):**
-- A. During lengthy waits at rail crossings
-- B. When loading and unloading the vehicle
-
-**Explanation:**
-Longer waiting times before a closed level crossing as well as loading and unloading a vehicle justify turning of an internal combustion engine. This saves fuel and reduces noise. The waiting time at a stop sign is usually short and you can usually drive on quickly after letting cross traffic pass. Therefore, in this situation, the internal-combustion engine is not turned off.
-
----
-
 #### Question 1.5.01-124
 
 **Points:** 3 Points
@@ -18924,6 +14745,8 @@ Longer waiting times before a closed level crossing as well as loading and unloa
 **Licenses:** Basic material
 
 **You are driving through city traffic in rush hour. What are the effects of stop-and-go driving?**
+
+My vehicle …
 
 **Options:**
 - A. - consumes more fuel
@@ -19035,6 +14858,8 @@ The higher the engine speed, the louder the engine will be. Tyres have differenc
 **Licenses:** Basic material
 
 **What should you do to help protect the environment?**
+
+I should …
 
 **Options:**
 - A. - have the motor vehicle inspected if the exhaust is emitting an excessive amount of smoke
@@ -19148,6 +14973,8 @@ At constant speed, less is consumed than when constantly decelerating and accele
 
 **What should you consider after starting your vehicle?**
 
+I should …
+
 **Options:**
 - A. - drive off as promptly as possible
 - B. - drive at low engine speeds
@@ -19167,28 +14994,6 @@ Unnecessary standing with the engine running unnecessarily pollutes the environm
 
 ### 1.7.01 Chapter Driving Operation Driving Physics Driving Technique
 
-
-#### Question 1.7.01-003
-
-**Points:** 3 Points
-
-**Licenses:** Basic material, GM classes
-
-**What influences the degree of centrifugal force on bends?**
-
-**Options:**
-- A. The radius of the bend
-- B. Speed
-- C. Headwind
-
-**Correct Answer(s):**
-- A. The radius of the bend
-- B. Speed
-
-**Explanation:**
-The centrifugal force can throw your vehicle out of the curve. When doubling the speed, the centrifugal force quadruples. In addition, the curve radius influences this force as well. The tighter the curve, the more the centrifugal force increases. Therefore, you must brake early in tight corners.
-
----
 
 #### Question 1.7.01-006
 
@@ -19225,6 +15030,8 @@ The drum brake can run dry. For that you as the car driver brake cautiously. The
 
 **When will offences carrying two points be deleted from the Central Register of Road Traffic Offenders?**
 
+At the earliest after …
+
 **Options:**
 - A. - 5 years
 - B. - 3 years
@@ -19243,50 +15050,6 @@ Registered misdemeanors, which have been scored and entered in Register of Drive
 
 ### 2.1.01 Chapter Basic Forms Of Traffic Behaviour
 
-
-#### Question 2.1.01-001
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What can cause skidding on bends?**
-
-**Options:**
-- A. Faulty shock-absorbers
-- B. Insufficient or uneven tyre pressure
-- C. Load is too small
-
-**Correct Answer(s):**
-- A. Faulty shock-absorbers
-- B. Insufficient or uneven tyre pressure
-
-**Explanation:**
-Defective shock absorbers can be the cause of a vehicle skidding or swinging off the curve when turning. The correct tire pressure specified by the manufacturer is important for a stable vehicle position in curves. It is tailored to the overall design of the vehicle. Too low or too different tire pressure reduces driving stability and increases the risk of skidding on turns. Too high a load has an influence on the driving stability. There is not too little loading.
-
----
-
-#### Question 2.1.01-003
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, T, A80
-
-**What can cause skidding on bends?**
-
-**Options:**
-- A. Heavy braking
-- B. Driving fast on a wet roadway
-- C. Slight acceleration when leaving the bend
-
-**Correct Answer(s):**
-- A. Heavy braking
-- B. Driving fast on a wet roadway
-
-**Explanation:**
-In curves, the following factors can lead to skidding: 1. excessive speed; 2. wet or icy roads; 3. strong braking. In turns, much of the stiction forces are needed for the cornering forces that hold the vehicle in the lane. If you brake too much, the stiction is instead used largely for the transmission of the braking force. As a result, the cornering forces are too low to counteract the centrifugal force, the same applies to excessive speed. On wet roads, a film of water between the road surface and the tire reduces grip and promotes skidding.
-
----
 
 #### Question 2.1.01-004
 
@@ -19307,28 +15070,6 @@ In curves, the following factors can lead to skidding: 1. excessive speed; 2. we
 
 **Explanation:**
 When cutting a corner, the vehicle in the curve is directed inward and the opposite lane is used as well in order to progress faster. This represents a serious threat to oncoming traffic and can lead to serious accidents. Dimming too late can also jeopardize oncoming drivers as they are dazzled and drive almost blindly.
-
----
-
-#### Question 2.1.01-005-B
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, B, L, T, A80
-
-**What do you do if the white car does not stop?**
-
-![Question Image](images/2_1_01-005-B.png)
-
-**Options:**
-- A. Reduce speed, waive your priority
-- B. Sound your horn and try to pass in front of the car
-
-**Correct Answer(s):**
-- A. Reduce speed, waive your priority
-
-**Explanation:**
-Even if you are in the right of way: Do not take risks in case of bad traffic behavior of other participants. Draw attention to the error with horn signal, but do not insist on your right and renounce your right of way. Lower your speed as well.
 
 ---
 
@@ -19453,28 +15194,6 @@ If you are driving in a vehicle's side blind spot, the driver will not be able t
 
 ---
 
-#### Question 2.1.01-101
-
-**Points:** 4 Points
-
-**Licenses:** B, T
-
-**What can cause a dangerous situation?**
-
-**Options:**
-- A. Brakes which engage heavily on one side
-- B. Too much steering-wheel play
-- C. Disturbed reception of traffic information on the radio
-
-**Correct Answer(s):**
-- A. Brakes which engage heavily on one side
-- B. Too much steering-wheel play
-
-**Explanation:**
-If a foot brake has a strong one-sided effect, the vehicle may swing off laterally during braking. The car may skid and overturn. Therefore, unequal braking forces are extremely dangerous. Excessive steering can also lead to skidding at high speeds because you can no longer keep the lane properly. A disturbed traffic radio is not a technically dangerous defect.
-
----
-
 #### Question 2.1.01-102
 
 **Points:** 4 Points
@@ -19531,6 +15250,8 @@ If the dipped headlights are not working, you will see poorly on the one hand an
 
 **You are driving on a narrow road. About 20 m ahead of you a child suddenly runs onto the roadway. When is a collision unavoidable despite emergency braking?**
 
+At a speed of …
+
 **Options:**
 - A. 50 km/h
 - B. 30 km/h
@@ -19566,31 +15287,6 @@ For this question, you must first calculate the thinking distance and the hazard
 
 **Explanation:**
 You have to expect the person standing in front of the stationary truck to move to the left. Braking serves to protect the person.
-
----
-
-#### Question 2.1.02-004
-
-**Points:** 5 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**What is the right course of action now?**
-
-![Question Image](images/2_1_02-004.png)
-
-[Video: videos/2_1_02-004.mp4](videos/2_1_02-004.mp4)
-
-**Options:**
-- A. I stop
-- B. I continue driving as before
-- C. I accelerate
-
-**Correct Answer(s):**
-- A. I stop
-
-**Explanation:**
-When turning right, you must always be aware of pedestrians and cyclists approaching. They may cross the road in front of you.
 
 ---
 
@@ -19647,162 +15343,6 @@ Since a person wants to cross the intersection, you have to stop and have the pe
 ### 2.1.03 Chapter Road And Weather Conditions
 
 
-#### Question 2.1.03-001
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What must you reckon with when you are driving in the left-hand lane of an autobahn at high speed?**
-
-**Options:**
-- A. Motorists in front of you may suddenly pull out to overtake
-- B. Even a slight, unexpected side wind can effect road stability
-- C. If you have full beam switched on, vehicles travelling in front of you will not pull out to overtake
-
-**Correct Answer(s):**
-- A. Motorists in front of you may suddenly pull out to overtake
-- B. Even a slight, unexpected side wind can effect road stability
-
-**Explanation:**
-At high speed, motorcycles are very sensitive to wind from the side. Small fast motorcycles are hard to see, other vehicles might therefore not see you.
-
----
-
-#### Question 2.1.03-002
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**When is there a danger of a motorcycle veering sideways at high speed?**
-
-**Options:**
-- A. When you overtake a truck
-- B. When driving under a bridge at high speed in a strong side wind
-- C. When the braking effect is different on both sides of the front disc brake
-
-**Correct Answer(s):**
-- A. When you overtake a truck
-- B. When driving under a bridge at high speed in a strong side wind
-
-**Explanation:**
-Sudden side wind increases the risk of a motorcycle to veer sideways. Sudden side wind can occur when exiting under a bridge, out of a tunnel, or when overtaking a truck.
-
----
-
-#### Question 2.1.03-003
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What must you reckon with when it starts raining after a longer period of dry weather?**
-
-**Options:**
-- A. A dangerous greasy film on the surface of the road
-- B. Bad visibility through helmet visor or goggles
-- C. Shorter braking distance
-
-**Correct Answer(s):**
-- A. A dangerous greasy film on the surface of the road
-- B. Bad visibility through helmet visor or goggles
-
-**Explanation:**
-Rain clean up part of the dirt on the road. If the weather was dry for a long period of time, the road will accumulate a lot of dirt. With the addition of water, it will create a film on the road that will make the surface more slippery and increase the braking distance. You can also expect poor visibility on your helmet or goggles.
-
----
-
-#### Question 2.1.03-004
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**You come unexpectedly upon a stretch of road with loose chippings. What do you do?**
-
-**Options:**
-- A. Avoid braking if possible
-- B. Hold your course if possible
-- C. Brake hard using the handbrake
-
-**Correct Answer(s):**
-- A. Avoid braking if possible
-- B. Hold your course if possible
-
-**Explanation:**
-Coming soon...
-
----
-
-#### Question 2.1.03-005
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What can happen if you drive around a left-hand bend near the marked central line?**
-
-**Options:**
-- A. Because of the inclined position, the upper part of your body could be hit by oncoming traffic
-- B. The motorcycle could catch the central line and slip from under you
-- C. There is no danger as long as the tyres are new
-
-**Correct Answer(s):**
-- A. Because of the inclined position, the upper part of your body could be hit by oncoming traffic
-- B. The motorcycle could catch the central line and slip from under you
-
-**Explanation:**
-When turning left, being near the central line is dangerous. Due to the inclination left, you could be hit by a vehicle going in the opposite direction. Road markings such as the central line are slippery, if your motorcycle run on it, it could slip resulting in a fall
-
----
-
-#### Question 2.1.03-007
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What are the dangers on wet cobblestones?**
-
-**Options:**
-- A. Increased tendency for the brakes to lock
-- B. Increased danger of falling
-- C. Spinning and skidding of the rear wheel when accelerating
-
-**Correct Answer(s):**
-- A. Increased tendency for the brakes to lock
-- B. Increased danger of falling
-- C. Spinning and skidding of the rear wheel when accelerating
-
-**Explanation:**
-Cobblestones are slippery and will therefore increase the risk of falling or tires to lose adhesion to the road and spin when accelerating as well as a tendency of breaks to lock
-
----
-
-#### Question 2.1.03-009
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, Mofa, A80
-
-**What should you particularly remember when it is raining?**
-
-**Options:**
-- A. Visibility through goggles or helmet visor gets considerably worse
-- B. Road surface damage is less noticeable when the road is wet
-- C. Visibility is further reduced by water sprayed up by other vehicles
-
-**Correct Answer(s):**
-- A. Visibility through goggles or helmet visor gets considerably worse
-- B. Road surface damage is less noticeable when the road is wet
-- C. Visibility is further reduced by water sprayed up by other vehicles
-
-**Explanation:**
-Rain reduces visibility. The road surface is less visible when wet. The visibility can also be lowered by water particles coming from other vehicles. Your visor will also accumulate water droplets and further diminish your visibility.
-
----
-
 #### Question 2.1.03-011
 
 **Points:** 4 Points
@@ -19822,73 +15362,6 @@ Rain reduces visibility. The road surface is less visible when wet. The visibili
 
 **Explanation:**
 Tramlines are made of metal which is slippery. A motorcycle therefore has a higher risk of sliding and falling on them. When crossing you should try to be as perpendicular to them as possible to avoid slipping
-
----
-
-#### Question 2.1.03-012
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, Mofa, A80
-
-**What can cause the danger of falling on bends?**
-
-**Options:**
-- A. Oil on the roadway
-- B. Lane markings
-- C. The outside edge of the bend is higher than the inside
-
-**Correct Answer(s):**
-- A. Oil on the roadway
-- B. Lane markings
-
-**Explanation:**
-When turning on bends, slippery surfaces such as lane markings, oil on the road, dirt, manholes, sand or leaves can lead to a fall
-
----
-
-#### Question 2.1.03-013
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, Mofa, A80
-
-**What can cause the danger of falling on bends?**
-
-**Options:**
-- A. Manhole covers on the roadway
-- B. Leaves on the roadway
-- C. Sand on the roadway
-
-**Correct Answer(s):**
-- A. Manhole covers on the roadway
-- B. Leaves on the roadway
-- C. Sand on the roadway
-
-**Explanation:**
-When turning on bends or braking, slippery surfaces such as lane markings, oil on the road, dirt, manholes, sand, dust, gravel, wet surfaces, cobblestones or leaves will increase the risk of falling
-
----
-
-#### Question 2.1.03-014
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, Mofa, A80
-
-**When must you apply the brakes with particular care?**
-
-**Options:**
-- A. When travelling on cobblestones
-- B. When it starts raining
-- C. On a concrete roadway with good grip
-
-**Correct Answer(s):**
-- A. When travelling on cobblestones
-- B. When it starts raining
-
-**Explanation:**
-Braking is less effective on slippery surfaces (wet road, cobblestones, dirt road) and needs to be applied with care
 
 ---
 
@@ -19915,171 +15388,6 @@ Aquaplaning - also known as hydroplaning - occurs when the tread depth of the ti
 
 ---
 
-#### Question 2.1.03-017-B
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**Why could overtaking be dangerous here?**
-
-![Question Image](images/2_1_03-017-B.png)
-
-**Options:**
-- A. There is still slush on the overtaking lane
-- B. Slush could be thrown up and impair visibility
-- C. Because beneath the slush there could also be ice on the road
-
-**Correct Answer(s):**
-- A. There is still slush on the overtaking lane
-- B. Slush could be thrown up and impair visibility
-- C. Because beneath the slush there could also be ice on the road
-
-**Explanation:**
-Overtaking in slush can lead to many dangers. Under the snow there could be a layer of ice that makes overtaking dangerous. In addition, you could hurl snow masses at other vehicles or to start swerving back and forth yourself.
-
----
-
-#### Question 2.1.03-018
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**What must you do if your vehicle is caught by a strong side wind?**
-
-**Options:**
-- A. Steer against the wind
-- B. Reduce speed
-- C. Accelerate rapidly
-
-**Correct Answer(s):**
-- A. Steer against the wind
-- B. Reduce speed
-
-**Explanation:**
-If your vehicle is hit by strong crosswinds, you should not accelerate, slow down instead and countersteer. The faster you drive, the less secure you can keep your vehicle on the road, since crosswinds can lead to skidding of the vehicle.
-
----
-
-#### Question 2.1.03-020
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**When can strong side wind be particularly dangerous?**
-
-**Options:**
-- A. When overtaking trucks
-- B. When driving across bridges
-- C. When driving past firebreaks in forests
-
-**Correct Answer(s):**
-- A. When overtaking trucks
-- B. When driving across bridges
-- C. When driving past firebreaks in forests
-
-**Explanation:**
-Changing wind directions are dangerous when driving. Sudden gusts can catch your vehicle and push it aside. You have to countersteer strongly to keep your vehicle in the lane. If the wind changes direction, you have to react quickly and adjust your steering behavior. Strong crosswind is a danger especially on bridges and on level, undeveloped and unwooded terrain. If you overtake one or more trucks, you will have to expect changing pressure conditions when entering the slipstream of the truck and when leaving the truck. At forest aisles or when leaving wooded areas, a strong crosswind can also hit you abruptly.
-
----
-
-#### Question 2.1.03-021-B
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What must you reckon with here?**
-
-![Question Image](images/2_1_03-021-B.png)
-
-**Options:**
-- A. Your vehicle could be blown to the left by the strong side wind
-- B. When overtaking, your vehicle is pulling to the right when you enter the slipstream of the truck
-- C. The vehicle travelling in front of you can be blown to the right
-
-**Correct Answer(s):**
-- A. Your vehicle could be blown to the left by the strong side wind
-- B. When overtaking, your vehicle is pulling to the right when you enter the slipstream of the truck
-
-**Explanation:**
-If you drive on the motorway in a strong crosswind from the right, the crosswind constantly pushes the car to the left. You have to countersteer to the right to stay in the lane. If you overtake a truck, expect that the pressure from the crosswind is gone immediately as you enter the slipstream of the truck. If you continue to countersteer, there is a risk that you drive against the truck. Since the crosswind comes from the right, the front vehicle could be pushed to the left.
-
----
-
-#### Question 2.1.03-022-B
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**A strong side wind is blowing from the right. When are you particularly exposed to danger when overtaking?**
-
-![Question Image](images/2_1_03-022-B.png)
-
-**Options:**
-- A. When you enter the slipstream of the truck
-- B. When you leave the slipstream of the truck
-- C. When you change lane after overtaking
-
-**Correct Answer(s):**
-- A. When you enter the slipstream of the truck
-- B. When you leave the slipstream of the truck
-
-**Explanation:**
-If there is strong crosswind from the right, you are particularly at risk as a car driver if you enter the slipstream of a truck as part of an overtaking maneuver. This danger arises from the fact that strong side wind from the right pushes your vehicle to the left, whereupon you automatically start countersteering. As you overtake a truck, you fall into its slipstream; the crosswind is instantly gone and you have to adjust the steering. As soon as you get out of the slipstream, the pressure starts again with the crosswind; So, you have to countersteer again.
-
----
-
-#### Question 2.1.03-023
-
-**Points:** 5 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**Why must you reduce your speed in heavy rain?**
-
-**Options:**
-- A. Because braking distance is increased
-- B. Because visibility is reduced
-- C. Because aquaplaning (sliding on wet roads) can occur
-
-**Correct Answer(s):**
-- A. Because braking distance is increased
-- B. Because visibility is reduced
-- C. Because aquaplaning (sliding on wet roads) can occur
-
-**Explanation:**
-Water on the windshield or visor breaks the light and worsens the view, whirling up water also obstructs the view. The braking distance is longer on wet roads because of lower grip. The profile of the tires drains the water. At high speed, the amount of water to be drained is too large, there is a risk of aquaplaning. In this case, there is no contact between the road and the tire. The vehicle cannot be controlled any longer.
-
----
-
-#### Question 2.1.03-024-B
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, T, A80
-
-**What adversely affects road safety here?**
-
-![Question Image](images/2_1_03-024-B.png)
-
-**Options:**
-- A. Poor visibility
-- B. Reduced grip of the tyres on the wet roadway
-- C. The dipped headlights of oncoming traffic
-
-**Correct Answer(s):**
-- A. Poor visibility
-- B. Reduced grip of the tyres on the wet roadway
-
-**Explanation:**
-The rain and the whirled-up water create a haze that can significantly affect traffic safety. Assume that the grip of the tires is significantly lower due to the wet road surface than on dry roads and that this prolongs your braking distance. The low beam of oncoming traffic does not affect the traffic safety, as the car driver is not dazzled by it.
-
----
-
 #### Question 2.1.03-025
 
 **Points:** 3 Points
@@ -20099,28 +15407,6 @@ The rain and the whirled-up water create a haze that can significantly affect tr
 
 **Explanation:**
 As the road surface deteriorates, it always results in a change and deterioration of traction. As the wheels lose stiction, the vehicle is slipping and skidding faster. The tire noise also depends on the condition of the road surface and changes when, for example, the road turns from a paved road to a cobblestone track.
-
----
-
-#### Question 2.1.03-027
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**What are the special conditions when driving along tree-lined avenues?**
-
-**Options:**
-- A. Bends are often very narrow and blind
-- B. The narrow and often cambered roadway requires special caution when there is oncoming traffic
-- C. The trees provide protection from the sides
-
-**Correct Answer(s):**
-- A. Bends are often very narrow and blind
-- B. The narrow and often cambered roadway requires special caution when there is oncoming traffic
-
-**Explanation:**
-The road is usually very narrow. In addition, it is often heavily curved to drain rainwater. Therefore, special care should be taken with oncoming traffic. Curves are not clear due to the trees. You have to drive particularly careful because of the possible oncoming traffic in curves. Left turns are especially dangerous. The trees don't offer any protection to the driver, not even windbreak.
 
 ---
 
@@ -20158,6 +15444,8 @@ While overtaking a cyclist, the oncoming truck also partly gets on your lane. Br
 
 **Why should you brake now?**
 
+Because of the …
+
 ![Question Image](images/2_1_03-029.png)
 
 [Video: videos/2_1_03-029.mp4](videos/2_1_03-029.mp4)
@@ -20175,30 +15463,6 @@ Snow is a special danger for you as a car driver. Your lane is covered in snow. 
 
 ---
 
-#### Question 2.1.03-030
-
-**Points:** 3 Points
-
-**Licenses:** B, C, C1, D, D1, L, T, C1E, D1E, DE
-
-**Why should you ready yourself to have to stop here?**
-
-![Question Image](images/2_1_03-030.png)
-
-[Video: videos/2_1_03-030.mp4](videos/2_1_03-030.mp4)
-
-**Options:**
-- A. Because of the truck
-- B. Because of the motorcyclist
-
-**Correct Answer(s):**
-- A. Because of the truck
-
-**Explanation:**
-The street looks very narrow. Expect that you have to stop when the truck approaches you. You should drive as far to the right as possible and prepare for a stop to avoid a collision.
-
----
-
 #### Question 2.1.03-031-M
 
 **Points:** 3 Points
@@ -20206,6 +15470,8 @@ The street looks very narrow. Expect that you have to stop when the truck approa
 **Licenses:** A, A1, A2, AM, A80
 
 **What should you be prepared here?**
+
+The dirt on the carriageway could …
 
 ![Question Image](images/2_1_03-031-M.png)
 
@@ -20301,6 +15567,8 @@ In the event of aquaplaning, your vehicle has no direct contact with the road su
 
 **A strong side wind is blowing. When is there a risk that your motorcycle will be shifted sideways at high speed?**
 
+When I …
+
 **Options:**
 - A. - overtake a truck
 - B. - exit a tunnel passage
@@ -20395,6 +15663,8 @@ If there is a strong side wind from the right, you as a motorist are particularl
 **Licenses:** A, A1, A2, A80
 
 **What could happen if you pass through a bend close to the lane markings?**
+
+I could …
 
 ![Question Image](images/2_1_03-039-M.png)
 
@@ -20538,6 +15808,8 @@ In addition, when entering the slipstream of the truck, you must be prepared for
 
 **Heavy rain has caused large puddles to form on the road surface. What is the right course of action now?**
 
+I drive through the puddles …
+
 ![Question Image](images/2_1_03-045-M.png)
 
 **Options:**
@@ -20594,28 +15866,6 @@ Basically, you must always expect visibility through your helmet visor to be poo
 
 **Explanation:**
 If the speed is too high and/or there is more water than can be drained from the tire profiles, aquaplaning occurs. A water film prevents contact between tires and the road. The vehicle is no longer controllable. The risk of aquaplaning exists in particular in ruts and road subsidence. Level crossings usually have no increased risk for aquaplaning, since water can usually run well here.
-
----
-
-#### Question 2.1.03-102
-
-**Points:** 5 Points
-
-**Licenses:** B
-
-**What does aquaplaning (sliding on wet roads) lead to?**
-
-**Options:**
-- A. The vehicle can no longer be steered and braked
-- B. The vehicle can leave the road
-- C. Steering becomes heavy
-
-**Correct Answer(s):**
-- A. The vehicle can no longer be steered and braked
-- B. The vehicle can leave the road
-
-**Explanation:**
-Aquaplaning or hydroplaning can lead to neither being able to brake or steer. As a result, conscious driving of the vehicle is no longer possible. It can get into a skid. This effect is caused by a kind of water gore, which slides between the tire and the road.
 
 ---
 
@@ -20728,54 +15978,6 @@ Turn your windscreen wipers to interval switching, during fog in order to remove
 
 ---
 
-#### Question 2.1.03-109
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**You want to overtake on a narrow avenue not within a built-up area. What must you be aware of in particular?**
-
-**Options:**
-- A. Even cyclists frequently cannot be overtaken when there is oncoming traffic due to the narrow width of the roadway
-- B. Misjudgements of distances and oncoming traffic frequently result in serious accidents
-- C. Vehicles with high superstructures frequently move to avoid branches
-
-**Correct Answer(s):**
-- A. Even cyclists frequently cannot be overtaken when there is oncoming traffic due to the narrow width of the roadway
-- B. Misjudgements of distances and oncoming traffic frequently result in serious accidents
-- C. Vehicles with high superstructures frequently move to avoid branches
-
-**Explanation:**
-Due to the narrow width of the lanes, even cyclists cannot be overtaken with oncoming traffic. Often, the road is heavily curved to drain rainwater, that means when crossing the center line, the vehicle tilts to the other side. This load change reduces the driving stability. Due to the trees, curves can be confusing. Vehicles with tall bodies often need to travel in the center to avoid colliding with branches and could reach into your lane.
-
----
-
-#### Question 2.1.03-110
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What do you have to be aware of in this situation?**
-
-![Question Image](images/2_1_03-110.png)
-
-**Options:**
-- A. The speed should be adjusted due to the visibility
-- B. Judging distances is made more difficult because of the constant changing of light and shadows
-- C. The constant changing of light and shadows makes it more difficult to detect other road users in good time
-
-**Correct Answer(s):**
-- A. The speed should be adjusted due to the visibility
-- B. Judging distances is made more difficult because of the constant changing of light and shadows
-- C. The constant changing of light and shadows makes it more difficult to detect other road users in good time
-
-**Explanation:**
-A sudden and strong change of lighting conditions, you must reduce your speed, because the human eye otherwise cannot react fast enough to the change of light. Other road users or obstacles are very difficult to perceive in dark areas.
-
----
-
 #### Question 2.1.03-111
 
 **Points:** 4 Points
@@ -20797,72 +15999,6 @@ A sudden and strong change of lighting conditions, you must reduce your speed, b
 
 **Explanation:**
 The visibility is very poor due to the weather and the road is not sufficiently visible. In order not to endanger anyone, you should stop the overtaking process as quickly as possible and ensure that you are at a safe distance from the vehicle in front of you when you go back into lane.
-
----
-
-#### Question 2.1.03-112
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**You are driving as part of a group of several motorcycles. What reduces the risk of accidents?**
-
-**Options:**
-- A. - maintain their position
-- B. - assume smaller safety distances
-- C. - drive alongside one another in the same lane
-
-**Correct Answer(s):**
-- A. - maintain their position
-
-**Explanation:**
-When driving together with a group of motorcycles, all should keep their distance behind each other and have enough distance to brake and stop
-
----
-
-#### Question 2.1.03-113
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**When is there an increased risk of falling during steering and braking manoeuvres?**
-
-**Options:**
-- A. On wet cobblestone pavement
-- B. On wet asphalt
-- C. On carriageways with loose chippings
-
-**Correct Answer(s):**
-- A. On wet cobblestone pavement
-- B. On wet asphalt
-- C. On carriageways with loose chippings
-
-**Explanation:**
-When turning on bends or braking, slippery surfaces such as lane markings, oil on the road, dirt, manholes, sand, dust, gravel, wet surfaces, cobblestones or leaves will increase the risk of falling
-
----
-
-#### Question 2.1.03-114
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, Mofa, A80
-
-**Wet road markings increase the risk of a fall. How can you reduce this danger of falling?**
-
-**Options:**
-- A. Cross road markings at the interstice points
-- B. Do not accelerate or brake on markings
-- C. Cross long markings at a sharp angle
-
-**Correct Answer(s):**
-- A. Cross road markings at the interstice points
-- B. Do not accelerate or brake on markings
-
-**Explanation:**
-Wet markings similarly to tram tracks are slippery. You should cross them as perpendicularly as possible and try to no accelerate or brake on them.
 
 ---
 
@@ -20900,6 +16036,8 @@ There are two lanes in your direction of travel. You drive on the right side of 
 
 **What should you do here?**
 
+I should …
+
 ![Question Image](images/2_1_03-116-M.png)
 
 **Options:**
@@ -20924,6 +16062,8 @@ In the event of lane damage before a turn, you should reduce your speed consider
 
 **You are driving on the autobahn. What is the correct thing to do in this situation?**
 
+I may …
+
 ![Question Image](images/2_1_03-117.png)
 
 [Video: videos/2_1_03-117.mp4](videos/2_1_03-117.mp4)
@@ -20939,32 +16079,6 @@ In the event of lane damage before a turn, you should reduce your speed consider
 
 **Explanation:**
 Due to the severely restricted view on the motorway, you can switch on your rear fog light and drive a maximum of 50 km / h.
-
----
-
-#### Question 2.1.03-118
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**The electronic stability programme (ESP) display has flashed several times. What is the correct course of action in this situation?**
-
-![Question Image](images/2_1_03-118.png)
-
-[Video: videos/2_1_03-118.mp4](videos/2_1_03-118.mp4)
-
-**Options:**
-- A. I reduce my speed, because it is too high
-- B. I maintain my speed, because the ESP ensures I can continue driving safely
-- C. I go to a garage, because the ESP display is indicating a fault
-
-**Correct Answer(s):**
-- A. I reduce my speed, because it is too high
-
-**Explanation:**
-The Electronic Stability Program (ESP) is always active. If the ESP light flashes, it shows you that it is actively intervening in the driving behaviour of the vehicle and stabilising it. Therefore, the speed should be reduced.
-If the ESP symbol is permanently lit, it is inactive or defective and needs to be checked.
 
 ---
 
@@ -20999,6 +16113,8 @@ The adaptive cruise control system (ASC) independently estimates the distance an
 **Licenses:** B, C, C1, D, D1, T
 
 **You are driving along a narrow avenue. What must you be aware of?**
+
+I have to …
 
 **Options:**
 - A. - be able to stop within half of the distance visible to me
@@ -21116,27 +16232,6 @@ In addition, the in front can also be thrown on the left lane due to the clearin
 ### 2.1.04 Chapter Darkness And Poor Visibility
 
 
-#### Question 2.1.04-001
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, B, T, A80
-
-**While driving at night on a country road you see pedestrians on your side. What do you do if you are dazzled by an oncoming vehicle?**
-
-**Options:**
-- A. Reduce speed and, if necessary, stop
-- B. Switch to high beam and proceed without reducing speed
-- C. Accelerate in order to get out of the area of dazzle as quickly as possible
-
-**Correct Answer(s):**
-- A. Reduce speed and, if necessary, stop
-
-**Explanation:**
-If an oncoming vehicle dazzles you, be sure to reduce the speed so you can stop at any time in a potentially dangerous situation. If pedestrians are on or near the lane, you may even need to stop in such cases. Increasing your speed is not allowed.
-
----
-
 #### Question 2.1.04-002
 
 **Points:** 3 Points
@@ -21167,6 +16262,8 @@ Hold the steering wheel tightly and brake. Dip the high beam, because it dazzles
 
 **What do you have to be aware of in this situation?**
 
+Due to the constant changing of light and shadow …
+
 ![Question Image](images/2_1_04-005.png)
 
 **Options:**
@@ -21180,27 +16277,6 @@ Hold the steering wheel tightly and brake. Dip the high beam, because it dazzles
 
 **Explanation:**
 Due to the large number of trees and the constant change between light and shade, you have to drive particularly attentively, as it is much more difficult to recognise other road users.
-
----
-
-#### Question 2.1.04-101
-
-**Points:** 3 Points
-
-**Licenses:** B, L, T
-
-**In the dark, an oncoming vehicle fails to dip its headlights. What can you do so that you can still see to a certain extent?**
-
-**Options:**
-- A. Avoid looking at the headlights of the approaching vehicle and direct your gaze towards the right-hand edge of the roadway
-- B. Also switch on full beam
-- C. Lower the sun visor
-
-**Correct Answer(s):**
-- A. Avoid looking at the headlights of the approaching vehicle and direct your gaze towards the right-hand edge of the roadway
-
-**Explanation:**
-If you are dazzled by the light from an oncoming vehicle, look to the right side of the road if possible. This reduces the dazzling effect and you can still stay the lane. It's prohibited to dazzle back by switching on the high beam. Folding down the sun shade is not an appropriate action as it will impair your vision too much.
 
 ---
 
@@ -21256,6 +16332,8 @@ With high beam on, you can dazzle drivers in front of you and oncoming traffic, 
 
 **Driving at night-time on a rural road, you see persons on your side of the road. What do you do if you are dazzled by an oncoming vehicle?**
 
+I reduce my speed and …
+
 **Options:**
 - A. - look towards the right-hand side of the road
 - B. - stop if necessary
@@ -21270,29 +16348,6 @@ If you detect people on the side of the road at night as a car driver, you shoul
 
 ---
 
-#### Question 2.1.04-105
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**You are driving on an avenue, with a narrow carriageway. What must you be aware of?**
-
-**Options:**
-- A. I may only drive at a speed that allows me to stop within half of my range of vision
-- B. Conflicts can arise with the oncoming traffic
-- C. I have to anticipate unevenness at the edge of the carriageway caused by tree roots
-
-**Correct Answer(s):**
-- A. I may only drive at a speed that allows me to stop within half of my range of vision
-- B. Conflicts can arise with the oncoming traffic
-- C. I have to anticipate unevenness at the edge of the carriageway caused by tree roots
-
-**Explanation:**
-On narrow avenues you are only allowed to drive at a speed that allows you to stop within half the visibility if oncoming traffic approaches. There may be conflicts with oncoming traffic. You may have to slow down, brake and drive to the right or reverse until the road gets wider to allow oncoming traffic drive past you. The roadside of avenues can be particularly uneven because tree roots lift the pavement.
-
----
-
 #### Question 2.1.04-106
 
 **Points:** 3 Points
@@ -21300,6 +16355,8 @@ On narrow avenues you are only allowed to drive at a speed that allows you to st
 **Licenses:** B, C, C1, CE, D, D1, L, T
 
 **What increases the risk of an accident?**
+
+Driving …
 
 **Options:**
 - A. - with the sun low in the sky out front
@@ -21319,28 +16376,6 @@ You could also be dazzled if you drive towards the low sun. This could make you 
 
 ### 2.1.05 Chapter Speed
 
-
-#### Question 2.1.05-001
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**You have been driving at high speed for some time. What effects can this have?**
-
-**Options:**
-- A. You lose your feel for speed
-- B. Your powers of concentration diminish
-- C. The feel for the right speed on bends grows
-
-**Correct Answer(s):**
-- A. You lose your feel for speed
-- B. Your powers of concentration diminish
-
-**Explanation:**
-You quickly get used to high speeds and you kind of enter a state of a rush. Especially at motorway exits, this can have a fatal impact, as your ability to concentrate and your reaction speed quickly decreases. So, look at the speedometer again and again!
-
----
 
 #### Question 2.1.05-002
 
@@ -21364,96 +16399,6 @@ The senses have become accustomed to the fast pace and you start to underestimat
 
 ---
 
-#### Question 2.1.05-004
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**When is there a danger of underestimating your own speed?**
-
-**Options:**
-- A. When the road is wide and there are no trees, buildings, fences etc. at the edge of the road
-- B. When you have already been driving at high speed for some time
-- C. When the roadside features (trees, houses, fences) are constantly changing
-
-**Correct Answer(s):**
-- A. When the road is wide and there are no trees, buildings, fences etc. at the edge of the road
-- B. When you have already been driving at high speed for some time
-
-**Explanation:**
-The danger of underestimating one's own driving speed comes into place when you made a long journey driving at high speed, for example on the highway. Even wide, clear roads quickly beguile you to drive at high speed. On the other hand, a changing roadside development has the opposite effect.
-
----
-
-#### Question 2.1.05-005
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What can lead to your dangerously underestimating your own speed?**
-
-**Options:**
-- A. Driving for a long time at high speed
-- B. Driving on a good, wide road
-- C. Loud engine and tyre noise
-
-**Correct Answer(s):**
-- A. Driving for a long time at high speed
-- B. Driving on a good, wide road
-
-**Explanation:**
-Wide and clear roads without changing roadside development can lead to dangerous underestimation of one's own speed. But also, longer trips at higher speeds, such as on the highway, can lead to this effect. On the other hand, strong engine and tire noise let the driver perceive the speed more consciously.
-
----
-
-#### Question 2.1.05-006
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**You are approaching a narrow left-hand bend at high speed. Why must you reduce speed already before entering the bend?**
-
-**Options:**
-- A. - otherwise you will be thrown out of the bend to the right
-- B. - you will go into a skid if you do not brake until you are on the bend
-- C. - otherwise you will be thrown out of the bend to the left
-
-**Correct Answer(s):**
-- A. - otherwise you will be thrown out of the bend to the right
-- B. - you will go into a skid if you do not brake until you are on the bend
-
-**Explanation:**
-For you as the car driver there is a risk of skidding at increased speed. In the worst case, you could be thrown out of the bend and lose control of the vehicle. The centrifugal forces are too high at an increased speed. The tires can then no longer transfer the braking forces. That's why you should break early enough.
-
----
-
-#### Question 2.1.05-007-B
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**What must you do?**
-
-![Question Image](images/2_1_05-007-B.png)
-
-**Options:**
-- A. Drive slowly because children might run out from between the parked vehicles at any time
-- B. Drive slowly because a door on one of the vehicles could be opened on the roadway side
-- C. Drive at the permitted maximum speed because there is no actual apparent danger
-
-**Correct Answer(s):**
-- A. Drive slowly because children might run out from between the parked vehicles at any time
-- B. Drive slowly because a door on one of the vehicles could be opened on the roadway side
-
-**Explanation:**
-In this situation, you should stay below the speed limit. Children or other pedestrians could run onto the roadway between parked vehicles. In addition, you should expect that the doors of the parked vehicles could suddenly be opened to the side of the road.
-
----
-
 #### Question 2.1.05-008
 
 **Points:** 4 Points
@@ -21461,6 +16406,8 @@ In this situation, you should stay below the speed limit. Children or other pede
 **Licenses:** A, A1, A2, B, A80
 
 **You are approaching a sharp left-hand bend at high speed. Why is it necessary to reduce your speed before you have actually reached the bend?**
+
+Because otherwise my vehicle …
 
 **Options:**
 - A. - could slide off to the right along the bend
@@ -21544,79 +16491,6 @@ When driving on an avenue with narrow lane width, you must consider the followin
 
 ---
 
-#### Question 2.1.05-102
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**Why are you required to slow down now?**
-
-![Question Image](images/2_1_05-102.png)
-
-[Video: videos/2_1_05-102.mp4](videos/2_1_05-102.mp4)
-
-**Options:**
-- A. Because of the animal
-- B. Because of the tractor
-- C. Because of the course of the road
-
-**Correct Answer(s):**
-- A. Because of the animal
-
-**Explanation:**
-An animal runs on the road from the right. Since there is no vehicle behind you, you should delay, brake and drive to the right. This is the safest way to handle possible scenarios: the tractor could hit the animal and start skidding, the tractor could drive on your lane in an evasive maneuver, you could hit the animal and lose control of your vehicle.
-
----
-
-#### Question 2.1.05-103
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**Where must you anticipate dangerous situations suddenly arising?**
-
-**Options:**
-- A. In forested areas
-- B. After hilltops
-- C. In front of schools
-
-**Correct Answer(s):**
-- A. In forested areas
-- B. After hilltops
-- C. In front of schools
-
-**Explanation:**
-You must be aware of sudden, dangerous situations when: 1. visibility is severely restricted; 2. Persons or animals could unexpectedly appear on the road. In the case of limited visibility, you may detect obstacles such as broken vehicles on the roadway too late. You have less time to react accordingly. In forest areas you have to expect wild animals crossing suddenly during dusk times; in residential areas you have to expect children playing on the street. Caution is also required in front of schools and at school bus stops.
-
----
-
-#### Question 2.1.05-104-M
-
-**Points:** 5 Points
-
-**Licenses:** A, A1, A2, B, D, D1, D1E, DE, A80
-
-**Why do you have to lower your speed here?**
-
-![Question Image](images/2_1_05-104-M.png)
-
-[Video: videos/2_1_05-104-M.mp4](videos/2_1_05-104-M.mp4)
-
-**Options:**
-- A. Because of the vehicle overtaking
-- B. Because of the speed limit
-- C. Because of the low volume of traffic
-
-**Correct Answer(s):**
-- A. Because of the vehicle overtaking
-
-**Explanation:**
-The vehicle overtaking in front of you dangerously carries an accident risk, as it can lead to a collision. In order to prevent participation and also to give the other vehicles space to evade, your own speed must be reduced.
-
----
-
 #### Question 2.1.05-105-M
 
 **Points:** 4 Points
@@ -21642,103 +16516,8 @@ With a confusing right turn you have to expect different situations. Especially 
 
 ---
 
-#### Question 2.1.05-106-M
-
-**Points:** 5 Points
-
-**Licenses:** AM
-
-**Why do you have to reduce your speed and keep as far to the right as possible here?**
-
-![Question Image](images/2_1_05-106-M.png)
-
-[Video: videos/2_1_05-106-M.mp4](videos/2_1_05-106-M.mp4)
-
-**Options:**
-- A. Because of the [red car]
-- B. Because of the speed limit
-- C. Because of the [blue truck]
-
-**Correct Answer(s):**
-- A. Because of the [red car]
-
-**Explanation:**
-In this situation, because of the yellow car coming in the opposite direction, you have to reduce your speed and keep as far to the right as possible
-
----
-
 ### 2.1.06 Chapter Overtaking
 
-
-#### Question 2.1.06-002
-
-**Points:** 5 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**Why can it be dangerous if you, as the last in a queue, immediately overtake as soon as the oncoming traffic is past?**
-
-**Options:**
-- A. Because you must reckon with others in the queue swinging out to overtake
-- B. Because the distance needed to overtake might not be sufficient
-- C. Because if you perhaps need to push back into the queue, this could lead to an accident
-
-**Correct Answer(s):**
-- A. Because you must reckon with others in the queue swinging out to overtake
-- B. Because the distance needed to overtake might not be sufficient
-- C. Because if you perhaps need to push back into the queue, this could lead to an accident
-
-**Explanation:**
-If a convoy has formed, drivers should basically overtake one after the other. The last of a convoy has the longest overtaking path and must also expect other vehicles starting to overtake in front of him.
-
----
-
-#### Question 2.1.06-003-B
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What must you remember if you want to overtake?**
-
-![Question Image](images/2_1_06-003-B.png)
-
-**Options:**
-- A. The van could start to overtake the vehicle travelling in front of it
-- B. Oncoming traffic could appear
-- C. As no oncoming traffic is in sight, you may overtake without hesitation
-
-**Correct Answer(s):**
-- A. The van could start to overtake the vehicle travelling in front of it
-- B. Oncoming traffic could appear
-
-**Explanation:**
-In an overtaking maneuver you should make sure that the oncoming lane is free. Be sure that there are no bends or gates as well and you only overtake a car. Watch out for more road users, especially trucks.
-
----
-
-#### Question 2.1.06-004-B
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**Are you allowed to overtake the black car on this autobahn on the right?**
-
-![Question Image](images/2_1_06-004-B.png)
-
-**Options:**
-- A. No, because there is no queue of vehicles in the left lane
-- B. Yes, if you do not drive faster than 80 km/h
-- C. Yes, because there is enough space to overtake
-
-**Correct Answer(s):**
-- A. No, because there is no queue of vehicles in the left lane
-
-**Explanation:**
-The black car may not be overtaken on the right in this example. On freeways and highways, you may only overtake on the right as an exception. This is the case, for example, when a vehicle queue has formed on the left.
-
----
 
 #### Question 2.1.06-005-B
 
@@ -21747,6 +16526,8 @@ The black car may not be overtaken on the right in this example. On freeways and
 **Licenses:** A, A1, A2, AM, B, A80
 
 **Both cars are travelling at about 30 km/h. Are you allowed to overtake both before the bend?**
+
+No, because …
 
 ![Question Image](images/2_1_06-005-B.png)
 
@@ -21761,28 +16542,6 @@ The black car may not be overtaken on the right in this example. On freeways and
 
 **Explanation:**
 You may go over the broken line. An overtaking process would still be too dangerous here, because the manageable distance to overtake before the turn is too short. You also have to expect that the driver of the light car will start to overtake.
-
----
-
-#### Question 2.1.06-006-B
-
-**Points:** 5 Points
-
-**Licenses:** A, A1, A2, AM, B, T, A80
-
-**The driver of the overtaking car has evidently made a miscalculation. What must you do?**
-
-![Question Image](images/2_1_06-006-B.png)
-
-**Options:**
-- A. Brake immediately and veer to the right
-- B. Proceed as before
-
-**Correct Answer(s):**
-- A. Brake immediately and veer to the right
-
-**Explanation:**
-The car driver should reduce the speed. Otherwise an accident could occur. If this is not enough, you could additionally fall back on the grass verge on the right.
 
 ---
 
@@ -21819,6 +16578,8 @@ As the vehicle behind you has already started the overtaking process, you should
 
 **You want to overtake. What should you do?**
 
+I overtake …
+
 ![Question Image](images/2_1_06-008-M.png)
 
 [Video: videos/2_1_06-008-M.mp4](videos/2_1_06-008-M.mp4)
@@ -21834,51 +16595,6 @@ As the vehicle behind you has already started the overtaking process, you should
 
 **Explanation:**
 Here you can overtake if you can see over the required distance and if there is no oncoming vehicle (limited visibility).
-
----
-
-#### Question 2.1.06-009
-
-**Points:** 4 Points
-
-**Licenses:** B, T
-
-**Why are you not allowed to overtake here?**
-
-![Question Image](images/2_1_06-009.png)
-
-**Options:**
-- A. Because the visible stretch is not sufficient
-- B. Because I would not be able to maintain an adequate distance to the side in the event of oncoming traffic
-- C. Because I am not permitted to cross the central line
-
-**Correct Answer(s):**
-- A. Because the visible stretch is not sufficient
-- B. Because I would not be able to maintain an adequate distance to the side in the event of oncoming traffic
-
-**Explanation:**
-In general, you must not overtake if the entire overtaking distance is not visible or the side clearance to other road users cannot be met. Both negative factors are given in the present situation: The assessable track is too short for a safe overtaking maneuver. The minimum distance to the cyclists of 1.5 m cannot be met with oncoming traffic.
-
----
-
-#### Question 2.1.06-010
-
-**Points:** 5 Points
-
-**Licenses:** AM, B
-
-**You are being overtaken and the oncoming traffic is getting dangerously close. Despite this the other vehicle continues with the overtaking manoeuvre. What should you do?**
-
-**Options:**
-- A. - reduce my speed
-- B. - maintain my speed
-- C. - increase my speed
-
-**Correct Answer(s):**
-- A. - reduce my speed
-
-**Explanation:**
-You have to slow down and drive to the right, so that the overtaking vehicle driver can go back into lane on time. In no case should you increase the speed if you are overtaken.
 
 ---
 
@@ -22084,32 +16800,6 @@ If a car overtakes you despite oncoming traffic, you should delay and try to dri
 
 ---
 
-#### Question 2.1.06-019-M
-
-**Points:** 4 Points
-
-**Licenses:** AM
-
-**Why are you not allowed to overtake in this situation?**
-
-![Question Image](images/2_1_06-019-M.png)
-
-[Video: videos/2_1_06-019-M.mp4](videos/2_1_06-019-M.mp4)
-
-**Options:**
-- A. Because the motorbike wants to overtake me
-- B. Because my overtaking distance is too long
-- C. Because this is a no-overtaking zone
-
-**Correct Answer(s):**
-- A. Because the motorbike wants to overtake me
-- B. Because my overtaking distance is too long
-
-**Explanation:**
-You are not allowed to overtake because of the motorbike coming at a fast speed behind you that will overtake you. Also the distance required to overtake is too long in this situation
-
----
-
 #### Question 2.1.06-020-M
 
 **Points:** 5 Points
@@ -22161,32 +16851,6 @@ You should not overtake the truck, as you cannot see the distance required for t
 
 ---
 
-#### Question 2.1.06-022-M
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**Why must you abort your overtaking manoeuvre?**
-
-![Question Image](images/2_1_06-022-M.png)
-
-[Video: videos/2_1_06-022-M.mp4](videos/2_1_06-022-M.mp4)
-
-**Options:**
-- A. Because the tractor wants to turn left
-- B. Because it could obstruct oncoming traffic
-- C. Because a no-overtaking zone is visible ahead
-
-**Correct Answer(s):**
-- A. Because the tractor wants to turn left
-- B. Because it could obstruct oncoming traffic
-
-**Explanation:**
-You should abort the overtaking maneuver because the tractor wants to turn left and because oncoming traffic may be obstructed.
-
----
-
 #### Question 2.1.06-023-M
 
 **Points:** 4 Points
@@ -22194,6 +16858,8 @@ You should abort the overtaking maneuver because the tractor wants to turn left 
 **Licenses:** A, A1, A2, B, A80
 
 **What is the right course of action now?**
+
+I …
 
 ![Question Image](images/2_1_06-023-M.png)
 
@@ -22236,30 +16902,6 @@ The correct behavior (proactive) here is not to overtake as the yellow vehicle c
 
 ---
 
-#### Question 2.1.06-025-M
-
-**Points:** 5 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What is the right course of action now?**
-
-![Question Image](images/2_1_06-025-M.png)
-
-**Options:**
-- A. I brake immediately
-- B. I drive as far to the right as possible
-- C. I continue driving as before
-
-**Correct Answer(s):**
-- A. I brake immediately
-- B. I drive as far to the right as possible
-
-**Explanation:**
-As a vehicle is in your lane, you should slow down immediately and as far as possible turn right to avoid a collision.
-
----
-
 #### Question 2.1.06-026-M
 
 **Points:** 5 Points
@@ -22267,6 +16909,8 @@ As a vehicle is in your lane, you should slow down immediately and as far as pos
 **Licenses:** A, A1, A2, B, C1, D, D1, A80
 
 **Why are you not allowed to overtake now?**
+
+Because of the …
 
 ![Question Image](images/2_1_06-026-M.png)
 
@@ -22294,6 +16938,8 @@ Because of the motorcycle (oncoming traffic) and the course of the road and the 
 
 **Why are you not allowed to overtake here now?**
 
+Because of the …
+
 ![Question Image](images/2_1_06-027-M.png)
 
 [Video: videos/2_1_06-027-M.mp4](videos/2_1_06-027-M.mp4)
@@ -22318,6 +16964,8 @@ At this moment, a motorcyclist passes the tractor. Wait until you can safely beg
 **Licenses:** A, A1, A2, B, A80
 
 **Why are you not allowed to overtake here?**
+
+Because I …
 
 ![Question Image](images/2_1_06-028-M.png)
 
@@ -22518,6 +17166,8 @@ You are not allowed to overtake before the bend as your overtaking distance is t
 
 **Why do you have to switch to the right-hand lane?**
 
+Because of the …
+
 ![Question Image](images/2_1_06-103-M.png)
 
 [Video: videos/2_1_06-103-M.mp4](videos/2_1_06-103-M.mp4)
@@ -22669,127 +17319,6 @@ You cannot overtake the cyclist here because you cannot keep a sufficient distan
 ### 2.1.07 Chapter Special Traffic Situations
 
 
-#### Question 2.1.07-002-B
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What must you reckon with on this autobahn car park?**
-
-![Question Image](images/2_1_07-002-B.png)
-
-**Options:**
-- A. People suddenly stepping onto the roadway
-- B. Danger of skidding when you brake
-- C. Oncoming traffic
-
-**Correct Answer(s):**
-- A. People suddenly stepping onto the roadway
-- B. Danger of skidding when you brake
-
-**Explanation:**
-The surface of this freeway parking lot consists of cobblestones that are not only uneven but also wet. Be prepared for the fact that the braking distance of your vehicle is extended by the lower traction. You do not have to expect oncoming vehicles. Careless pedestrians, however, can unexpectedly step onto the road at any time.
-
----
-
-#### Question 2.1.07-004-B
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, T, A80
-
-**What do you do if you want to drive straight on?**
-
-![Question Image](images/2_1_07-004-B.png)
-
-**Options:**
-- A. Brake so that the driver in front can change lanes
-- B. 'Overtake the other vehicle in the left-hand lane since the traffic light is "green"'
-- C. Sound your horn to indicate to the driver in front that he may not change lanes so close to the crossroads
-
-**Correct Answer(s):**
-- A. Brake so that the driver in front can change lanes
-
-**Explanation:**
-You behave correctly if you reduce the speed of your vehicle and allow the preceding vehicle to change lane. The left lane may only be used for the purpose of turning left. Since you want to drive straight in the example, you must not use the left lane.
-
----
-
-#### Question 2.1.07-006-B
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, T, A80
-
-**You are approaching the vehicles in this picture. What do you do?**
-
-![Question Image](images/2_1_07-006-B.png)
-
-**Options:**
-- A. Watch if the truck and trailer remain on the hard shoulder
-- B. Allow the truck and trailer to enter the roadway when it indicates left
-- C. When the truck and trailer are indicating left, flash your headlights and proceed at a brisk pace
-
-**Correct Answer(s):**
-- A. Watch if the truck and trailer remain on the hard shoulder
-- B. Allow the truck and trailer to enter the roadway when it indicates left
-
-**Explanation:**
-Outside of built-up areas, slow vehicles such as tractors, trucks and mopeds often ride on the hard shoulder and can thus be overtaken more easily. If such a vehicle wants to turn left, or if it has to return to the main road for other reasons, you have to allow the driver to change his/her lane.
-
----
-
-#### Question 2.1.07-007-M
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What should you anticipate in this situation?**
-
-![Question Image](images/2_1_07-007-M.png)
-
-[Video: videos/2_1_07-007-M.mp4](videos/2_1_07-007-M.mp4)
-
-**Options:**
-- A. That the driver of the [yellow car] fails to see me
-- B. That there are loose chippings on the carriageway
-- C. That the vehicle ahead will turn right
-
-**Correct Answer(s):**
-- A. That the driver of the [yellow car] fails to see me
-- B. That there are loose chippings on the carriageway
-
-**Explanation:**
-The sign at the beginning of the video indicates "Beware of rolling gravel", so you must be aware that there is rolling gravel on the road and the yellow vehicle could miss you because the tractor in front of you obscures the view for the yellow car and for you.
-
----
-
-#### Question 2.1.07-008-M
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**[The white car] wants to turn left. What is the right course of action if [the car] fails to stop?**
-
-![Question Image](images/2_1_07-008-M.png)
-
-**Options:**
-- A. I reduce my speed
-- B. I waive my right of way
-- C. I sound my horn and continue driving as before
-
-**Correct Answer(s):**
-- A. I reduce my speed
-- B. I waive my right of way
-
-**Explanation:**
-The white car wants to turn left and since you do not know whether it will stop (you have the right of way), it is better to give up your right of way and reduce your speed.
-
----
-
 #### Question 2.1.07-009-M
 
 **Points:** 4 Points
@@ -22797,6 +17326,8 @@ The white car wants to turn left and since you do not know whether it will stop 
 **Licenses:** A, A1, A2, B, C, C1, D, D1, A80
 
 **Why must you brake now?**
+
+Because of the …
 
 ![Question Image](images/2_1_07-009-M.png)
 
@@ -22990,57 +17521,6 @@ The stalled vehicle is blocking the other vehicle's lane and restricting your vi
 
 ---
 
-#### Question 2.1.07-017
-
-**Points:** 5 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**Why should you continue to slow down here?**
-
-![Question Image](images/2_1_07-017.png)
-
-[Video: videos/2_1_07-017.mp4](videos/2_1_07-017.mp4)
-
-**Options:**
-- A. Because the red vehicle could cross onto my lane
-- B. Because other people may walk onto the road
-- C. Because otherwise my vehicle could leave the road
-
-**Correct Answer(s):**
-- A. Because the red vehicle could cross onto my lane
-- B. Because other people may walk onto the road
-
-**Explanation:**
-On the left lane a car has broken down. There's a person standing in front of the vehicle. Other passengers could leave the car and enter the lane. The approaching vehicle in the opposite lane could dodge onto your lane to overtake the broken-down vehicle and drive past the obstacle. If you delay, the danger of the situation would be reduced
-
----
-
-#### Question 2.1.07-018
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, C, C1, D, D1, T, C1E, D1E, DE, A80
-
-**What is the right course of action now?**
-
-![Question Image](images/2_1_07-018.png)
-
-[Video: videos/2_1_07-018.mp4](videos/2_1_07-018.mp4)
-
-**Options:**
-- A. I continue braking
-- B. I move into the left-hand lane
-- C. I continue driving as before
-
-**Correct Answer(s):**
-- A. I continue braking
-
-**Explanation:**
-The cyclist cannot continue his journey due to the transporter on the bike path. He will dodge onto the road and get into your lane. You cannot switch to the left lane because there is a vehicle to the left behind you. Slow down to defuse this dangerous situation.
-
----
-
 #### Question 2.1.07-019-M
 
 **Points:** 5 Points
@@ -23093,31 +17573,6 @@ The yellow car comes towards you as a wrong-way driver on the highway. Drive to 
 
 ---
 
-#### Question 2.1.07-021-M
-
-**Points:** 4 Points
-
-**Licenses:** AM
-
-**What is the right course of action now?**
-
-![Question Image](images/2_1_07-021-M.png)
-
-[Video: videos/2_1_07-021-M.mp4](videos/2_1_07-021-M.mp4)
-
-**Options:**
-- A. I stop behind the taxi
-- B. I move into the left-hand lane
-- C. I sound my horn repeatedly
-
-**Correct Answer(s):**
-- A. I stop behind the taxi
-
-**Explanation:**
-Given that you have traffic on the left line behind you, you should slow down and stop behind the taxi and wait for the traffic on the left to clear before overtaking the taxi
-
----
-
 #### Question 2.1.07-022-M
 
 **Points:** 3 Points
@@ -23125,6 +17580,8 @@ Given that you have traffic on the left line behind you, you should slow down an
 **Licenses:** A, A1, A2, B, A80
 
 **What is the correct course of action in this situation?**
+
+I have to …
 
 ![Question Image](images/2_1_07-022-M.png)
 
@@ -23309,6 +17766,8 @@ The abrupt braking and steering manoeuvres of the car in front are dangerous. Pa
 
 **What must you be aware of when driving along narrow avenues?**
 
+On narrow avenues …
+
 **Options:**
 - A. - it is frequently difficult for me to see into the road bends
 - B. - I have to drive particularly defensively
@@ -23417,28 +17876,6 @@ Slightly offset driving allows you to observe the vehicles in front. This allows
 
 ---
 
-#### Question 2.1.07-105
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What must you do after an accident with a game animal (for example a deer)?**
-
-**Options:**
-- A. Stop, switch on hazard warning lights and make the scene of the accident safe
-- B. Inform the police or the nearest forestry office
-- C. Proceed without stopping
-
-**Correct Answer(s):**
-- A. Stop, switch on hazard warning lights and make the scene of the accident safe
-- B. Inform the police or the nearest forestry office
-
-**Explanation:**
-After a wildlife accident, you must stop, turn on your hazard lights and secure the scene of the accident. You also have to inform the police or the nearest forestry office about the accident. Under no circumstances should you touch the game with your bare hands due to the danger of rabies!
-
----
-
 #### Question 2.1.07-106
 
 **Points:** 4 Points
@@ -23489,6 +17926,8 @@ According to the rule of thumb, the braking distance quadruples when the speed d
 **Licenses:** A, A1, A2, B, A80
 
 **When leaving a built-up area, both you and the vehicle approximately 15 m ahead of you increase speed from 50 km/h to 100 km/h. How should you change the safety distance between you and the vehicle ahead?**
+
+The safety distance should …
 
 **Options:**
 - A. - increase to at least 50 m
@@ -23586,6 +18025,8 @@ In this situation, you need to reduce the speed and allow the car driver to go b
 
 **What should you anticipate in this situation?**
 
+That the …
+
 ![Question Image](images/2_1_07-114-M.png)
 
 [Video: videos/2_1_07-114-M.mp4](videos/2_1_07-114-M.mp4)
@@ -23626,32 +18067,6 @@ Although you are on the priority road, you must always expect dangerous situatio
 
 **Explanation:**
 The maximum speed limit on this road is 80 km/h. You drive 80 km/h. The driver driving behind you harasses you to drive quicker; he/she comes dangerously close and falls below the required safety distance. Keep your speed. If you try to increase the safety margin by accelerating, the driver behind you will probably also accelerate. Braking, even briefly, endangers you and the car behind.
-
----
-
-#### Question 2.1.07-116
-
-**Points:** 5 Points
-
-**Licenses:** B, C1
-
-**What should you do?**
-
-![Question Image](images/2_1_07-116.png)
-
-[Video: videos/2_1_07-116.mp4](videos/2_1_07-116.mp4)
-
-**Options:**
-- A. I brake sharply and immediately
-- B. I take no evasive movement
-- C. I swerve towards the left
-
-**Correct Answer(s):**
-- A. I brake sharply and immediately
-- B. I take no evasive movement
-
-**Explanation:**
-If you suddenly have to brake immediately as much as possible, you stay on your lane and, if necessary, accept that you collide with the obstacle. Do not turn left because of oncoming traffic. Dodging to the right is out of the question as well, because you will get off the lane and possibly drive against one of the trees.
 
 ---
 
@@ -23736,6 +18151,8 @@ If a collision with an animal is no longer avoidable, the direction of travel is
 **Licenses:** B
 
 **The cruise control system of your motor vehicle is set to 130 km/h. What is the right course of action now?**
+
+I have to …
 
 ![Question Image](images/2_1_07-120-M.png)
 
@@ -23903,50 +18320,6 @@ Using the rear-view mirrors requires you to know the following: 1. Rear-view mir
 
 ---
 
-#### Question 2.1.07-204
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**You are driving into a right-hand bend. A motorcyclist approaches you at high speed. What risks should you take into account?**
-
-**Options:**
-- A. - will intrude into my lane because of the heavily tilted position
-- B. - will cut the corner and intrude into my lane
-- C. - will brake in good time and avoid intruding into my lane
-
-**Correct Answer(s):**
-- A. - will intrude into my lane because of the heavily tilted position
-- B. - will cut the corner and intrude into my lane
-
-**Explanation:**
-As you enter a right-hand turn, the oncoming motorcyclist makes a left turn. His upper body is tilted towards you. Bear in mind that the motorcyclist is almost as wide as a car while doing that. If the rider is riding too far at the center line to increase the radius of curvature and lower centrifugal forces, his upper body could be caught by your vehicle.
-
----
-
-#### Question 2.1.07-205
-
-**Points:** 4 Points
-
-**Licenses:** AM, B, L, T
-
-**On a narrow road you want to overtake cyclists on an incline. What should you do?**
-
-**Options:**
-- A. - maintain a large distance to the side
-- B. - allow the oncoming traffic to pass before overtaking
-- C. - drive carefully close past the cyclists
-
-**Correct Answer(s):**
-- A. - maintain a large distance to the side
-- B. - allow the oncoming traffic to pass before overtaking
-
-**Explanation:**
-Cyclists tend to sway more on inclines. So, the required minimum distance to the cyclist of 1.5 m should therefore be increased. Oncoming traffic must be allowed to pass before overtaking. Do not drive close to the cyclists while passing them.
-
----
-
 #### Question 2.1.07-206
 
 **Points:** 3 Points
@@ -24033,30 +18406,6 @@ By gusts of wind and tire blow your vehicle can break out and distract you from 
 
 ---
 
-#### Question 2.1.07-210-M
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, B, C1, D, D1, D1E, DE, A80
-
-**What should you anticipate?**
-
-![Question Image](images/2_1_07-210-M.png)
-
-**Options:**
-- A. A dangerous left-hand bend
-- B. An obstacle situated around the corner
-- C. Cross-wise moving traffic before the summit
-
-**Correct Answer(s):**
-- A. A dangerous left-hand bend
-- B. An obstacle situated around the corner
-
-**Explanation:**
-The danger sign warns of a sharp left turn. The crest blocks the view forward on the road. The curve is not visible. You have to expect a broken-down vehicle or another obstacle. Because of the road, there can be no cross traffic in front of the crest.
-
----
-
 #### Question 2.1.07-211-M
 
 **Points:** 3 Points
@@ -24106,28 +18455,6 @@ As you can see in the rearview mirror, there is a vehicle behind you in the left
 
 **Explanation:**
 The sign announces the end of the left lane. The traffic flow will condense from two lanes to a single lane. Halting traffic might occur. The vehicle in the left lane will change the lane. You have to allow the vehicles on the left side of the lane to change over to your lane according to the zip merging principle.
-
----
-
-#### Question 2.1.08-006-B
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What must you do here?**
-
-![Question Image](images/2_1_08-006-B.png)
-
-**Options:**
-- A. Check your speed again and, if necessary, brake
-- B. Brake only on the bend so as not to obstruct traffic following behind
-
-**Correct Answer(s):**
-- A. Check your speed again and, if necessary, brake
-
-**Explanation:**
-If the car driver drives at high speed on the highway for a long time, the senses get used to the fast pace. There is a risk of underestimating the pace. In particular, if you want to drive out, check your speed on the speedometer. Use the deceleration lane of the freeway to reduce your speed. Braking there doesn't hinder anybody. Then you can enter the sharp bend of the exit at a reasonable speed.
 
 ---
 
@@ -24295,30 +18622,6 @@ When approaching a jam end on the highway, you must reduce your speed and warn t
 
 ---
 
-#### Question 2.1.08-017
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What should you anticipate with this bend?**
-
-![Question Image](images/2_1_08-017.png)
-
-**Options:**
-- A. With an obstacle situated around the corner
-- B. That the bend will become tighter as it progresses
-- C. With oncoming traffic on my lane
-
-**Correct Answer(s):**
-- A. With an obstacle situated around the corner
-- B. That the bend will become tighter as it progresses
-
-**Explanation:**
-The course of the curve is not assessable. You always have to expect obstacles such as broken-down vehicles or traffic jams. Be prepared for a stop within sight. The curve may narrow in its course. Thereby you'll only notice in the curve that your speed is too high. It is important to reduce the speed on time.
-
----
-
 #### Question 2.1.08-018
 
 **Points:** 5 Points
@@ -24343,56 +18646,6 @@ The curve is difficult to assess for the car driver. There may be other road use
 
 ---
 
-#### Question 2.1.08-019
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**Why do you have to slow here?**
-
-![Question Image](images/2_1_08-019.png)
-
-[Video: videos/2_1_08-019.mp4](videos/2_1_08-019.mp4)
-
-**Options:**
-- A. Because of the truck
-- B. Because of the speed limit
-- C. Because of the white car
-
-**Correct Answer(s):**
-- A. Because of the truck
-
-**Explanation:**
-The moveable road barrier with flashing arrow in the right-hand lane forces the truck driver to change to your lane on the left. That's why you have to delay now. The white car behind you is no danger.
-
----
-
-#### Question 2.1.08-020
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, C, C1, D, D1, C1E, D1E, DE, A80
-
-**Why do you have to reduce your speed now?**
-
-![Question Image](images/2_1_08-020.png)
-
-[Video: videos/2_1_08-020.mp4](videos/2_1_08-020.mp4)
-
-**Options:**
-- A. Because of the blue car
-- B. Because of the speed limit
-- C. Because of the red van
-
-**Correct Answer(s):**
-- A. Because of the blue car
-
-**Explanation:**
-In this situation, the blue car is likely to change to the right lane. You should therefore reduce your speed and keep a safe distance from it
-
----
-
 #### Question 2.1.08-021
 
 **Points:** 4 Points
@@ -24413,29 +18666,6 @@ In this situation, the blue car is likely to change to the right lane. You shoul
 
 **Explanation:**
 You are on an acceleration lane to the freeway. On the acceleration lane it is permissible to drive faster than the vehicles on the continuous lane. Therefore, you can drive onto the highway at a faster pace in front of the green truck.
-
----
-
-#### Question 2.1.08-022
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**You are approaching these vehicles. What should you do in this situation?**
-
-![Question Image](images/2_1_08-022.png)
-
-**Options:**
-- A. I remain on the middle lane but without overtaking the white car
-- B. I remain on the middle lane and cautiously overtake the white car
-- C. I move into the left-hand lane and flash my headlights until the person in front vacates the lane
-
-**Correct Answer(s):**
-- A. I remain on the middle lane but without overtaking the white car
-
-**Explanation:**
-The white car on the left lane must not be overtaken on the right. To go behind it on the left lane and to make him/her change with flash light is also prohibited. You have to slow down and drive on the middle lane just as fast as the car. Allow him/her as much distance as it takes in order for him/her to be able to change to the middle lane at any time.
 
 ---
 
@@ -24471,6 +18701,8 @@ Please magnify the distance to the vehicle ahead and therefore hold a required s
 **Licenses:** A, A1, A2, B, A80
 
 **What should you do now?**
+
+I …
 
 ![Question Image](images/2_1_08-024-M.png)
 
@@ -24642,6 +18874,8 @@ As soon as you have entered the deceleration lane, you should brake. If you brak
 
 **When driving on motorways, why should you maintain the recommended speed of 130 km/h?**
 
+Because this …
+
 **Options:**
 - A. - can prevent accidents occurring
 - B. - can reduce the severity of possible accidents
@@ -24769,6 +19003,8 @@ To avoid driving against the direction of travel on the motorway, you should alw
 
 **What must you remember as bus driver on duty?**
 
+You may …
+
 **Options:**
 - A. - not have any beverages containing alcohol while on duty and while on stand-by duty
 - B. - not start to drive while under the effect of alcohol
@@ -24808,26 +19044,6 @@ Coming soon...
 ### 2.1.10 Chapter Fatigue Distraction
 
 
-#### Question 2.1.10-001
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**What must you do if you notice signs of fatigue when driving on open stretches of road at night (heavy eyelids, feeling chilly, sudden frights etc.)?**
-
-**Options:**
-- A. Interrupt your journey for an adequate break
-- B. Switch on the radio and proceed
-
-**Correct Answer(s):**
-- A. Interrupt your journey for an adequate break
-
-**Explanation:**
-You can only avoid signs of fatigue if you take sufficiently long breaks in time. Do not turn on the radio to stay awake, as there is a risk it will distract you further. If you already feel the first symptoms of fatigue, find a place where you can take a longer break as soon as possible.
-
----
-
 #### Question 2.1.10-002
 
 **Points:** 4 Points
@@ -24847,29 +19063,6 @@ You can only avoid signs of fatigue if you take sufficiently long breaks in time
 
 **Explanation:**
 Timely breaks prevent overfatigue. Gymnastic exercises during the break pep up the circulation and are good for the joints. Coffee has only a short-term mobilizing effect, which can then quickly turn into the opposite. That means you could fall asleep without warning.
-
----
-
-#### Question 2.1.10-003
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, B, C, C1, D, D1, C1E, D1E, DE, A80
-
-**What is the potential risk when using driver assistance systems?**
-
-**Options:**
-- A. - have false expectations of the systems
-- B. - pay too little attention to the traffic around him
-- C. - neglect his own personal responsibility
-
-**Correct Answer(s):**
-- A. - have false expectations of the systems
-- B. - pay too little attention to the traffic around him
-- C. - neglect his own personal responsibility
-
-**Explanation:**
-The car driver may have too high expectations of the advanced driver-assistance system. This may result in the car driver neglecting his or her own responsibility and paying too little attention to the traffic. Even when using advanced driver-assistance systems, the responsibility for safe driving remains with the driver.
 
 ---
 
@@ -24903,6 +19096,8 @@ Using electronic devices while driving can cause you to miss traffic signs and w
 
 **What frequently causes younger drivers to have “disco accidents”?**
 
+The drivers fail to notice that they …
+
 **Options:**
 - A. - are over-tired
 - B. - are physically exhausted
@@ -24915,28 +19110,6 @@ Using electronic devices while driving can cause you to miss traffic signs and w
 
 **Explanation:**
 All three are correct. The so-called disco accidents are caused by overtiredness, by physical exhaustion and by being unfit to drive.
-
----
-
-#### Question 2.1.10-006
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, B, C, C1, D, D1, A80
-
-**What is the right thing to do if you sense signs of fatigue during a night-time journey?**
-
-**Options:**
-- A. I interrupt the journey to take an adequate break
-- B. I allow a co-driver to drive, if possible
-- C. I decide against taking a break, and fight the tiredness
-
-**Correct Answer(s):**
-- A. I interrupt the journey to take an adequate break
-- B. I allow a co-driver to drive, if possible
-
-**Explanation:**
-As soon as you feel tired, you should take a break immediately. The risk of falling asleep increases with every second. If possible, you can let your passenger drive if they have the driving licence.
 
 ---
 
@@ -24994,6 +19167,8 @@ Telephoning while driving is only allowed via a hands-free system. Even then it 
 
 **When should you interrupt your journey?**
 
+When I …
+
 **Options:**
 - A. - want to pick an item that has fallen down in my vehicle
 - B. - notice that the concentration is decreasing
@@ -25012,48 +19187,6 @@ You should also stop if you want to cancel an object that has fallen into the ve
 ### 2.1.11 Chapter Affective Emotional Behaviour In Road Traffic
 
 
-#### Question 2.1.11-003
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**A slow driver prevents you from proceeding quickly. What is right?**
-
-**Options:**
-- A. You follow him until there is a possibility to overtake
-- B. You flash your headlights to make him drive faster
-- C. You close up to him in order to shorten the overtaking distance
-
-**Correct Answer(s):**
-- A. You follow him until there is a possibility to overtake
-
-**Explanation:**
-Never start a risky overtaking maneuver or force your frontman to speed up with your flash light. Keep the necessary safety distance and wait for a convenient opportunity for safe overtaking.
-
----
-
-#### Question 2.1.11-007
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What makes a good driver?**
-
-**Options:**
-- A. He treats others like partners, drives calmly and cooly and refrains from showing that he is superior
-- B. He uses every possibility to overtake, give the slip to others and show his superiority even if his manner of driving involves risks
-- C. He drives fast in order to show his abilities
-
-**Correct Answer(s):**
-- A. He treats others like partners, drives calmly and cooly and refrains from showing that he is superior
-
-**Explanation:**
-A good driver adheres to the traffic regulations and is characterized by a cooperative behavior in dealing with other road users. He/she refrains from risky driving styles and careless overtaking maneuvers. A good driver does not have to prove his/her skills to others.
-
----
-
 #### Question 2.1.11-008
 
 **Points:** 4 Points
@@ -25061,6 +19194,8 @@ A good driver adheres to the traffic regulations and is characterized by a coope
 **Licenses:** B
 
 **Travelling on a main road after a lengthy period of time of following behind, you are finally able to overtake a very slow-moving car. What should you do?**
+
+After overtaking …
 
 **Options:**
 - A. - I pull back in after an adequate distance in order not to impede the other driver
@@ -25098,47 +19233,6 @@ The car driver has to wait until overtaking is possible without danger and alway
 
 ---
 
-#### Question 2.1.11-010
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**Right before you want to drive off, you got annoyed about something and have become very angry. What should you do?**
-
-**Options:**
-- A. I only drive off, once I have calmed down again
-- B. I drive off, in order to distract myself from my anger
-- C. I try to reach my destination quickly, so that I can calm down there
-
-**Correct Answer(s):**
-- A. I only drive off, once I have calmed down again
-
-**Explanation:**
-Getting into the car angrily can negatively affect your driving style. If you are angry, your driving style is also aggressive and limited. Therefore, only get into your vehicle when you're abreacted.
-
----
-
-#### Question 2.1.11-011
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**You have just avoided a road traffic accident by performing an emergency braking manoeuvre. Your hands and knees are shaking. You are still far from your destination. What should you do?**
-
-**Options:**
-- A. - to the next stopping place, in order to calm myself down
-- B. - to my destination, so that I can recover my composure
-
-**Correct Answer(s):**
-- A. - to the next stopping place, in order to calm myself down
-
-**Explanation:**
-You should calm down first. Because your restlessness can have a negative effect on your driving style. Find a place to stop and relax. Afterwards you may continue the journey.
-
----
-
 #### Question 2.1.11-012
 
 **Points:** 3 Points
@@ -25168,6 +19262,8 @@ After a long day at work, you are usually not fully productive and get tired fas
 **Licenses:** A, A1, A2, AM, B, C, C1, D, D1, L, Mofa, T, A80
 
 **How can you recognise a good driver?**
+
+A good driver …
 
 **Options:**
 - A. - exhibits a calm and relaxed driving style
@@ -25239,6 +19335,8 @@ A defensive driving style can prevent accidents.
 **Licenses:** A, A1, A2, B, A80
 
 **Why can driving under pressure of time be dangerous?**
+
+Because, when driving under pressure of time …
 
 **Options:**
 - A. - risks are frequently underestimated
@@ -25345,160 +19443,6 @@ It is important that you are not distracted by the traffic if you are annoyed by
 
 ---
 
-#### Question 2.1.11-111
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**Why does environment friendly driving in general have a beneficial effect on traffic safety?**
-
-**Options:**
-- A. Because drivers think ahead when travelling, so that possible dangers can be recognized in time and well avoided
-- B. Because environment friendly driving avoids high speeds so that dangerous situations occur less frequently
-- C. Because you can only drive slowly using alternative fuels
-
-**Correct Answer(s):**
-- A. Because drivers think ahead when travelling, so that possible dangers can be recognized in time and well avoided
-- B. Because environment friendly driving avoids high speeds so that dangerous situations occur less frequently
-
-**Explanation:**
-Avoid high speeds and drive anticipatory. This not only has a positive effect on the environment. It also contributes to greater road safety.
-
----
-
-#### Question 2.1.11-112
-
-**Points:** 4 Points
-
-**Licenses:** AM, B
-
-**The queue you are driving in is overtaken in an inconsiderate manner by a car. Because of oncoming traffic the driver wants to join the queue in front of the car driving in front of you. This driver is annoyed and "closes the gap". What do you do?**
-
-**Options:**
-- A. You give in and let the jostling driver join the queue
-- B. You also "close the gap" in order to teach the jostling driver a lesson
-- C. Nothing, since you are not concerned
-
-**Correct Answer(s):**
-- A. You give in and let the jostling driver join the queue
-
-**Explanation:**
-In such a situation, by deliberately giving in, you should reduce the speed and giving the other road user space to go back into lane in order to reduce the risk of an accident. Remember that everyone can misjudge.
-
----
-
-#### Question 2.1.11-113
-
-**Points:** 4 Points
-
-**Licenses:** AM, B
-
-**A truck indicating to the right is driving in front of you. An impatient car driver is jostling you. What can you do?**
-
-**Options:**
-- A. I only overtake when I am completely certain that the traffic situation allows overtaking without danger
-- B. I open up the distance to the truck to make overtaking easier for the jostling driver
-- C. I overtake because I assume that the truck driver wishes to signal to me that overtaking is possible
-
-**Correct Answer(s):**
-- A. I only overtake when I am completely certain that the traffic situation allows overtaking without danger
-- B. I open up the distance to the truck to make overtaking easier for the jostling driver
-
-**Explanation:**
-In this situation it is better to cut back and keep a safe distance. Maybe the truck driver would like to signal that the road is clear. However, it may also be that he/she intends to stop or turn right. Only overtake if there is no danger. Increase the distance to the truck so that the pushy driver can overtake.
-
----
-
-#### Question 2.1.11-114
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**On a road not within a built-up area, a car is driving in front of you at a speed somewhat slower than that permitted. You are annoyed at the slower-moving car. What should you do?**
-
-**Options:**
-- A. I adjust my speed to that of the vehicle ahead
-- B. I overtake at a suitable place
-- C. I flash my headlights, until the car in front begins to drive faster
-
-**Correct Answer(s):**
-- A. I adjust my speed to that of the vehicle ahead
-- B. I overtake at a suitable place
-
-**Explanation:**
-You should definitely wait for a safe situation to overtake. Harassing someone by tailgating or flash light, however, represents a threat or even coercion. You should refrain from doing so.
-
----
-
-#### Question 2.1.11-115
-
-**Points:** 4 Points
-
-**Licenses:** AM, B
-
-**What can frequently lead to road traffic accidents during night-time recreational drives at the weekend?**
-
-**Options:**
-- A. - little experience driving after dark
-- B. - little experience with fully occupied vehicles
-- C. - little knowledge of road traffic regulations
-
-**Correct Answer(s):**
-- A. - little experience driving after dark
-- B. - little experience with fully occupied vehicles
-
-**Explanation:**
-Too little driving experience during the dark and a lack of knowledge about driving behavior in fully occupied vehicles often leads to accidents during nocturnal recreational rides on the weekend.
-
----
-
-#### Question 2.1.11-116
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**You are under time pressure. What must you ensure?**
-
-**Options:**
-- A. - to exceed the speed
-- B. - to drive through the traffic lights even when red
-- C. - to reduce the safety
-
-**Correct Answer(s):**
-- A. - to exceed the speed
-- B. - to drive through the traffic lights even when red
-- C. - to reduce the safety
-
-**Explanation:**
-Even if you are under time pressure, you must follow the traffic rules. This also means that you comply with the speed limits. After all, excessive speed is THE main cause of accidents.
-
----
-
-#### Question 2.1.11-117
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**Serious accidents frequently occur when young people drive cars during night-time recreational drives at weekends. What causes can be particularly relevant here?**
-
-**Options:**
-- A. Inappropriate speed
-- B. High risk readiness
-- C. Hesitant driving style
-
-**Correct Answer(s):**
-- A. Inappropriate speed
-- B. High risk readiness
-
-**Explanation:**
-Unreasonable speed and willingness to take risks often lead to serious accidents among young people during weekend rides at night.
-
----
-
 #### Question 2.1.11-118
 
 **Points:** 4 Points
@@ -25586,28 +19530,6 @@ When driving on a highway and being harassed by the car behind you, you should k
 
 ---
 
-#### Question 2.1.11-122
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**You overtake on a motorway. Behind you a car approaches at high speed, with headlights and indicators flashing. What should you do?**
-
-**Options:**
-- A. I continue overtaking swiftly
-- B. I pull over into the right-hand lane as soon as possible
-- C. I gently decelerate
-
-**Correct Answer(s):**
-- A. I continue overtaking swiftly
-- B. I pull over into the right-hand lane as soon as possible
-
-**Explanation:**
-The only thing you can do is to keep calm! Stay calm and do not try to score off the pushy driver. It is best to let him pass. If you have sufficient overtaking speed, you can still complete the overtaking process. As soon as the next opportunity arises, you should switch to the right lane and let the pushy driver pass.
-
----
-
 #### Question 2.1.11-123
 
 **Points:** 4 Points
@@ -25615,6 +19537,8 @@ The only thing you can do is to keep calm! Stay calm and do not try to score off
 **Licenses:** B
 
 **Five young friends are driving in a car to a recreational event. The mood is exuberant. To what risks can this give rise?**
+
+The driver will …
 
 **Options:**
 - A. - be distracted from events on the road
@@ -25627,27 +19551,6 @@ The only thing you can do is to keep calm! Stay calm and do not try to score off
 
 **Explanation:**
 For the car driver, there is a risk of getting carried away by the mood. He/She can be distracted by the others and overlook traffic hazards and make driving mistakes. It is recommended to set up rules of conduct for the passengers before starting the journey. So, the car driver is not a spoilsport or tempted in any way.
-
----
-
-#### Question 2.1.11-124
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**While driving on the motorway you overtake several vehicles. A vehicle approaches you from behind with indicators and headlights flashing. What should you do?**
-
-**Options:**
-- A. I continue driving until I can again pull into the right-hand lane
-- B. I turn on my hazard lights briefly to urge the vehicle behind to keep its distance
-- C. I brake briefly to prompt the vehicle behind to keep its distance
-
-**Correct Answer(s):**
-- A. I continue driving until I can again pull into the right-hand lane
-
-**Explanation:**
-The dense, aggressive tailgating of the following vehicle endangers all road users. For this reason, you should try to change to the right-hand lane in compliance with the safety distance. Any braking maneuver would only worsen this dangerous situation. Switching on the hazard light is prohibited in this case.
 
 ---
 
@@ -25775,6 +19678,8 @@ Brief microsleep often causes devastating accidents. If you have to yawn frequen
 
 **Your passenger wants to discuss something with you during the journey. What should you do?**
 
+I concentrate on …
+
 **Options:**
 - A. - my driving
 - B. - the discussion
@@ -25880,26 +19785,6 @@ Racing will increase your risk of accidents and put people at risk. You should i
 ### 2.2.02 Chapter Road Use
 
 
-#### Question 2.2.02-001
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, Mofa, A80
-
-**You are driving on a road with one lane in each direction and want to turn left. Where should you position yourself?**
-
-**Options:**
-- A. - towards the centre of the roadway
-- B. - on the right-hand edge of the roadway
-
-**Correct Answer(s):**
-- A. - towards the centre of the roadway
-
-**Explanation:**
-When turning left in this situation, go towards the center of the road (which is the left side of your lane)
-
----
-
 #### Question 2.2.02-002
 
 **Points:** 3 Points
@@ -25970,6 +19855,8 @@ The left-hand lane may only be used by a car driver for the temporary overtaking
 
 **What risks could arise if you drive in the right-hand lane alongside a truck?**
 
+I could …
+
 **Options:**
 - A. - be overlooked by the driver of the truck
 - B. - be overlooked by other road users
@@ -25992,6 +19879,8 @@ A truck will diminish both your visibility and other people on the road seeing y
 **Licenses:** T
 
 **What applies to you at the next junction?**
+
+I may …
 
 ![Question Image](images/2_2_02-008.png)
 
@@ -26109,6 +19998,8 @@ For motor vehicles with a maximum authorized mass of at least 7.5 t and combinat
 
 **What motor vehicles and combination vehicles are subject to a toll charge on motorways and federal highways?**
 
+Motor vehicles and combination vehicles that …
+
 **Options:**
 - A. - are used in road haulage operations
 - B. - have a gross vehicle weight rating of at least 7.5 t
@@ -26130,6 +20021,8 @@ Motor vehicles and vehicle combinations to a maximum authorized mass of at least
 **Licenses:** C, C1
 
 **You are transporting hazardous goods during winter. What should you do if road conditions deteriorate due to packed snow?**
+
+I have to …
 
 **Options:**
 - A. - ensure that no-one else is endangered
@@ -26174,6 +20067,8 @@ In order to continue to ensure the flow of traffic, please go possible on the sh
 
 **What risks could arise if you drive in the right-hand lane alongside a truck?**
 
+I could …
+
 **Options:**
 - A. - be unseen
 - B. - overlook other road users
@@ -26190,27 +20085,6 @@ A truck will diminish both your visibility and other people on the road seeing y
 
 ### 2.2.03 Chapter Speed
 
-
-#### Question 2.2.03-001
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, Mofa, A80
-
-**A large pool of water has formed on the roadway. What do you do?**
-
-**Options:**
-- A. Drive slowly, keeping your feet on the footrests
-- B. Do not brake, drive through the pool with your legs raised
-- C. Drive along the pavement
-
-**Correct Answer(s):**
-- A. Drive slowly, keeping your feet on the footrests
-
-**Explanation:**
-You should drive slowly on large pools of water as there is a risk of aquaplaning.
-
----
 
 #### Question 2.2.03-002
 
@@ -26533,27 +20407,6 @@ Your truck, which over 7.5 t gross. Total mass on a country road en route shall 
 
 ---
 
-#### Question 2.2.03-023
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, B, T, A80
-
-**You are driving on a good quality road in good visibility conditions. Within what distance must you be able to stop?**
-
-**Options:**
-- A. - the stretch of road visible to me
-- B. - half of the stretch of road visible to me
-- C. - twice the stretch of road visible to me
-
-**Correct Answer(s):**
-- A. - the stretch of road visible to me
-
-**Explanation:**
-With good visibility on a developed road, you must be able to stop within the assessable distance. At night, the range of the low beam is considered assessable.
-
----
-
 #### Question 2.2.03-024
 
 **Points:** 4 Points
@@ -26561,6 +20414,8 @@ With good visibility on a developed road, you must be able to stop within the as
 **Licenses:** A, A1, A2, AM, B, T, A80
 
 **You are driving in darkness on a well-constructed main road, using your dipped headlights. Within what distance must you be able to stop?**
+
+Within the range of the …
 
 **Options:**
 - A. - dipped headlights
@@ -26687,27 +20542,6 @@ For vehicles up to 3.5 tonnes of gross vehicle weight and without trailer, the m
 
 **Explanation:**
 For vehicles up to 3.5 tonnes of gross vehicle weight and without trailer, the maximum speed limit is 80 km/h.
-
----
-
-#### Question 2.2.03-107
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What must you remember particularly when driving with winter tyres (M + S)?**
-
-**Options:**
-- A. The maximum permissible speed for these tyres may not be exceeded
-- B. You may not drive faster than 80 km/h
-- C. The maximum permissible speed for cars fitted with snow chains applies
-
-**Correct Answer(s):**
-- A. The maximum permissible speed for these tyres may not be exceeded
-
-**Explanation:**
-The car driver must comply with the maximum speed limit when driving with winter tires. The speed depends on the type of winter tires and may exceed 80 km/h.
 
 ---
 
@@ -26891,49 +20725,6 @@ With your truck of 40 t you must go h on the highway 80 km /.
 
 ---
 
-#### Question 2.2.03-303
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, B, T, A80
-
-**You are driving with dipped headlights on a main road. Within what distance must you be able to stop?**
-
-**Options:**
-- A. - dipped headlights
-- B. - main beam lights
-- C. - side lights
-
-**Correct Answer(s):**
-- A. - dipped headlights
-
-**Explanation:**
-You are only allowed to drive so fast that you can stop within the assessable track. In this situation, this corresponds to the range of your low beam.
-
----
-
-#### Question 2.2.03-304
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What vehicles are subject to the recommended speed on motorways?**
-
-**Options:**
-- A. - cars
-- B. - motorbikes
-- C. - Trucks with a gross vehicle weight rating in excess of 3.5 t
-
-**Correct Answer(s):**
-- A. - cars
-- B. - motorbikes
-
-**Explanation:**
-On motorways, all cars and vehicles up to a maximum gross vehicle weight of 3.5 t have to observe the freeway speed limit. Exceeding this speed limit is not recommended even in favorable traffic conditions.
-
----
-
 #### Question 2.2.03-305
 
 **Points:** 3 Points
@@ -26999,26 +20790,6 @@ When driving behind another vehicle, you need to maintain the so-called "two-sec
 
 **Explanation:**
 In urban areas, as well as in city traffic, shorter distances are justified according to jurisdiction than out of town. The general "two-second distance" may be reduced to one second with attentive driving and favorable road conditions. At 50 km/h, this is about 15 meters. That's about three car lengths.
-
----
-
-#### Question 2.2.04-003
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, B, T, A80
-
-**What is the minimum distance that should normally be maintained from the vehicle in front outside built-up areas?**
-
-**Options:**
-- A. 1/2 the speedometer reading in metres
-- B. 1/5 the speedometer reading in metres
-
-**Correct Answer(s):**
-- A. 1/2 the speedometer reading in metres
-
-**Explanation:**
-Outside built-up areas, the distance to the vehicle in front must be at least half the mileage in meters, that means at 100 km/h the distance should be about 50 meters. Even the so-called 'two-second distance' was legally recognized.
 
 ---
 
@@ -27109,6 +20880,8 @@ StVO § 4 Abs.2: "Motor vehicles subject to a special speed restriction and vehi
 
 **You are driving on the motorway in a truck with a gross vehicle weight rating above 3.5 t. Your speed is more than 50 km/h. Why do you have to maintain a minimum distance of 50 m to the vehicle ahead?**
 
+Because I …
+
 **Options:**
 - A. - am reducing the risk of a rear-end collision
 - B. - then have more time to respond
@@ -27132,6 +20905,8 @@ thereby reducing the risk of a collision. The minimum distance is not used to be
 
 **Your are driving a coach at a speed in excess of 50 km/h on the motorway. Why do you have to maintain a minimum distance of 50 m to the vehicle ahead?**
 
+Because I …
+
 **Options:**
 - A. - am reducing the risk of a rear-end collision
 - B. - then have more time to respond
@@ -27153,6 +20928,8 @@ Coming soon...
 **Licenses:** B
 
 **You are driving a car with a caravan in tow. What is true regarding your distance to the vehicle ahead?**
+
+The distance …
 
 ![Question Image](images/2_2_04-105-M.png)
 
@@ -27177,6 +20954,8 @@ As a rule, the distance to the vehicle in front must be large enough for the ove
 **Licenses:** B
 
 **You are driving a heavily loaded car. Why should you maintain a greater safety distance to the vehicle ahead?**
+
+Because …
 
 **Options:**
 - A. - the braking distance may be extended
@@ -27256,6 +21035,8 @@ Coming soon...
 
 **What is true here regarding the distance between you and the vehicle ahead?**
 
+The distance to the …
+
 ![Question Image](images/2_2_04-207-M.png)
 
 **Options:**
@@ -27300,6 +21081,8 @@ If only one lane is available in your direction, you should keep a distance so g
 **Licenses:** C, C1E
 
 **You are driving a truck (12 t gross vehicle weight rating) at 80 km/h on a motorway. What must you ensure?**
+
+I must ensure that …
 
 **Options:**
 - A. - the distance between me and the vehicle ahead is at least 50 m
@@ -27381,6 +21164,8 @@ Here we speak of the so-called Einscherabstand. This is true for trucks of over 
 
 **You are driving in a combination vehicle outside of a built-up area on a road with only one lane in each direction. What distance must you usually maintain to the vehicle ahead?**
 
+The distance …
+
 **Options:**
 - A. - must be large enough that an overtaking vehicle can pull back into lane
 - B. - may not be greater than 10 m, in order that the traffic space can be optimally used
@@ -27440,54 +21225,6 @@ With limited view your maximum speed must not be higher than 50 h km / on all ro
 
 ---
 
-#### Question 2.2.05-007
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**You are driving on a road not within a built-up area and want to overtake a car. Where is the very latest point at which the overtaking manoeuvre should be completed?**
-
-**Options:**
-- A. Before the start of a solid line (traffic lane boundary)
-- B. Before a no-overtaking sign for vehicles of all types
-- C. Before the start of a lane marking
-
-**Correct Answer(s):**
-- A. Before the start of a solid line (traffic lane boundary)
-- B. Before a no-overtaking sign for vehicles of all types
-
-**Explanation:**
-You must finish the overtaking process at the latest before the restriction on overtaking. The restriction on overtaking is indicated by either a traffic sign or a solid line. While you are not allowed to drive over the solid line, you may drive over a broken line in order to overtake.
-
----
-
-#### Question 2.2.05-010
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**For what reason do you have to switch to the right-hand lane now?**
-
-![Question Image](images/2_2_05-010.png)
-
-[Video: videos/2_2_05-010.mp4](videos/2_2_05-010.mp4)
-
-**Options:**
-- A. Because of the rule on using the right-hand lane unless overtaking etc
-- B. Because of the red car
-- C. Because of the tractor
-
-**Correct Answer(s):**
-- A. Because of the rule on using the right-hand lane unless overtaking etc
-- B. Because of the red car
-
-**Explanation:**
-After you have overtaken the green van, you have to merge right again due to the obligation to drive on the right-hand side. But even the red car, which meets you on your lane, has to get back on the right lane again.
-
----
-
 #### Question 2.2.05-011
 
 **Points:** 5 Points
@@ -27521,6 +21258,8 @@ You may drive on the lane of the oncoming traffic if you intend to overtake. To 
 
 **What must you be prepared for now?**
 
+That the …
+
 ![Question Image](images/2_2_05-012.png)
 
 [Video: videos/2_2_05-012.mp4](videos/2_2_05-012.mp4)
@@ -27547,6 +21286,8 @@ You may have to be prepared for the fact that you cannot overtake now because th
 
 **To whom must you pay particularly close attention in this situation?**
 
+To the …
+
 ![Question Image](images/2_2_05-013.png)
 
 [Video: videos/2_2_05-013.mp4](videos/2_2_05-013.mp4)
@@ -27571,6 +21312,8 @@ In this situation, as a car driver you have to pay attention to the cyclist who 
 **Licenses:** A, A1, A2, B, A80
 
 **Why do you have to slow down here?**
+
+Because of the …
 
 ![Question Image](images/2_2_05-014-M.png)
 
@@ -27648,6 +21391,8 @@ You must wait with overtaking until the driver driving in front of you has finis
 
 **What is the right course of action now?**
 
+I …
+
 ![Question Image](images/2_2_05-017.png)
 
 [Video: videos/2_2_05-017.mp4](videos/2_2_05-017.mp4)
@@ -27721,6 +21466,8 @@ The bus has turned on the warning lights and is still driving to the bus stop. I
 
 **You want to overtake the vehicle driving up ahead of you. What is necessary to allow you to do so?**
 
+I have to …
+
 ![Question Image](images/2_2_05-020-M.png)
 
 [Video: videos/2_2_05-020-M.mp4](videos/2_2_05-020-M.mp4)
@@ -27764,31 +21511,6 @@ Just make sure that you do not exceed the permissible maximum speed.
 
 **Explanation:**
 The tractor seems to want to turn onto the dirt track on the right. Stay behind the tractor and wait until it has turned off. Overtaking it is dangerous because the implement installed at the rear could swerve.
-
----
-
-#### Question 2.2.05-102-M
-
-**Points:** 5 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**You want to overtake [the blue car]. What is the right course of action?**
-
-![Question Image](images/2_2_05-102-M.png)
-
-[Video: videos/2_2_05-102-M.mp4](videos/2_2_05-102-M.mp4)
-
-**Options:**
-- A. - overtake at a substantially higher speed
-- B. - overtake while maintaining the speed driven
-- C. - do not overtake, because a motorbike is in moving in the blind spot
-
-**Correct Answer(s):**
-- A. - overtake at a substantially higher speed
-
-**Explanation:**
-Wait for the bike to leave the blind spot. Note that the car driver who is overtaking has to drive at a higher speed than the driver who is being overtaken. Accelerate if necessary and finish your overtaking process before the restriction on overtaking takes effect, such as a solid line.
 
 ---
 
@@ -28036,6 +21758,8 @@ In Germany, you must drive on the right. As there is no vehicle in front of you 
 
 **How could a dangerous situation arise?**
 
+Due to a change of lane performed by the …
+
 ![Question Image](images/2_2_07-005.png)
 
 [Video: videos/2_2_07-005.mp4](videos/2_2_07-005.mp4)
@@ -28050,31 +21774,6 @@ In Germany, you must drive on the right. As there is no vehicle in front of you 
 
 **Explanation:**
 The fast driving style of the yellow truck suggests that he will overtake the blue truck in front of him as well. Their speed is faster than that of the trucks. You cannot dodge to the left as a car on the left lane is directly behind you. If the yellow truck swings out, you have to brake hard.
-
----
-
-#### Question 2.2.07-006
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What should you do now?**
-
-![Question Image](images/2_2_07-006.png)
-
-[Video: videos/2_2_07-006.mp4](videos/2_2_07-006.mp4)
-
-**Options:**
-- A. I let the blue car merge in front of me
-- B. I accelerate
-- C. I immediately change from the left lane to the central lane
-
-**Correct Answer(s):**
-- A. I let the blue car merge in front of me
-
-**Explanation:**
-Since the driver of the car on the right of the acceleration lane increases its speed, you should enable him/her to merge into traffic. Refrain from your right of way and reduce your own speed. You cannot change on the left lane as a vehicle approaches there.
 
 ---
 
@@ -28135,6 +21834,8 @@ You drive on the middle lane and in this situation you have to stay on the lane 
 **Licenses:** A, A1, A2, B, A80
 
 **What must you anticipate in this situation?**
+
+That the …
 
 ![Question Image](images/2_2_07-009.png)
 
@@ -28208,6 +21909,8 @@ The zipper merge is to be used when a lane cannot be used any further. The excep
 
 **What is true about using the hard shoulder in this situation?**
 
+The hard shoulder …
+
 ![Question Image](images/2_2_07-012-M.png)
 
 **Options:**
@@ -28230,6 +21933,8 @@ The traffic sign indicates that the hard shoulder is to be used like the right-h
 **Licenses:** A, A1, A2, B, C, C1, CE, D, D1, A80
 
 **What is true in this situation about using the hard shoulder?**
+
+The hard shoulder …
 
 ![Question Image](images/2_2_07-013-M.png)
 
@@ -28280,6 +21985,8 @@ If one of the lanes ends on a multi-lane road, vehicles must be allowed to move 
 
 **What applies to this road that is outside of a built-up area?**
 
+I may use the left-hand lane …
+
 ![Question Image](images/2_2_07-201-M.png)
 
 **Options:**
@@ -28299,28 +22006,6 @@ Therefore, you can only use the left lanes outside if you want to turn left.
 ### 2.2.09 Chapter Turning Turning And Reversing
 
 
-#### Question 2.2.09-001
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**Where are U-turns prohibited?**
-
-**Options:**
-- A. On motorways
-- B. On clearways for motor vehicles only
-- C. On farm or forest tracks
-
-**Correct Answer(s):**
-- A. On motorways
-- B. On clearways for motor vehicles only
-
-**Explanation:**
-You may not turn your vehicle on freeways or motorways. Reverse driving is strictly prohibited on both types of roads as well.
-
----
-
 #### Question 2.2.09-002-M
 
 **Points:** 5 Points
@@ -28328,6 +22013,8 @@ You may not turn your vehicle on freeways or motorways. Reverse driving is stric
 **Licenses:** A, A1, A2, B, A80
 
 **Why do you have to wait before the left turn?**
+
+Because of the …
 
 ![Question Image](images/2_2_09-002-M.png)
 
@@ -28353,6 +22040,8 @@ As a left-turning driver, you generally have to give priority to oncoming traffi
 **Licenses:** A, A1, A2, B, A80
 
 **What is the right course of action?**
+
+I make the turn …
 
 ![Question Image](images/2_2_09-003-M.png)
 
@@ -28404,6 +22093,8 @@ Since you are currently being overtaken, it is not possible to turn left. You mu
 
 **In this situation, why do you have to wait before the left turn?**
 
+Because of the …
+
 ![Question Image](images/2_2_09-005-M.png)
 
 [Video: videos/2_2_09-005-M.mp4](videos/2_2_09-005-M.mp4)
@@ -28421,31 +22112,6 @@ In this situation, you need to wait for the motorbike behind the car to pass bef
 
 ---
 
-#### Question 2.2.09-006-M
-
-**Points:** 5 Points
-
-**Licenses:** AM, L, T
-
-**What is the right course of action in this situation?**
-
-![Question Image](images/2_2_09-006-M.png)
-
-[Video: videos/2_2_09-006-M.mp4](videos/2_2_09-006-M.mp4)
-
-**Options:**
-- A. - after [the red car] has overtaken me
-- B. - now, so as not to impede the truck behind me
-- C. - now, so that my hesitation does not create any uncertainty in the minds of those behind me
-
-**Correct Answer(s):**
-- A. - after [the red car] has overtaken me
-
-**Explanation:**
-In this situation, you should first wait for the motorcycle to overtake you before turning left.
-
----
-
 #### Question 2.2.09-007-M
 
 **Points:** 5 Points
@@ -28453,6 +22119,8 @@ In this situation, you should first wait for the motorcycle to overtake you befo
 **Licenses:** AM, L, T
 
 **Why are you not allowed to turn off the road now?**
+
+Because of the …
 
 ![Question Image](images/2_2_09-007-M.png)
 
@@ -28573,6 +22241,8 @@ If you want to turn left in a one-way street, you should keep as far to the left
 
 **What is the right course of action when reversing?**
 
+I look behind me and …
+
 **Options:**
 - A. - ensure the road area is safe by additionally looking all around me
 - B. - drive slowly and attentively
@@ -28595,6 +22265,8 @@ When reversing, look to the rear and additionally secure the traffic area by loo
 **Licenses:** C, C1, D, L, T
 
 **You are driving a motor vehicle with a gross vehicle weight rating in excess of 3.5 t. At what speed do you have to turn right within a built-up area?**
+
+If cyclists or pedestrians are anticpated, at …
 
 **Options:**
 - A. - walking speed
@@ -28654,6 +22326,8 @@ Drive at walking speed to avoid danger and accidents.
 **Licenses:** C, C1, D, D1
 
 **You want to reverse your vehicle out of a property lot onto a road. What must you do?**
+
+I have to …
 
 **Options:**
 - A. - arrange for someone to direct me, if necessary
@@ -28849,29 +22523,6 @@ A parking ban in accordance with the road traffic act applies in all places wher
 
 ---
 
-#### Question 2.2.12-005
-
-**Points:** 2 Points
-
-**Licenses:** B
-
-**Who has priority at this parking space?**
-
-![Question Image](images/2_2_12-005.png)
-
-**Options:**
-- A. The white vehicle, because it has arrived at the parking space first
-- B. No one, both drivers should agree
-- C. Me, because I am parking by driving in forwards
-
-**Correct Answer(s):**
-- A. The white vehicle, because it has arrived at the parking space first
-
-**Explanation:**
-The vehicle that reaches the parking space first always has priority. Priority will also be given in the event that the vehicle drives past the parking space just in order to park backwards or perform other movements that are useful for parking in this gap. Priority is also maintained when the vehicle is waiting at the parking space.
-
----
-
 #### Question 2.2.12-006
 
 **Points:** 3 Points
@@ -28879,6 +22530,8 @@ The vehicle that reaches the parking space first always has priority. Priority w
 **Licenses:** A, A1, A2, AM, Mofa, A80
 
 **What do you have to consider when parking your motorbike?**
+
+The parked motorbike …
 
 **Options:**
 - A. - may not obstruct anyone
@@ -28935,28 +22588,6 @@ Basically, the lane is to be used for parking a vehicle. Motorbikes may be parke
 **Explanation:**
 When you park your motorbike or scooter, the same rules and prohibitions apply to you as for car drivers. This means that you are not allowed to simply park your motorbike or scooter on the pavement. You must park your bike on the road, just like car owners. Parking on the pavement is also only permitted for motorbikes or scooters in marked parking spaces or if appropriate traffic signs permit this.
 You should also always pay attention to the surface on which you park your motorbike; if the surface is too soft or too uneven, your motorbike can quickly fall over and cause other hazards.
-
----
-
-#### Question 2.2.12-101-B
-
-**Points:** 2 Points
-
-**Licenses:** B
-
-**Both cars want to park here. Which car takes precedence?**
-
-![Question Image](images/2_2_12-101-B.png)
-
-**Options:**
-- A. The red car
-- B. The white car
-
-**Correct Answer(s):**
-- A. The red car
-
-**Explanation:**
-In this case, the red car has right of way. He has reached the parking space first. Priority will also be given in the event that the vehicle drives past the parking space just in order to park backwards or perform other movements that are useful for parking in this gap.
 
 ---
 
@@ -29025,6 +22656,8 @@ Parking a trailer with a maximum authorized mass of more than 2 t is permitted i
 **Licenses:** B, L, T
 
 **What must you remember when parking a trailer without a truck?**
+
+The trailer …
 
 **Options:**
 - A. - may not be parked for more than 2 weeks on public roads
@@ -29230,6 +22863,8 @@ Wherever traffic signs dictate, the car driver must use a parking disc. It is al
 
 **The time on a parking meter has not yet run out. What do you do?**
 
+You may …
+
 **Options:**
 - A. - use the time left on the meter without inserting more money
 - B. - not use the time left on the meter
@@ -29311,136 +22946,6 @@ After field work, the lighting and signaling device must be cleaned if necessary
 ### 2.2.14 Chapter Duty Of Care
 
 
-#### Question 2.2.14-001
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**How must you safeguard your motorcycle against unauthorized use?**
-
-**Options:**
-- A. By removing the ignition key
-- B. By locking the steering
-- C. By engaging top gear
-
-**Correct Answer(s):**
-- A. By removing the ignition key
-- B. By locking the steering
-
-**Explanation:**
-To avoid other people to use your motorcycle, remove the ignition key and lock the steering.
-
----
-
-#### Question 2.2.14-002
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**You want to park your motorcycle on its prop stand. What do you have to consider?**
-
-**Options:**
-- A. The surface under the prop stand must be firm
-- B. You must extend the prop stand to the end position
-- C. You should only park your motorcycle on an upward slope
-
-**Correct Answer(s):**
-- A. The surface under the prop stand must be firm
-- B. You must extend the prop stand to the end position
-
-**Explanation:**
-To avoid your motorcycle to tip over, make sure the surface is firm and can support the weight of the motorcycle and that you swing the side stand all the way up to the stop.
-
----
-
-#### Question 2.2.14-003
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**You want to park your motorcycle on its main stand. What do you have to consider?**
-
-**Options:**
-- A. The surface under the main stand must be firm
-- B. You may only use the main stand to park your motorcycle for a short time
-
-**Correct Answer(s):**
-- A. The surface under the main stand must be firm
-
-**Explanation:**
-To avoid your motorcycle to tip over, make sure the surface is firm and can support the weight of the motorcycle. You can park your bike that way for a short or long time.
-
----
-
-#### Question 2.2.14-004
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**Where should you not park a motorcycle (using main or side stand)?**
-
-**Options:**
-- A. On soft ground
-- B. Where the parking surface is a steep downward slope
-- C. On firm ground
-
-**Correct Answer(s):**
-- A. On soft ground
-- B. Where the parking surface is a steep downward slope
-
-**Explanation:**
-To avoid your motorcycle to tip over, make sure the surface is firm and can support the weight of the motorcycle. Also make sure that the surface is not too steep downwards which would make the main or side stand unsafe and at risk of tipping over
-
----
-
-#### Question 2.2.14-005
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**Which precautionary measures must you take when parking a motorcycle?**
-
-**Options:**
-- A. Park on firm ground
-- B. Remove the ignition key
-- C. Lock the handlebar
-
-**Correct Answer(s):**
-- A. Park on firm ground
-- B. Remove the ignition key
-- C. Lock the handlebar
-
-**Explanation:**
-You must make sure that no other people can use your motorcycle by removing the ignition key and locking in the handlebar/steering. Also make sure that the groud is firm to avoid the motorcycle to tip over.
-
----
-
-#### Question 2.2.14-006
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**You want to park your motorcycle. What must you consider?**
-
-**Options:**
-- A. The parking surface must be firm
-- B. You can lean the motorcycle against a lamppost if you put it into gear
-- C. You must switch on the dipped headlight
-
-**Correct Answer(s):**
-- A. The parking surface must be firm
-
-**Explanation:**
-When parking, to avoid your motorcycle to tip over, make sure the surface is firm and can support the weight of the motorcycle.
-
----
-
 #### Question 2.2.14-008
 
 **Points:** 3 Points
@@ -29448,6 +22953,8 @@ When parking, to avoid your motorcycle to tip over, make sure the surface is fir
 **Licenses:** A, A1, A2, AM, A80
 
 **How do you secure your motorcycle against being used without permission?**
+
+I must …
 
 **Options:**
 - A. - remove the ignition key
@@ -29510,28 +23017,6 @@ The side stand is designed for parking a motorbike. Try to avoid slopes when par
 
 ---
 
-#### Question 2.2.14-101
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**How must you safeguard your vehicle against theft?**
-
-**Options:**
-- A. By removing the ignition key, engaging the steering wheel lock and closing the windows
-- B. By locking the doors and boot
-- C. By activating the differential lock
-
-**Correct Answer(s):**
-- A. By removing the ignition key, engaging the steering wheel lock and closing the windows
-- B. By locking the doors and boot
-
-**Explanation:**
-To secure the car against theft, you must first close all the windows and doors. The ignition key must be removed in any case. Snap the steering wheel lock into place to additionally secure the car.
-
----
-
 #### Question 2.2.14-102
 
 **Points:** 3 Points
@@ -29577,50 +23062,6 @@ When entering and exiting, you must take care not to endanger the other road use
 
 ---
 
-#### Question 2.2.14-105
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**What is important when children are getting in and out of a car?**
-
-**Options:**
-- A. Let the children in or out, if possible, on the pavement side
-- B. Let the children in or out on the roadway side only under supervision
-- C. Children are not allowed to get in or out of a car on public roads
-
-**Correct Answer(s):**
-- A. Let the children in or out, if possible, on the pavement side
-- B. Let the children in or out on the roadway side only under supervision
-
-**Explanation:**
-As a car driver, you should make sure that children get on and off directly on the sidewalk. If the situation does not allow this, they should only get in or out on the side of the road under the supervision of an adult. Children are seen worse and are unpredictable in their behavior.
-
----
-
-#### Question 2.2.14-106
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What should you call the attention of your passengers to before exiting?**
-
-**Options:**
-- A. - they should heed the traffic flowing on the left-side
-- B. - they should heed the pedestrians walking on the right-side
-- C. - cyclists are required to wait on cycle paths
-
-**Correct Answer(s):**
-- A. - they should heed the traffic flowing on the left-side
-- B. - they should heed the pedestrians walking on the right-side
-
-**Explanation:**
-As a car driver you must take the necessary measures to avoid accidents or traffic disruptions when passengers leave the vehicle. Point that out to passengers when they get off on a bike path. Cyclists are not required to wait on bike paths. Anyone entering or leaving the car may not endanger other road users.
-
----
-
 #### Question 2.2.14-107-M
 
 **Points:** 4 Points
@@ -29653,6 +23094,8 @@ Anyone getting in or out of the car must behave in such a way as to avoid endang
 **Licenses:** B
 
 **You have stopped in a parking strip and now want to exit your vehicle. What must you do in this situation?**
+
+I observe the traffic approaching from the rear …
 
 ![Question Image](images/2_2_14-108-M.png)
 
@@ -29700,6 +23143,8 @@ You have to make sure that no unauthorised persons use your car. Therefore, rem
 
 **You want to let a child out of your car. What should you be aware of when doing so?**
 
+The child should …
+
 **Options:**
 - A. - exit the car on the same side as the footpath
 - B. - not have to cross over the carriageway
@@ -29717,28 +23162,6 @@ As a car driver, you should make sure that children get on and off directly on t
 
 ### 2.2.15 Chapter Immobilisation And Towing Of Vehicles
 
-
-#### Question 2.2.15-001
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What is allowed when your motorcycle has broken down with engine damage?**
-
-**Options:**
-- A. Loading the motorcycle on a vehicle and having it transported
-- B. Pushing the motorcycle to the nearest garage
-- C. Having the motorcycle towed
-
-**Correct Answer(s):**
-- A. Loading the motorcycle on a vehicle and having it transported
-- B. Pushing the motorcycle to the nearest garage
-
-**Explanation:**
-You cannot tow a broken motorcycle, it will tip over and fall. Instead you should either push it or transport it.
-
----
 
 #### Question 2.2.15-002
 
@@ -29763,48 +23186,6 @@ According to § 15a (4) StVO, motorcycles must not be towed with a tow rope.
 
 ---
 
-#### Question 2.2.15-103
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**You want to tow another vehicle with your car. What must you know?**
-
-**Options:**
-- A. You must at least have a driving permit class B
-- B. You must at least have a driving permit class BE
-
-**Correct Answer(s):**
-- A. You must at least have a driving permit class B
-
-**Explanation:**
-You need to know if it is a vehicle with a gearshift, automatic transmission or an electric car. An electric car cannot be towed, it must be loaded. A vehicle with an automatic transmission can only be towed for a few kilometers in level "N" without any damage.
-
----
-
-#### Question 2.2.15-104
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**A car with servo brakes has broken down with engine damage. What is correct when towing the car away?**
-
-**Options:**
-- A. The car being towed can only achieve slight braking effect even when increased pressure is applied to the pedal
-- B. If possible, use a tow-bar
-- C. The action of the foot brake is not impaired by the engine not running
-
-**Correct Answer(s):**
-- A. The car being towed can only achieve slight braking effect even when increased pressure is applied to the pedal
-- B. If possible, use a tow-bar
-
-**Explanation:**
-If possible, use a tow bar when towing a vehicle with a brake booster. Because a brake booster works only with the engine running. When the engine is off, only a weak braking effect can be achieved in this vehicle even with strong pressure on the foot brake.
-
----
-
 #### Question 2.2.15-105
 
 **Points:** 3 Points
@@ -29812,6 +23193,8 @@ If possible, use a tow bar when towing a vehicle with a brake booster. Because a
 **Licenses:** B
 
 **A car with power steering has broken down with engine damage and must be towed away. What is correct?**
+
+The steering of the broken down car …
 
 **Options:**
 - A. - is considerably heavier
@@ -29823,27 +23206,6 @@ If possible, use a tow bar when towing a vehicle with a brake booster. Because a
 
 **Explanation:**
 The function of the power steering depends on the engine and only works when the engine is running. If the engine and the assistive function of the power steering fail, steering is considerably more difficult and you need more power. The steering is impaired in its function.
-
----
-
-#### Question 2.2.15-106
-
-**Points:** 4 Points
-
-**Licenses:** B, L, T
-
-**At what distance must the warning triangle be placed when a car has broken down on a road with fast-moving traffic?**
-
-**Options:**
-- A. At a distance of around 100 m
-- B. At a distance of around 50 m
-- C. At a distance of around 10 m
-
-**Correct Answer(s):**
-- A. At a distance of around 100 m
-
-**Explanation:**
-If you are staying on a road with fast traffic with your vehicle, you must set up the warning triangle at a distance of approx. 100 m. Make the breakdown situation visible to other road users by switching on the hazard lights.
 
 ---
 
@@ -29866,27 +23228,6 @@ If you are staying on a road with fast traffic with your vehicle, you must set u
 
 **Explanation:**
 If a vehicle has a breakdown on a multi-lane roadway at a location where it cannot be detected in time as an obstacle, you as a car driver must immediately turn on the hazard lights. Afterwards, a breakdown triangle should be placed clearly visible at a sufficient distance, in fast traffic about 100 m in front of the vehicle. You do not need to switch on the reversing light.
-
----
-
-#### Question 2.2.15-108
-
-**Points:** 4 Points
-
-**Licenses:** B, L, T
-
-**When must you switch on the hazard warning lights?**
-
-**Options:**
-- A. When your vehicle has broken down at a place where it cannot readily be recognized as a stationary obstruction
-- B. When double-parking
-- C. For all loading or unloading
-
-**Correct Answer(s):**
-- A. When your vehicle has broken down at a place where it cannot readily be recognized as a stationary obstruction
-
-**Explanation:**
-If a car breaks down on a multi-lane roadway at a location where it cannot be recognized in time as an obstacle, the hazard light must be switched on immediately. Parking in the second row is generally prohibited. This does not change just by switching on the hazard lights. It is not allowed. When loading and unloading the hazard light must not be switched on.
 
 ---
 
@@ -29920,6 +23261,8 @@ When towing, the distance between the towing vehicle and the towed vehicle shall
 
 **Your car suffers a flat tyre on the motorway. What should you do?**
 
+I have to …
+
 **Options:**
 - A. - turn on my hazard lights and park as far to the right as possible
 - B. - place the warning triangle at a distance of about 100 m
@@ -29941,6 +23284,8 @@ If your vehicle breaks down on a multi-lane road due to a flat tire in a place w
 **Licenses:** B
 
 **You car has a fault and can no longer be driven. What must you be aware of during towing?**
+
+During towing …
 
 **Options:**
 - A. - the force required to operate the brake pedal is significantly greater if the engine has failed
@@ -29964,6 +23309,8 @@ Keep in mind that without the engine working, the brake boosters of the engine b
 
 **You car has a fault and can no longer be driven. What must you be aware of during towing?**
 
+During towing …
+
 **Options:**
 - A. - the hazard lights must be switched on on both vehicles
 - B. - the towing cable should be kept as taut as possible
@@ -29975,29 +23322,6 @@ Keep in mind that without the engine working, the brake boosters of the engine b
 
 **Explanation:**
 When towing, the towing vehicle and the towed vehicle must turn on the hazard lights. The tow rope should be kept as tight as possible. If the breakdown did not occur on the freeway, it is not allowed to drive onto the freeway during towing.
-
----
-
-#### Question 2.2.15-113
-
-**Points:** 4 Points
-
-**Licenses:** B, C, C1, D, D1, C1E, D1E, DE
-
-**You experience a breakdown outside of a built-up area. Your motor vehicle is located on the carriageway behind a bend in the road. What is the right course of action in this situation?**
-
-**Options:**
-- A. I have to turn on my hazard lights
-- B. I must at least position a conspicuous warning sign behind the vehicle
-- C. I should wear a high-visibility vest
-
-**Correct Answer(s):**
-- A. I have to turn on my hazard lights
-- B. I must at least position a conspicuous warning sign behind the vehicle
-- C. I should wear a high-visibility vest
-
-**Explanation:**
-To secure the area, the car driver must turn on the hazard lights and set up a sign behind the vehicle to warn other road users. In addition, you should wear a safety vest for improved visibility.
 
 ---
 
@@ -30102,6 +23426,8 @@ Outside built-up areas, you as a car driver may use the flashlight to signal you
 
 **When must you switch on the hazard lights on your vehicle?**
 
+If my vehicle …
+
 **Options:**
 - A. - experiences a breakdown at a place where the view is obscured
 - B. - is being towed
@@ -30137,50 +23463,6 @@ If your car breaks down in a blind spot, you should warn other road users with y
 
 **Explanation:**
 A look at the dashboard is enough and the car driver immediately recognizes from the yellow warning light that the rear fog-lamp is in operation. According to the highway traffic act, the warning light must be in direct field of vision.
-
----
-
-#### Question 2.2.17-002
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**Your motorcycle is fitted with a fog headlamp. What must you remember about lighting when it is foggy?**
-
-**Options:**
-- A. The fog headlamp may be used instead of dipped headlight
-- B. The fog headlamp may be used with dipped headlight
-- C. You may drive with parking lights only
-
-**Correct Answer(s):**
-- A. The fog headlamp may be used instead of dipped headlight
-- B. The fog headlamp may be used with dipped headlight
-
-**Explanation:**
-When it is foggy, you are less visible to other people on the road. To increase your visibility you may use your headlamp instead or with dipped headlights
-
----
-
-#### Question 2.2.17-004
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**It is dark and the main beam fails because the bulb filament has burnt out. What must you do?**
-
-**Options:**
-- A. Immediately switch to dipped headlight
-- B. Replace the bulb as soon as possible
-- C. Proceed slowly to the nearest garage using parking lights
-
-**Correct Answer(s):**
-- A. Immediately switch to dipped headlight
-- B. Replace the bulb as soon as possible
-
-**Explanation:**
-You need to make sure that you are both visible to other people on the road and that you are yourself able to see the road. Make sure to replace the bulb as soon as possible in the meantime immediately switch on dipped headlights.
 
 ---
 
@@ -30236,6 +23518,8 @@ The car driver must turn on the low beam on his own vehicle in order not to blin
 
 **The rear lighting systems of your car are covered. What has to be done?**
 
+A luminaire rail system with all rear lighting systems …
+
 **Options:**
 - A. - must be attached in any case
 - B. - need only be attached for journeys at dusk or during the hours of darkness
@@ -30246,28 +23530,6 @@ The car driver must turn on the low beam on his own vehicle in order not to blin
 
 **Explanation:**
 You must always attach a light carrier with all the rear lights to your vehicle. Keep in mind that you as a car driver are responsible for the effectiveness of the lighting equipment. A kilometer limit does not exist in this situation.
-
----
-
-#### Question 2.2.17-011
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, AM, B, L, T, A80
-
-**Depending on the motor vehicle, how can you tell if the main beam is switched on?**
-
-**Options:**
-- A. - position of the control switch
-- B. - blue indicator light
-- C. - green indicator light
-
-**Correct Answer(s):**
-- A. - position of the control switch
-- B. - blue indicator light
-
-**Explanation:**
-The blue indicator with the headlight symbol indicates that the high beam is on. In addition, you can recognize the position of the switch by touching it whether the main beam is turned on or not. The green warning light does not represent high beam, but low beam.
 
 ---
 
@@ -30292,27 +23554,6 @@ In Germany it is compulsory to switch on the dipped headlights in the dark. When
 
 ---
 
-#### Question 2.2.17-013
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, AM, B, L, T, A80
-
-**How can you tell that your main beam lights are switched on?**
-
-**Options:**
-- A. - blue indicator lamp
-- B. - green indicator lamp
-- C. - red indicator lamp
-
-**Correct Answer(s):**
-- A. - blue indicator lamp
-
-**Explanation:**
-The blue control light indicates that the high beam is switched on.
-
----
-
 #### Question 2.2.17-101
 
 **Points:** 3 Points
@@ -30320,6 +23561,8 @@ The blue control light indicates that the high beam is switched on.
 **Licenses:** B
 
 **When are you allowed to use fog headlamps also during the day?**
+
+When visibility is considerably reduced …
 
 **Options:**
 - A. - by fog or falling snow
@@ -30377,70 +23620,6 @@ Cars may only be parked on unlit roads with parking lights switched on within bu
 
 ---
 
-#### Question 2.2.17-104
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**When you are driving, how can you tell whether the headlights are switched on full beam?**
-
-**Options:**
-- A. By a blue indicator light
-- B. By a red indicator light
-- C. By a green indicator light
-
-**Correct Answer(s):**
-- A. By a blue indicator light
-
-**Explanation:**
-Usually there is a blue indicator light in the area of ​​the speedometer which indicates the function of the high beam. If this blue light is turned on, the main beam of your vehicle is switched on as well.
-
----
-
-#### Question 2.2.17-105
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**Which dangers can arise from a manual light range adjustment being incorrectly set?**
-
-**Options:**
-- A. Oncoming traffic may be dazzled
-- B. Visibility may be too low
-- C. Headlamps may fail
-
-**Correct Answer(s):**
-- A. Oncoming traffic may be dazzled
-- B. Visibility may be too low
-
-**Explanation:**
-The headlamp beam height control is there to adjust the orientation of the headlamps to the load of the vehicle. If set incorrectly, they are either set too low - the visibility is too low - or too high. If they are set too high, it blinds oncoming traffic. The head lamps themselves are therefore not enough.
-
----
-
-#### Question 2.2.17-107
-
-**Points:** 3 Points
-
-**Licenses:** B, L, T
-
-**Are you allowed to drive only with side lights (parking lights) in darkness?**
-
-**Options:**
-- A. No
-- B. Yes, if you are driving in a queue outside built-up areas
-- C. Yes, if the roadway is sufficiently lit in built-up areas
-
-**Correct Answer(s):**
-- A. No
-
-**Explanation:**
-With marker lights alone, you are not allowed to ride as a car driver under any circumstances. A synonymous designation for marker light is parking light. The name says it all: Parking light is intended exclusively for stationary, possibly parked cars.
-
----
-
 #### Question 2.2.17-109
 
 **Points:** 4 Points
@@ -30448,6 +23627,8 @@ With marker lights alone, you are not allowed to ride as a car driver under any 
 **Licenses:** B, L, T
 
 **When must you use dipped headlights also during the day?**
+
+When visibility is considerably reduced …
 
 **Options:**
 - A. - by fog or falling snow
@@ -30536,6 +23717,8 @@ If the headlights are set incorrectly, the lights may not turn off completely.
 **Licenses:** B
 
 **What is the function of your vehicle’s high-beam assist during hours of darkness?**
+
+The high-beam assist …
 
 **Options:**
 - A. - dims the high beam in good time when there is oncoming traffic
@@ -30729,27 +23912,6 @@ If visibility is poor during the day, due to weather conditions such as rain, fo
 
 ---
 
-#### Question 2.2.17-405
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**When are you required to drive with dipped headlights or daytime running lights?**
-
-**Options:**
-- A. For every journey
-- B. Only when driving in built-up areas
-- C. Only when visibility is poor
-
-**Correct Answer(s):**
-- A. For every journey
-
-**Explanation:**
-For your safety and the safety of other people, you should be visible by always having either the dipped headlights or running lights on
-
----
-
 #### Question 2.2.17-406
 
 **Points:** 2 Points
@@ -30757,6 +23919,8 @@ For your safety and the safety of other people, you should be visible by always 
 **Licenses:** C, L, T, C1E
 
 **When must attachments have additional lighting systems?**
+
+If the attachment …
 
 **Options:**
 - A. - blocks the vehicle's lighting system
@@ -30775,27 +23939,6 @@ That need to cover the lighting equipment of your vehicle attachments are additi
 
 ### 2.2.18 Chapter Motorways And Motorways
 
-
-#### Question 2.2.18-001
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**You are driving on the autobahn and there is a traffic jam. What is correct?**
-
-**Options:**
-- A. Drive up to the queue carefully, maintaining the required safety distance
-- B. Proceed between the other vehicles
-- C. Proceed on the hard shoulder
-
-**Correct Answer(s):**
-- A. Drive up to the queue carefully, maintaining the required safety distance
-
-**Explanation:**
-During a traffic jam, a motorcycle has to behave like a regular car. It cannot drive in between other vehicles or use the hard shoulder.
-
----
 
 #### Question 2.2.18-002
 
@@ -30902,24 +24045,6 @@ You may only enter at intersections or T-junctions on motorways. Turning on moto
 
 ---
 
-#### Question 2.2.18-010
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What top speed must be entered in the vehicle documents to allow the vehicle's use on autobahns?**
-
-**Options:**
-
-**Correct Answer(s):**
-- 60 
-
-**Explanation:**
-A highway or freeway was built for high-speed traffic. That's why only vehicles that can reach a speed of more than 60 km/h are allowed to drive here. If you’re not entirely sure if own vehicle can drive that fast, it is noted in the car documents.
-
----
-
 #### Question 2.2.18-011
 
 **Points:** 4 Points
@@ -30941,28 +24066,6 @@ When traffic stops on freeways or on roads outside of built-up areas with at lea
 
 ---
 
-#### Question 2.2.18-012
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**You are driving in a merging lane. What should you do?**
-
-**Options:**
-- A. Drive past to the right of slower-moving vehicles driving on the through-lane and merge in before them
-- B. Accelerate appropriately, do not pull up if possible, merge while observing the right of way
-- C. Always drive to the end of the merging lane, pull up there and then enter lane
-
-**Correct Answer(s):**
-- A. Drive past to the right of slower-moving vehicles driving on the through-lane and merge in before them
-- B. Accelerate appropriately, do not pull up if possible, merge while observing the right of way
-
-**Explanation:**
-On an acceleration lane it is allowed to drive faster on the right than on the continuous lane. In order to merge, you as a car driver must accelerate adequately and observe the right of way and the safety distance.
-
----
-
 #### Question 2.2.18-013
 
 **Points:** 4 Points
@@ -30970,6 +24073,8 @@ On an acceleration lane it is allowed to drive faster on the right than on the c
 **Licenses:** A, A1, A2, B, A80
 
 **What must you do now?**
+
+I continue driving on my lane …
 
 ![Question Image](images/2_2_18-013.png)
 
@@ -31020,6 +24125,8 @@ They want to leave the freeway. You can see that traffic is stalling in your int
 **Licenses:** A, A1, A2, B, A80
 
 **What must you do when a traffic jam forms on this road?**
+
+Remaining within my lane, I …
 
 ![Question Image](images/2_2_18-015-M.png)
 
@@ -31118,6 +24225,8 @@ You flash and leave the freeway at the exit. The route to the turn of the exit i
 **Licenses:** A, A1, A2, B, C, C1, D, D1, C1E, D1E, DE, A80
 
 **What must you do if you find yourself in a traffic jam on motorways and on highways with two lanes travelling in the same direction?**
+
+I have to …
 
 **Options:**
 - A. - drive as far to the right as possible in the right-hand lane
@@ -31240,6 +24349,8 @@ Reduce your speed and allow the blue car to join the motorway while keeping a sa
 
 **What can you expect now?**
 
+The lorry in front of me in my lane will …
+
 ![Question Image](images/2_2_18-024-M.png)
 
 [Video: videos/2_2_18-024-M.mp4](videos/2_2_18-024-M.mp4)
@@ -31281,28 +24392,6 @@ When towing on the freeway, the towing vehicle and the towed vehicle must have t
 
 ---
 
-#### Question 2.2.18-102
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**What applies on autobahns?**
-
-**Options:**
-- A. No stopping on the roadway and hard shoulder
-- B. No reversing
-- C. In darkness, under no circumstances drive faster than the range of visibility allowed by dipped headlights
-
-**Correct Answer(s):**
-- A. No stopping on the roadway and hard shoulder
-- B. No reversing
-
-**Explanation:**
-On the freeway you are only allowed to drive forward and only in one given direction. Reversing, turning and stopping is strictly prohibited on the roadway as well as on the side strip.
-
----
-
 #### Question 2.2.18-103
 
 **Points:** 4 Points
@@ -31331,6 +24420,8 @@ Continue until the next exit and leave the freeway there. Now you can drive back
 **Licenses:** B
 
 **How can lane changing assist help you in this situation without steering override?**
+
+The assist …
 
 ![Question Image](images/2_2_18-104-M.png)
 
@@ -31483,6 +24574,8 @@ The toll is t from a maximum mass of 7.5 to be paid.
 
 **Your truck has a gross vehicle weight rating of 6.5 t, and you would like to use it on the motorway for road haulage. What is true regarding the toll terminal registration?**
 
+I …
+
 **Options:**
 - A. - do not have to register
 - B. - have to enter the number of axles
@@ -31525,6 +24618,8 @@ Before you befährst a Toll route your OBU (toll collection device), you should 
 
 **You want to drive a toll-chargeable motor vehicle on the motorway. How can the requisite toll entry be performed?**
 
+By registering …
+
 **Options:**
 - A. - via the internet
 - B. - at a toll terminal
@@ -31547,6 +24642,8 @@ Before you befährst a Toll route your OBU (toll collection device), you should 
 **Licenses:** B, C, C1, D, D1, C1E, D1E, DE
 
 **Why should you have the traffic information switched on, when driving on the motorway?**
+
+Because the traffic information …
 
 **Options:**
 - A. - gives warnings about motorists heading in the wrong direction
@@ -31591,6 +24688,8 @@ The toll-control is carried out by the operator of the automatic control bridges
 **Licenses:** C, C1
 
 **Your truck is equipped with a toll collection device (OBU). What information must be checked and, if necessary, adjusted before driving along a toll section?**
+
+The information about the …
 
 **Options:**
 - A. - gross vehicle weight rating
@@ -31668,6 +24767,8 @@ Motor vehicles or vehicle combinations with a technically permissible total mass
 
 **Your truck is equipped with a toll collection device (OBU). What information must be checked and, if necessary, adjusted before driving along a toll section?**
 
+The information about the …
+
 **Options:**
 - A. - number of axles
 - B. - gross vehicle weight rating
@@ -31685,74 +24786,6 @@ The toll rates are based on the weight classes, so you must account are rolling 
 ### 2.2.21 Chapter Passenger Transport
 
 
-#### Question 2.2.21-001
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What effects does a pillion passenger have on driving a motorcycle?**
-
-**Options:**
-- A. Driving off is more difficult because a motorcycle only becomes stable at higher speeds
-- B. The motorcycle becomes more susceptible to side wind
-- C. The motorcycle's braking behaviour can change
-
-**Correct Answer(s):**
-- A. Driving off is more difficult because a motorcycle only becomes stable at higher speeds
-- B. The motorcycle becomes more susceptible to side wind
-- C. The motorcycle's braking behaviour can change
-
-**Explanation:**
-Having a passenger sitting behind you will increase your weight which makes starting to drive and gaining speed more difficult, it will also increase your breaking distance to stop. Given that it creates more side surface, it increases your sensitivity to side winds
-
----
-
-#### Question 2.2.21-002
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**You want to take a passenger on your motorcycle. What should you pay attention to before you drive off?**
-
-**Options:**
-- A. Your passenger has to wear a prescribed helmet
-- B. Agree on the conduct during the journey
-- C. Carefully and cautiously familiarize inexperienced passengers with riding on a motorbike
-
-**Correct Answer(s):**
-- A. Your passenger has to wear a prescribed helmet
-- B. Agree on the conduct during the journey
-- C. Carefully and cautiously familiarize inexperienced passengers with riding on a motorbike
-
-**Explanation:**
-When taking an inexperienced passenger with you, make sure that he wears a helmet, agrees on how to behave during the ride and gradually get used to the new environment
-
----
-
-#### Question 2.2.21-003
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What must you remember if you want to take a pillion passenger?**
-
-**Options:**
-- A. The motorcycle must be licensed to carry 2 persons
-- B. There must be a safety helmet for the pillion passenger
-- C. No safety helmet is required for the pillion passenger when driving in built-up areas
-
-**Correct Answer(s):**
-- A. The motorcycle must be licensed to carry 2 persons
-- B. There must be a safety helmet for the pillion passenger
-
-**Explanation:**
-When taking another passenger ensure that he wears a helmet and that the motorcycle is licensed to have him on board
-
----
-
 #### Question 2.2.21-004
 
 **Points:** 3 Points
@@ -31760,6 +24793,8 @@ When taking another passenger ensure that he wears a helmet and that the motorcy
 **Licenses:** A, A1, A2, AM, A80
 
 **What must you point out to your pillion passenger before setting off?**
+
+The passenger …
 
 **Options:**
 - A. - must put his feet on the footrests
@@ -31775,27 +24810,6 @@ Make sure that your passenger wears a helmet, keeps his feet on the footrests (o
 
 ---
 
-#### Question 2.2.21-006
-
-**Points:** 4 Points
-
-**Licenses:** Mofa
-
-**You want to take a five-year old child on your motorized bicycle. Which seats are permissible for this?**
-
-**Options:**
-- A. A special child's seat with footrests
-- B. Luggage rack with a cushion
-- C. Tank with attached padding
-
-**Correct Answer(s):**
-- A. A special child's seat with footrests
-
-**Explanation:**
-In order to carry a child as a passenger, you need a special child seat with footrests
-
----
-
 #### Question 2.2.21-007
 
 **Points:** 4 Points
@@ -31803,6 +24817,8 @@ In order to carry a child as a passenger, you need a special child seat with foo
 **Licenses:** B
 
 **Why is it dangerous if passengers sitting in the rear do not wear their seatbelts?**
+
+A crash …
 
 **Options:**
 - A. - could result in injuries even at low speeds
@@ -31918,6 +24934,8 @@ You must not exceed the permissible total weight for the motorbike. This is made
 
 **You want to transport a pillion passenger. What must you ensure before commencing your journey?**
 
+I should ensure that …
+
 **Options:**
 - A. - that my pillion passenger is wearing a suitable helmet
 - B. - I have instructed my pillion passenger on how to behave while we are driving on the road
@@ -31964,6 +24982,8 @@ You should also be aware that the additional weight can make your overtaking dis
 
 **What conditions must you fulfil to be allowed to carry a five-year-old child on your moped?**
 
+I must …
+
 **Options:**
 - A. - be at least 16 years old
 - B. - fit the moped with a special child seat
@@ -31977,71 +24997,6 @@ You should also be aware that the additional weight can make your overtaking dis
 **Explanation:**
 It is required by law that you must be at least 16 years old if you want to take a child under 7 years old with you on the moped. 
 Since the child is under 7 years old, you must be able to attach a special child seat to the moped. The child's height and body control are not yet sufficient to hold on to the moped safely and independently. You also need to make sure that the child's feet cannot get caught in the wheels. There are special protective devices for this, such as: B. Footrests.
-
----
-
-#### Question 2.2.21-102
-
-**Points:** 2 Points
-
-**Licenses:** B
-
-**You are driving a truck with a trailer and wish to give someone a lift as a favour. Where are you allowed to carry such a passenger?**
-
-**Options:**
-- A. In the driver's cab
-- B. On the floor of the truck
-- C. On the floor of the trailer
-
-**Correct Answer(s):**
-- A. In the driver's cab
-
-**Explanation:**
-For safety reasons, you may only carry people inside the cab of a truck. Taking somebody with you on the load platform is not permitted. Only certain persons may exceptionally ride on the loading platform, if, for example, they are responsible for escorting the load.
-
----
-
-#### Question 2.2.21-103
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**What must you ensure before setting off on a journey in your car?**
-
-**Options:**
-- A. That the passengers can put on the existing safety belts
-- B. That you have an adequate view to the rear
-- C. That no objects (e.g. first-aid kit, road atlas, camera) are lying loose on the rear parcel shelf
-
-**Correct Answer(s):**
-- A. That the passengers can put on the existing safety belts
-- B. That you have an adequate view to the rear
-- C. That no objects (e.g. first-aid kit, road atlas, camera) are lying loose on the rear parcel shelf
-
-**Explanation:**
-The car driver is responsible for the safety of the passengers and the cargo. He/she must take all necessary measures to prevent or minimize damage. The loading must be carried out in accordance with regulations and must be carefully secured.
-
----
-
-#### Question 2.2.21-104
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**How are you allowed to transport a small child in your car?**
-
-**Options:**
-- A. In an approved child restraint with test mark
-- B. On the lap of an adult
-- C. In a baby carrycot on one of the back seats
-
-**Correct Answer(s):**
-- A. In an approved child restraint with test mark
-
-**Explanation:**
-Toddlers must be specially secured. This is only possible with an age-appropriate restraining device. This is to be mounted on the back seat. Infants are at risk to be suffocated by the airbag in the event of an impact. A baby seat is not secure enough.
 
 ---
 
@@ -32087,50 +25042,6 @@ An eleven-year-old child that is 140 cm tall needs a children's seat or a booste
 
 ---
 
-#### Question 2.2.21-107
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**What should be borne in mind when using an approved child seat with test mark?**
-
-**Options:**
-- A. The child seat must be appropriate for the height and weight of the child
-- B. The child seat must be capable of attachment to the seat of the vehicle for which it is intended
-- C. Nothing apart from the test mark
-
-**Correct Answer(s):**
-- A. The child seat must be appropriate for the height and weight of the child
-- B. The child seat must be capable of attachment to the seat of the vehicle for which it is intended
-
-**Explanation:**
-Child seats are made for different age groups. They are safety-tested for the specified weight and size groups. You should pay attention to this when using it. The child seat may only be used on those car seats for which it is suitable and approved.
-
----
-
-#### Question 2.2.21-108
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**Why is it dangerous not to wear safety belts?**
-
-**Options:**
-- A. Because you cannot adequately protect yourself in case of an impact at a speed of about 20 km/h
-- B. Because in case of an accident you can be projected out of the vehicle
-- C. Because of the low speed there is no danger in urban traffic
-
-**Correct Answer(s):**
-- A. Because you cannot adequately protect yourself in case of an impact at a speed of about 20 km/h
-- B. Because in case of an accident you can be projected out of the vehicle
-
-**Explanation:**
-In an accident, a person may be easily thrown out of the vehicle by the impact energy, or injured in the vehicle by a collision. Already at 20 km/h the impact energy is so high that injuries can occur.
-
----
-
 #### Question 2.2.21-111
 
 **Points:** 4 Points
@@ -32173,30 +25084,6 @@ The front airbags protect the car driver and the co-driver in the front seat in 
 
 ---
 
-#### Question 2.2.21-113
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**What does this warning sign mean?**
-
-![Question Image](images/2_2_21-113.png)
-
-**Options:**
-- A. - you are not allowed to install a child seat opposite to the direction in which the vehicle is travelling
-- B. - you may only install a child seat facing the direction in which the vehicle is travelling
-- C. - you must install the child seat as illustrated
-
-**Correct Answer(s):**
-- A. - you are not allowed to install a child seat opposite to the direction in which the vehicle is travelling
-- B. - you may only install a child seat facing the direction in which the vehicle is travelling
-
-**Explanation:**
-The note warns against the wrong installation of the children's seat. If the children's seat is mounted so that the child sits in the opposite direction of travel, the child may be seriously injured in the event of a collision and the impact of the airbag. The children's seat must be installed in the direction of travel.
-
----
-
 #### Question 2.2.21-114
 
 **Points:** 4 Points
@@ -32215,49 +25102,6 @@ The note warns against the wrong installation of the children's seat. If the chi
 
 **Explanation:**
 If you want to bring several small children home with your car, you must ensure that your passengers are secured in all places with the legally required restraining devices.
-
----
-
-#### Question 2.2.21-115
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**What must you observe if you wish to drive a vehicle with front passenger air bag?**
-
-**Options:**
-- A. You may not install a child restraint on the front passenger seat facing backwards
-- B. You may install a child restraint on the front passenger seat facing forwards
-- C. You may install a child restraint on the front passenger seat facing backwards
-
-**Correct Answer(s):**
-- A. You may not install a child restraint on the front passenger seat facing backwards
-- B. You may install a child restraint on the front passenger seat facing forwards
-
-**Explanation:**
-The children's seat must be facing forward. If it is placed in the opposite direction, the children's seat must not be used as the airbag poses a risk to the child in the event of an accident.
-
----
-
-#### Question 2.2.21-117
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What is important to consider about headrests?**
-
-**Options:**
-- A. Adjust them to head height according to the operating manual
-- B. They are optimally adjusted by the factory
-- C. For the rear seats they replace the safety belts
-
-**Correct Answer(s):**
-- A. Adjust them to head height according to the operating manual
-
-**Explanation:**
-Head restraints must always be adjusted to suit the height of the occupants. Only then, can they best absorb the impact energy and protect the driver and other passengers in the event of a collision. However, the headrests do not serve as a substitute for safety belts.
 
 ---
 
@@ -32282,27 +25126,6 @@ If the airbag control lamp is lit up, it signals a defect in the airbag system. 
 
 ---
 
-#### Question 2.2.21-120
-
-**Points:** 2 Points
-
-**Licenses:** B
-
-**Are you allowed to transport persons on the loading platform of your truck?**
-
-**Options:**
-- A. Yes, if they must carry out necessary work
-- B. Yes, if they have to accompany the load
-- C. Yes, to secure the load
-
-**Correct Answer(s):**
-- A. Yes, if they must carry out necessary work
-
-**Explanation:**
-It is forbidden to carry persons on the load platform or in the shipping space of motor vehicles. A derogation applies, provided that these people have to do necessary work there. The ban also does not apply to the transport of construction site personnel within construction sites.
-
----
-
 #### Question 2.2.21-121
 
 **Points:** 4 Points
@@ -32310,6 +25133,8 @@ It is forbidden to carry persons on the load platform or in the shipping space o
 **Licenses:** B
 
 **How can you prevent a child from opening a door while the vehicle is moving?**
+
+I activate …
 
 **Options:**
 - A. - the child safety locks on the rear doors
@@ -32422,6 +25247,8 @@ In order to ensure the maximum protective effect of the seat belt, it must be re
 **Licenses:** B
 
 **What should you check before starting your journey?**
+
+I check if …
 
 **Options:**
 - A. - every passenger has put on their seatbelt
@@ -32580,95 +25407,6 @@ Coming soon...
 ### 2.2.22 Chapter Load
 
 
-#### Question 2.2.22-001
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What safety adjustments may be necessary when loading a motorcycle?**
-
-**Options:**
-- A. Increase the tyre pressure
-- B. Adjust the damping/suspension
-- C. Increase the tank volume
-
-**Correct Answer(s):**
-- A. Increase the tyre pressure
-- B. Adjust the damping/suspension
-
-**Explanation:**
-When increasing the load on your motorcycle, make sure to increase the tire pressure and adjust the chassis/suspension
-
----
-
-#### Question 2.2.22-002
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What should you especially consider when travelling with luggage?**
-
-**Options:**
-- A. The recommended top speed given in the vehicle manufacturer's operating manual
-- B. The affect of the changed centre of gravity on road handling
-- C. The increased susceptibility to side wind
-
-**Correct Answer(s):**
-- A. The recommended top speed given in the vehicle manufacturer's operating manual
-- B. The affect of the changed centre of gravity on road handling
-- C. The increased susceptibility to side wind
-
-**Explanation:**
-Adding luggage to your motorcycle will impact its behavior on the road. The additional weight will change the center of gravity of the motorcycle. It will increase the impact of side wind on the motorcycle. Make sure you do not exceed the maximum speed recommended by your manufacturer for driving with luggage.
-
----
-
-#### Question 2.2.22-003
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**Where should you stow heavy luggage?**
-
-**Options:**
-- A. In the tank-top bag
-- B. Stow equally on the left and right, and as deep as possible in the panniers
-- C. In the handlebar bag
-
-**Correct Answer(s):**
-- A. In the tank-top bag
-- B. Stow equally on the left and right, and as deep as possible in the panniers
-
-**Explanation:**
-You should place heavy luggage as close as possible to the center of gravity of your motorcycle to least impact its behavior. Make sure to place it either in the tank-top bag or equally distributed and deep in the panniers.
-
----
-
-#### Question 2.2.22-004
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**How does incorrect loading affect driving stability?**
-
-**Options:**
-- A. To heavy tail-loading causes the motorcycle to shimmy and swing
-- B. Unequally distributed loading can have a negative effect on driving stability when braking
-- C. Has no effect
-
-**Correct Answer(s):**
-- A. To heavy tail-loading causes the motorcycle to shimmy and swing
-- B. Unequally distributed loading can have a negative effect on driving stability when braking
-
-**Explanation:**
-Incorrectly loading your motorcycle will make your motorcycle less stable. It will make it less stable when braking and could make it vibrate or swing
-
----
-
 #### Question 2.2.22-005
 
 **Points:** 3 Points
@@ -32736,29 +25474,6 @@ There may be recommendations from the vehicle manufacturer as to how you should 
 
 ---
 
-#### Question 2.2.22-008
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**How does an improperly stowed load affect the driving stability of a motorbike?**
-
-**Options:**
-- A. A heavy load placed on the rear causes the motorbike to wobble and sway at high speeds
-- B. A load placed on one side only negatively affects the handling
-- C. Light-weight luggage in the tank bag makes skidding more probable
-
-**Correct Answer(s):**
-- A. A heavy load placed on the rear causes the motorbike to wobble and sway at high speeds
-- B. A load placed on one side only negatively affects the handling
-
-**Explanation:**
-Too heavy a load at the rear of the motorbike puts too little weight on the front tyres and steering. This makes it easier for the bike to wobble and oscillate. Differently loaded sides have a negative effect on stability and handling. The motorbike will lean more towards the heavier side when braking or cornering.
-Light luggage in the tank bag does not affect the riding stability of the motorbike.
-
----
-
 #### Question 2.2.22-009
 
 **Points:** 3 Points
@@ -32801,72 +25516,6 @@ If the motorbike is fully loaded, the load exerts more pressure on the tyres. Yo
 
 **Explanation:**
 By carrying a backpack, you offer a larger surface for crosswinds to attack. Carrying a backpack also shifts your center of gravity upwards. This means you can't steer as quickly.
-
----
-
-#### Question 2.2.22-101
-
-**Points:** 2 Points
-
-**Licenses:** B
-
-**What do white plates with a black "A" on a truck mean?**
-
-**Options:**
-- A. - is transporting waste materials
-- B. - is transporting dangerous goods
-- C. - is driven by a beginner
-
-**Correct Answer(s):**
-- A. - is transporting waste materials
-
-**Explanation:**
-A truck with white plates marked with a black "A" transports litter. The white plates with a black "A" must be clearly visible both at the front and at the back of the truck.
-
----
-
-#### Question 2.2.22-102
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What must you bear in mind if you want to carry luggage on the roof of your car?**
-
-**Options:**
-- A. The roadhandling characteristics are adversely affected
-- B. The permissible total mass must not be exceeded
-- C. The maximum roof load stipulated by the car manufacturer (owner's manual) must not be exceeded
-
-**Correct Answer(s):**
-- A. The roadhandling characteristics are adversely affected
-- B. The permissible total mass must not be exceeded
-- C. The maximum roof load stipulated by the car manufacturer (owner's manual) must not be exceeded
-
-**Explanation:**
-Luggage on the roof changes the center of gravity of your vehicle upwards. This has a significant influence on the driving characteristics of the car. The driving characteristics are worse, especially in curves. The vehicle is wind-prone. It must be ensured that the permissible roof load and total mass are not exceeded.
-
----
-
-#### Question 2.2.22-103
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What must you reckon with when transporting luggage on the roof of your car?**
-
-**Options:**
-- A. The vehicle inclines more on bends
-- B. The vehicle's susceptibility to side wind is greater
-- C. The vehicle's roadhandling is improved on account of the higher centre of gravity
-
-**Correct Answer(s):**
-- A. The vehicle inclines more on bends
-- B. The vehicle's susceptibility to side wind is greater
-
-**Explanation:**
-The luggage on the roof changes the center of gravity of the vehicle - it is raised. This increases the danger of tipping over and the aerodynamic drag increases. As a result, your vehicle is more sensitive to crosswind and air pressure when a wheel or truck overtakes you. In curves the driving stability also deteriorates due to the higher center of gravity. Your vehicle will tilt more.
 
 ---
 
@@ -32977,69 +25626,6 @@ The red lamp, which marks the rear projecting cargo, may be installed at a maxim
 
 ---
 
-#### Question 2.2.22-112
-
-**Points:** 3 Points
-
-**Licenses:** B, L, T
-
-**Under what conditions is a load allowed to project over the front of a vehicle?**
-
-**Options:**
-- A. If the load does not project over more than 50 cm and is above a height of 2.50 m
-- B. If the load is marked with a red light
-
-**Correct Answer(s):**
-- A. If the load does not project over more than 50 cm and is above a height of 2.50 m
-
-**Explanation:**
-If the cargo is fastened above a height of 2.50 m, it may protrude up to 50 cm from the front of the vehicle. This regulation is intended to reduce the danger and risk of injury from rear-end collisions with cargo. In general, cargo should always be carefully secured so that it can neither slip nor fall.
-
----
-
-#### Question 2.2.22-113
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**During a break you find out that one of the lashing straps has torn. What do you do?**
-
-**Options:**
-- A. Continue your trip after the lashing strap has been replaced
-- B. Continue your trip when the load is secured by other sufficient securing means
-- C. Continue your trip because a slipping load will be caught by the side panels
-
-**Correct Answer(s):**
-- A. Continue your trip after the lashing strap has been replaced
-- B. Continue your trip when the load is secured by other sufficient securing means
-
-**Explanation:**
-As a car driver, you must ensure that your cargo is properly secured throughout the journey. With a defective strap, you may only continue your journey if proper securing of the cargo is ensured by other securing devices. If this is not the case, you must not continue your journey.
-
----
-
-#### Question 2.2.22-114
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**Do the requirements for properly securing of loads apply to all small transporters?**
-
-**Options:**
-- A. They apply to all small transporters
-- B. They only apply to small transporters with open loading space
-- C. They only apply to small transporters without separation wall to the loading space
-
-**Correct Answer(s):**
-- A. They apply to all small transporters
-
-**Explanation:**
-Without exception, the requirements for proper securing of the load apply to all vans. Back-heavy loading shifts the center of gravity of the vehicle to the back. As a result, the front wheel is no longer sufficiently burdened and the grip deteriorates. This promotes dangerous pendular movements.
-
----
-
 #### Question 2.2.22-115
 
 **Points:** 3 Points
@@ -33047,6 +25633,8 @@ Without exception, the requirements for proper securing of the load apply to all
 **Licenses:** C, C1, C1E
 
 **You want to drive a truck with a gross vehicle weight rating of 5.0 t and bearing an orange warning sign. What conditions must you fulfil?**
+
+In addition to the necessary driving licence, I need …
 
 **Options:**
 - A. - a valid ADR Certificate
@@ -33114,6 +25702,8 @@ Cargo may protrude above a height of 2.50 m forward up to 50 cm above the vehicl
 
 **What must you ensure when transporting long steel pipes?**
 
+The steel pipes must …
+
 **Options:**
 - A. - be secured by suitable means
 - B. - be labelled if the rear overhang exceeds 1 m
@@ -33179,6 +25769,8 @@ The centrifugal force affects your truck when cornering. go straight brakes or h
 
 **What can an unsecured load cause when cornering?**
 
+The unsecured load can …
+
 **Options:**
 - A. - result in damage to the vehicle body
 - B. - make it more likely that the vehicle could overturn
@@ -33201,6 +25793,8 @@ Unsecured load during cornering can result in damage to the vehicle body, facili
 **Licenses:** B
 
 **What must you be aware of, if you want to transport the load?**
+
+The load …
 
 **Options:**
 - A. - must be secured
@@ -33336,6 +25930,8 @@ The anti-slip mat prevents the load from sliding. The tensioning straps are for 
 
 **What should you remember when loading luggage into a car luggage compartment?**
 
+I should …
+
 **Options:**
 - A. - stow the warning triangle in an easily accessible place
 - B. - place heavy luggage at the bottom
@@ -33377,6 +25973,8 @@ For distances up to 100 Kilometers, the load is allowed to overhang up to 3 mete
 
 **What should you anticipate when you transport a load on the roof of your car?**
 
+The car may …
+
 **Options:**
 - A. - tilt more to the side when cornering
 - B. - respond more sensitively to sidewinds
@@ -33399,6 +25997,8 @@ The loading of the roof consumes significantly more fuel. The reason is that not
 **Licenses:** B
 
 **You are transporting furniture in a van. While taking a break you notice that a lashing strap is damaged. Under what condition may you continue driving?**
+
+If I …
 
 **Options:**
 - A. - have replaced the lashing strap
@@ -33423,6 +26023,8 @@ According to the StVO, the following applies: "§ 22 (1) The charge, including d
 **Licenses:** B
 
 **What should you note regarding the trailer coupling, when transporting pedelecs on a rear-mounted carrier system?**
+
+In view of the heavy weight of the pedelecs …
 
 **Options:**
 - A. - the rear-mounted carrier system must be suitably designed
@@ -33779,6 +26381,8 @@ Equally important are the requirements of the vehicle, such as the permissible p
 
 **You want to secure your load by lashing it down. What should you bear in mind?**
 
+I should …
+
 **Options:**
 - A. - regularly check the tension of the lashing equipment
 - B. - only secure dimensionally stable loads by lashing them down
@@ -33883,28 +26487,6 @@ If you lead a loaded vehicle, you are responsible for ensuring that the safety o
 ### 2.2.23 Chapter Other Duties Of The Driver
 
 
-#### Question 2.2.23-001
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What happens if you do not wear snug-fitting clothing?**
-
-**Options:**
-- A. At high speed, flapping clothing affects road safety
-- B. Blown up clothing reduces your vision in the rear-view mirror
-- C. Blown up clothing reduces air resistance
-
-**Correct Answer(s):**
-- A. At high speed, flapping clothing affects road safety
-- B. Blown up clothing reduces your vision in the rear-view mirror
-
-**Explanation:**
-Clothes that are not loose and not snug-fitting will be flapping at high speed which reduces your stability. They could also reduce your rear-view vision. They, however, will not have any impact on air resistance.
-
----
-
 #### Question 2.2.23-003
 
 **Points:** 3 Points
@@ -33925,71 +26507,6 @@ Clothes that are not loose and not snug-fitting will be flapping at high speed w
 
 **Explanation:**
 All three are correct. Make sure that everything is fixed well on your motorcycle. Make sure that you wear adequate clothing, check your helmet visor. And finally, ensure the safety of the road and motorcycle.
-
----
-
-#### Question 2.2.23-006
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**Why are motorcyclists required to wear an appropriate protective helmet?**
-
-**Options:**
-- A. To avoid head injuries as much as possible
-- B. So it is easier to listen to the radio
-- C. To reduce air resistance at higher speed
-
-**Correct Answer(s):**
-- A. To avoid head injuries as much as possible
-
-**Explanation:**
-A helmet is required to protect your head against injuries and potential death
-
----
-
-#### Question 2.2.23-009
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, A80
-
-**Which items are part of a motorcyclists safety equipment?**
-
-**Options:**
-- A. Appropriate jacket
-- B. Appropriate trousers
-- C. Gym shoes
-
-**Correct Answer(s):**
-- A. Appropriate jacket
-- B. Appropriate trousers
-
-**Explanation:**
-An appropriate jacket, trousers and boots are part of the safety equipment that can protect you in case of accidents and injuries. Gym shoes are not protective equipment
-
----
-
-#### Question 2.2.23-010
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**Why should you wear appropriate boots when riding a motorcycle?**
-
-**Options:**
-- A. You could suffer considerable foot injuries even if a motorbike just topples over whilst standing
-- B. Undercooling due to weather factors can damage your health
-- C. Because air resistance is reduced
-
-**Correct Answer(s):**
-- A. You could suffer considerable foot injuries even if a motorbike just topples over whilst standing
-- B. Undercooling due to weather factors can damage your health
-
-**Explanation:**
-Boots do not reduce air resistance. Appropriate boots are a protective that will protect you from injury and undercooling
 
 ---
 
@@ -34023,6 +26540,8 @@ To increase your visibility, wear bright and light colours. Dark colours are les
 
 **Why should you regularly apply the brakes with force at standstill?**
 
+To check …
+
 **Options:**
 - A. - whether the mechanical transmission and connection components are in functioning order
 - B. - whether a hydraulic braking system has no leaks
@@ -34034,179 +26553,6 @@ To increase your visibility, wear bright and light colours. Dark colours are les
 
 **Explanation:**
 When standing still, use your brakes to ensure that the system works correctly (both the braking transmission, connection and the breaks themselves)
-
----
-
-#### Question 2.2.23-018
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What are the effects of a badly scratched helmet visor?**
-
-**Options:**
-- A. The wearer is dazzled more intensely than usual
-- B. Own vision is impaired
-- C. In daylight, there are no negative effects
-
-**Correct Answer(s):**
-- A. The wearer is dazzled more intensely than usual
-- B. Own vision is impaired
-
-**Explanation:**
-A badly scratched helmet visor will diminish your vision and will make light more intensely seen with the risk of dazzling
-
----
-
-#### Question 2.2.23-019
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What is correct for checking the brake light?**
-
-**Options:**
-- A. Apply hand brake and foot brake one after the other
-- B. Apply hand brake and foot brake at the same time
-- C. Apply the hand brake only
-
-**Correct Answer(s):**
-- A. Apply hand brake and foot brake one after the other
-
-**Explanation:**
-Make sure that the brake light works for the hand brake and foot break separately.
-
----
-
-#### Question 2.2.23-020
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**Where are you allowed to store luggage on motorcycles?**
-
-**Options:**
-- A. In panniers or on the luggage rack
-- B. In the tank-top bag
-- C. Evenly distributed on the right and left of the handlebars
-
-**Correct Answer(s):**
-- A. In panniers or on the luggage rack
-- B. In the tank-top bag
-
-**Explanation:**
-You can store luggage in the tank-top bag, panniers (equally distributed on the right and left), luggage rack, handlebars.
-
----
-
-#### Question 2.2.23-021
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**How must you protect yourself from serious head injuries?**
-
-**Options:**
-- A. - an officially approved protective helmet
-- B. - a steel helmet
-- C. - a tested protective work helmet
-
-**Correct Answer(s):**
-- A. - an officially approved protective helmet
-
-**Explanation:**
-An officially approved protective helmet is required to protect your head against injuries
-
----
-
-#### Question 2.2.23-026
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, Mofa, A80
-
-**What applies to the installation and use of rear-view mirrors on motorcycles?**
-
-**Options:**
-- A. They must be fixed and adjusted properly
-- B. They must neither be cracked nor blind
-- C. A mirror on the right replaces the look over your shoulder
-
-**Correct Answer(s):**
-- A. They must be fixed and adjusted properly
-- B. They must neither be cracked nor blind
-
-**Explanation:**
-In order to be able to use your rearview mirror, you must ensure that they are well fixed, adjusted, and work (are not cracked, blind)
-
----
-
-#### Question 2.2.23-027
-
-**Points:** 3 Points
-
-**Licenses:** AM, Mofa
-
-**What is required when the motor liability insurance of your vehicle has expired?**
-
-**Options:**
-- A. - may no longer be used in road traffic
-- B. - must be submitted to the technical test centre
-
-**Correct Answer(s):**
-- A. - may no longer be used in road traffic
-
-**Explanation:**
-It is required to have an insurance for your vehicle, without one you are not allowed to drive it
-
----
-
-#### Question 2.2.23-031
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, L, T, A80
-
-**What can prevent you from hearing warning signals?**
-
-**Options:**
-- A. Having the radio on too loud
-- B. Using headphones
-- C. The exhaust being too loud
-
-**Correct Answer(s):**
-- A. Having the radio on too loud
-- B. Using headphones
-- C. The exhaust being too loud
-
-**Explanation:**
-Other sounds, such as a loud radio or a loud exhaust, can prevent car drivers from perceiving important warning signals. Also, the use of headphones usually limits the ability to hear. This often means that warning signals are ignored by drivers. Make sure that you can always hear warning signals.
-
----
-
-#### Question 2.2.23-033
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, B, L, T, A80
-
-**You have sold your vehicle which is still registered. The buyer has paid. What must you do?**
-
-**Options:**
-- A. Inform the registration centre immediately of the buyer's name and address
-- B. Hand over the vehicle registration certificate (Fahrzeugschein) and vehicle registration book (Fahrzeugbrief) or permit for use (Betriebserlaubnis) to the buyer against receipt
-- C. Remove the test stamp from the official registration plate
-
-**Correct Answer(s):**
-- A. Inform the registration centre immediately of the buyer's name and address
-- B. Hand over the vehicle registration certificate (Fahrzeugschein) and vehicle registration book (Fahrzeugbrief) or permit for use (Betriebserlaubnis) to the buyer against receipt
-
-**Explanation:**
-If you have sold your licensed vehicle and received the payment, proceed as follows: 1. You hand over all vehicle documents to the new vehicle owner in exchange for a confirmation of receipt. 2. You report the name and address of the vehicle buyer to the admission office. This way, you protect yourself from unjustified claims that could be caused by traffic violations on the part of the new owner. 3. The inspection plate remains on the vehicle.
 
 ---
 
@@ -34240,6 +26586,8 @@ For license numbers, it is important that they are placed in the required place.
 **Licenses:** A, A1, A2, B, L, T, A80
 
 **What is required when your vehicle is no longer covered by motor liability insurance?**
+
+The vehicle …
 
 **Options:**
 - A. - may no longer be used in road traffic
@@ -34276,28 +26624,6 @@ A license number is an official document, which may not be altered in any way. T
 
 ---
 
-#### Question 2.2.23-038
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, Mofa, A80
-
-**As a cyclist, what must you check before commencing your journey?**
-
-**Options:**
-- A. Condition of tyres
-- B. Lighting
-- C. First-aid material
-
-**Correct Answer(s):**
-- A. Condition of tyres
-- B. Lighting
-
-**Explanation:**
-Before starting your trip, make sure that your lights and tires are in good condition and work properly.
-
----
-
 #### Question 2.2.23-039
 
 **Points:** 4 Points
@@ -34319,28 +26645,6 @@ In blind spots you can not see other road users. Areas around the vehicle that c
 
 ---
 
-#### Question 2.2.23-040
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**While you are driving a car you get a call on your mobile phone. What must you be aware of here, if you do not have a hands-free set?**
-
-**Options:**
-- A. The journey must be interrupted in order to use the telephone
-- B. The engine must be switched off in order to use the telephone
-- C. A mobile phone may not be used for more than 15 seconds while driving
-
-**Correct Answer(s):**
-- A. The journey must be interrupted in order to use the telephone
-- B. The engine must be switched off in order to use the telephone
-
-**Explanation:**
-You must keep the cellphone ringing. Taking or holding the phone is generally prohibited for motorists and can lead to high fines. If necessary, stop at the nearest convenient location. First turn off the engine. Only now you are allowed to take your phone into your hands.
-
----
-
 #### Question 2.2.23-042
 
 **Points:** 4 Points
@@ -34348,6 +26652,8 @@ You must keep the cellphone ringing. Taking or holding the phone is generally pr
 **Licenses:** A, A1, A2, A80
 
 **What can be the consequence of your passenger (pillion passenger) on the motorbike not wearing conspicuous clothing?**
+
+The motorbike is …
 
 **Options:**
 - A. - more difficult to recognise for the following traffic
@@ -34385,49 +26691,6 @@ Motorcycles are easy to miss because they are small and even more so if they are
 
 ---
 
-#### Question 2.2.23-044
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What may be expected if you do not wear conspicuous protective motorcycle clothing when riding a motorbike?**
-
-**Options:**
-- A. I am more difficult to see
-- B. I have an increased risk of having an accident
-- C. I may anticipate no negative effects
-
-**Correct Answer(s):**
-- A. I am more difficult to see
-- B. I have an increased risk of having an accident
-
-**Explanation:**
-If you do not wear highly visible clothes (conspicuous clothes), you will be less visible to other drivers, people on the road and will thus have a higher risk of accidents
-
----
-
-#### Question 2.2.23-045
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**Why is it extremely advisable to wear protective motorcycle clothing during the journey?**
-
-**Options:**
-- A. Injuries may be reduced in the event of a fall
-- B. Aquaplaning can be prevented during rainy conditions
-- C. In the event of accidents, the motorbike will be protected from damage
-
-**Correct Answer(s):**
-- A. Injuries may be reduced in the event of a fall
-
-**Explanation:**
-Protective motorcycle clothes will protect you against injuries in case of an accident. It does not reduce aquaplaning nor protect the motorcycle.
-
----
-
 #### Question 2.2.23-046
 
 **Points:** 4 Points
@@ -34435,6 +26698,8 @@ Protective motorcycle clothes will protect you against injuries in case of an ac
 **Licenses:** C, C1, D, D1, C1E, D1E, DE
 
 **What statements apply to the term "blind spot"?**
+
+The "blind spot" is an area around the vehicle, which …
 
 **Options:**
 - A. - is particularly dangerous for cyclists
@@ -34503,6 +26768,8 @@ You should also check on the vehicle especially to children playing. To the poss
 
 **Why is it risky to ride without protective motorcycle clothing?**
 
+There is …
+
 **Options:**
 - A. - an increased risk of injury
 - B. - less protection from weather conditions
@@ -34540,28 +26807,6 @@ Wearing highly visible colours will make you easier to see and will thus reduce 
 
 ---
 
-#### Question 2.2.23-051
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, Mofa, A80
-
-**As a motorcyclist what should you do to make yourself more visible to others during the daytime?**
-
-**Options:**
-- A. By wearing high-visibility protective motorcycle clothing
-- B. By driving with dipped headlight or daytime running lights switched on
-- C. By driving with the main beam light on
-
-**Correct Answer(s):**
-- A. By wearing high-visibility protective motorcycle clothing
-- B. By driving with dipped headlight or daytime running lights switched on
-
-**Explanation:**
-In order to be more visible and reduce the risk of accidents during the daytime, you should wear highly visible protective clothes and use either the dipped headlights or daytime running lights
-
----
-
 #### Question 2.2.23-052
 
 **Points:** 4 Points
@@ -34569,6 +26814,8 @@ In order to be more visible and reduce the risk of accidents during the daytime,
 **Licenses:** C, C1, D, D1, C1E, D1E, DE
 
 **You want to make a right turn within a built-up area. What risks could arise here?**
+
+There is a risk that I …
 
 **Options:**
 - A. - fail to see cyclists travelling straight ahead
@@ -34593,6 +26840,8 @@ In order to be more visible and reduce the risk of accidents during the daytime,
 
 **As the vehicle owner, what change must you report to the relevant licensing authority?**
 
+A change to …
+
 **Options:**
 - A. - my home address
 - B. - my name
@@ -34614,6 +26863,8 @@ If you change your name or place of residence, you must notify the vehicle licen
 **Licenses:** A, A1, A2, B, L, T, A80
 
 **You are the new owner of a licensed vehicle. What do you have to do?**
+
+I have to …
 
 **Options:**
 - A. - notify the licensing authority of the change in ownership
@@ -34651,29 +26902,6 @@ A badly scratched helmet visor will diminish your vision and will make light mor
 
 ---
 
-#### Question 2.2.23-056
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What should you anticipate if you fail to wear suitable protective motorbike clothing when riding a motorbike?**
-
-**Options:**
-- A. I am at greater risk of injury in the event of falling off the bike
-- B. I am not as well protected from the effects of weather conditions
-- C. I should anticipate that my insurance payments will be reduced in the event of an accident
-
-**Correct Answer(s):**
-- A. I am at greater risk of injury in the event of falling off the bike
-- B. I am not as well protected from the effects of weather conditions
-- C. I should anticipate that my insurance payments will be reduced in the event of an accident
-
-**Explanation:**
-Wearing protective motorcycle clothing will decrease the risk of injury in case of accident and will also protect you against the weather. In case of accident insurance cover will be reduced if you do not wear protective clothing
-
----
-
 #### Question 2.2.23-057
 
 **Points:** 3 Points
@@ -34681,6 +26909,8 @@ Wearing protective motorcycle clothing will decrease the risk of injury in case 
 **Licenses:** A, A1, A2, AM, A80
 
 **You want to use a navigation device mounted on your motorcycle. What should you observe?**
+
+I should …
 
 **Options:**
 - A. - enter the destination while the motorcycle is stationary
@@ -34727,6 +26957,8 @@ The motorbike protective clothing consists of shoes, gloves, jacket, trousers an
 
 **Why should you wear suitable motorcycle boots when riding a motorcycle?**
 
+Because otherwise …
+
 **Options:**
 - A. - serious foot injuries can occur if the motorcycle tips over while stationary
 - B. - any accident insurance claims may be reduced
@@ -34750,6 +26982,8 @@ Foot may be injured if tipped over. Vehicle operation may be limited in poor wea
 
 **Why should you replace a scratched helmet visor?**
 
+Because the scratches …
+
 **Options:**
 - A. - restrict vision
 - B. - increase glare
@@ -34772,6 +27006,8 @@ You are strongly dazzled by other light and visibility is also limited.
 
 **What must you do to protect yourself against head injuries?**
 
+By wearing …
+
 **Options:**
 - A. - an appropriate, good fitting motorcycle helmet
 - B. - a well maintained motorcycle cap
@@ -34792,6 +27028,8 @@ The motorbike helmet protects you from head injuries, after an accident you must
 **Licenses:** A, A1, A2, AM, Mofa, A80
 
 **How is it ensured that the rear-view mirror on the bike is working properly?**
+
+The rear-view mirror …
 
 **Options:**
 - A. - must be correctly adjusted
@@ -34837,6 +27075,8 @@ Distractions caused by talking on the phone can also mean that you hear warning 
 **Licenses:** A, A1, A2, AM, A80
 
 **What is the benefit of wearing an integral helmet when riding a motorcycle?**
+
+It protects my head from …
 
 **Options:**
 - A. - injuries
@@ -34905,6 +27145,8 @@ If you wear eye-catching clothing, for example a motorbike jacket in bright colo
 
 **What criterion do motorbike boots have to fulfil?**
 
+Appropriate motorbike boots …
+
 **Options:**
 - A. - have an anti-slip sole
 - B. - extend over the ankle
@@ -34927,6 +27169,8 @@ You should also make sure that the boots have non-slip soles, which provide good
 **Licenses:** A, A1, A2, AM, A80
 
 **What criterion do motorbike gloves have to fulfil?**
+
+Appropriate motorbike gloves …
 
 **Options:**
 - A. - are close-fitting
@@ -34952,6 +27196,8 @@ Choose motorbike gloves made of abrasion-resistant materials such as leather or 
 **Licenses:** Mofa
 
 **You are riding a moped with a maximum design speed of 25 km/h. How do you need to protect yourself from head injuries?**
+
+I …
 
 **Options:**
 - A. - must protect my head with a suitable and well-fitting motorcycle helmet
@@ -35011,28 +27257,6 @@ For vehicles with tarpaulin you must take care that the view to the back is not 
 
 ---
 
-#### Question 2.2.23-103
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What must you adjust when driving a vehicle which is not your own?**
-
-**Options:**
-- A. Seat, head rest, safety belt
-- B. Inside mirror, outside mirrors
-- C. Daily trip counter
-
-**Correct Answer(s):**
-- A. Seat, head rest, safety belt
-- B. Inside mirror, outside mirrors
-
-**Explanation:**
-In order to drive safely with a vehicle that's not your own, you must adjust the driver-specific equipment such as seat, seatbelt, headrest and mirror according to your requirements. You can reset the trip meter, but you do not have to.
-
----
-
 #### Question 2.2.23-104
 
 **Points:** 3 Points
@@ -35052,50 +27276,6 @@ In order to drive safely with a vehicle that's not your own, you must adjust the
 
 **Explanation:**
 You can prevent a car with a manual transmission from rolling away by engaging a small gear, such as first gear or reverse gear. Use the parking brake and do not place the gearstick in the neutral position.
-
----
-
-#### Question 2.2.23-105
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**How do you secure a car with automatic transmission against rolling away on a downhill slope?**
-
-**Options:**
-- A. Apply the parking brake
-- B. Put the selector lever in the "P" position
-- C. Put the selector lever in the "N" position
-
-**Correct Answer(s):**
-- A. Apply the parking brake
-- B. Put the selector lever in the "P" position
-
-**Explanation:**
-You can secure a car with automatic transmission against rolling away by activating the parking brake and additionally bringing the selector lever into the parking position 'P'. You may not select the position 'N', as this is the same as idling in a vehicle with manual transmission.
-
----
-
-#### Question 2.2.23-106
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What must you do when reversing?**
-
-**Options:**
-- A. Mainly look to the back; also check the traffic situation at the front and at the side
-- B. Drive with particular attention and slowly
-- C. Never drive without switching on the hazard warning lights
-
-**Correct Answer(s):**
-- A. Mainly look to the back; also check the traffic situation at the front and at the side
-- B. Drive with particular attention and slowly
-
-**Explanation:**
-As a car driver, you are only allowed to drive backwards very slowly and with the utmost caution. When driving, look mainly to the back and in all other directions. You do not need to turn on the hazard warning light when reversing.
 
 ---
 
@@ -35174,6 +27354,8 @@ In order not to endanger others, you should be aware and let instruct you, if ne
 
 **You have attached equipment to your tractor. What do you have to do if you want to drive on public roads?**
 
+I have to …
+
 **Options:**
 - A. - familiarise myself with the relevant instructions on the transport position of the equipment
 - B. - effectively cover dangerous parts
@@ -35196,6 +27378,8 @@ You have to inform to the working implement mounting your tractor through the re
 
 **You want to reverse your truck from a property lot onto a road. What must you do?**
 
+I …
+
 **Options:**
 - A. - have to allow myself to be directed by someone if necessary
 - B. - have to watch out for approaching road users on the footpath
@@ -35207,51 +27391,6 @@ You have to inform to the working implement mounting your tractor through the re
 
 **Explanation:**
 You have to when reverse erfoderlichenfalls instruct allow to rule out a risk to other road users. Pre Coming participants on the sidewalk also included.
-
----
-
-#### Question 2.2.23-117
-
-**Points:** 3 Points
-
-**Licenses:** B, C, C1, CE, D, D1, L, T, C1E, D1E, DE
-
-**Your vehicle is snowed under. What do you have to do before you drive off?**
-
-**Options:**
-- A. - remove ice and snow from the windows
-- B. - remove ice and snow from the mirrors
-- C. - remove ice and snow from the roof of the vehicle
-
-**Correct Answer(s):**
-- A. - remove ice and snow from the windows
-- B. - remove ice and snow from the mirrors
-- C. - remove ice and snow from the roof of the vehicle
-
-**Explanation:**
-Before you drive, you must remove the ice from your vehicle, so as not to endanger other road users. Check all windows and mirrors as well as the roof.
-
----
-
-#### Question 2.2.23-118
-
-**Points:** 3 Points
-
-**Licenses:** B, C, C1, CE, D, D1, L, T, C1E, D1E, DE
-
-**Your vehicle is snowed under. What do you have to do before you drive off?**
-
-**Options:**
-- A. - remove ice and snow from the windows and mirrors
-- B. - remove ice and snow from the lighting systems including during daytime
-- C. - allow the engine to warm up
-
-**Correct Answer(s):**
-- A. - remove ice and snow from the windows and mirrors
-- B. - remove ice and snow from the lighting systems including during daytime
-
-**Explanation:**
-As a car driver, you must make sure before every journey that a risk to other road users is excluded. Therefore, you must also clear all windows and mirrors as well as the roof of ice and snow during the day. The engine must not be used to warm the car up.
 
 ---
 
@@ -35308,6 +27447,8 @@ Despite the availability of a hands-free system, you are likely to become nervou
 
 **You want to use a smartphone mounted on your motor vehicle as a navigation device. What should you observe?**
 
+I should …
+
 **Options:**
 - A. - enter the destination while the vehicle is stationary
 - B. - if possible, I should avoid operating the device while driving
@@ -35331,6 +27472,8 @@ To protect yourself, you should enter your destination in the stationary vehicle
 
 **You receive a telephone call while driving. What must you be aware of?**
 
+I may use the telephone if …
+
 **Options:**
 - A. - the telephone in not held in my hand for this purpose
 - B. - using the telephone only requires a momentary glance
@@ -35345,32 +27488,6 @@ Phone use is prohibited if it distracts you too much from the traffic. This inev
 
 ---
 
-#### Question 2.2.23-123
-
-**Points:** 4 Points
-
-**Licenses:** B, C, C1, D, D1, L, T
-
-**You are planning a long journey with your motor vehicle. Before commencing the journey, what should you check on the vehicle to avoid endangering yourself and others?**
-
-**Options:**
-- A. The tyres
-- B. The headlamp setting
-- C. That the windscreen wipers are working properly
-
-**Correct Answer(s):**
-- A. The tyres
-- B. The headlamp setting
-- C. That the windscreen wipers are working properly
-
-**Explanation:**
-You should check your tyres at regular intervals, because wear, damage or incorrectly adjusted air pressure as well as insufficient tread depth represent a major safety risk.
-A minimum tread depth of 1.6 mm applies. 
-The headlights should also be checked for defects and their correct setting. For example, headlights that are set too high can dazzle oncoming traffic. 
-A clear view should be ensured on every journey. This includes not only ensuring that the windscreen is free of dirt, but also that there is still sufficient windscreen washer fluid.
-
----
-
 #### Question 2.2.23-124
 
 **Points:** 2 Points
@@ -35378,6 +27495,8 @@ A clear view should be ensured on every journey. This includes not only ensuring
 **Licenses:** B
 
 **What is the main function of the headrest in a car?**
+
+The head rest …
 
 **Options:**
 - A. - enhances safety for the occupants
@@ -35421,6 +27540,8 @@ By increasing the air circulation on the windscreen, you can prevent the windscr
 **Licenses:** B, C, C1, CE, D, D1, L, T
 
 **Your car is snowed in. What do you need to do before you start your journey?**
+
+I must …
 
 **Options:**
 - A. - remove snow from number plate
@@ -35468,6 +27589,8 @@ Before you drive off, you must remove the snow from the entire vehicle as it cou
 **Licenses:** B, C, C1, CE, D, D1
 
 **You want to take a trip in winter weather conditions. What do you need to bear in mind?**
+
+Snow and ice on the roof of the vehicle can …
 
 **Options:**
 - A. - cause accidents when falling off
@@ -35579,6 +27702,8 @@ You can by a fuse items the traffic space. Horns or switching on the hazard warn
 
 **What must you be aware of when loading your vehicle with loose bulk material?**
 
+Bulk material must …
+
 **Options:**
 - A. - be covered, if it could be blown away along the journey
 - B. - be loaded in such a way that it cannot fall over the tailgate along the journey
@@ -35647,6 +27772,8 @@ You can use all the third De-icing, Enteisungsbühne or a Enteisungsleiter with 
 
 **You have installed a front-mounted, forward-extending attachment to your motor vehicle. What must you be aware of?**
 
+I have to …
+
 **Options:**
 - A. - arrange for a suitable person to direct me in situations where my visibility is impaired
 - B. - take the modified vehicle dimensions into account while driving
@@ -35669,6 +27796,8 @@ Because of your extensive forward front attachment you need to consider while dr
 **Licenses:** D, D1
 
 **You want to continue your journey after taking a break at a service station. What should you check before recommencing your journey?**
+
+I check that …
 
 **Options:**
 - A. - there are no loose objects in my footwell
@@ -35738,6 +27867,8 @@ Regarding the lighting, you should attached to a trailer, you should make sure t
 
 **The tarpaulin of your trailer is frozen over. What could happen when you start a journey?**
 
+The falling sheets of ice could cause …
+
 **Options:**
 - A. - serious damage to air lines and electric cables when braking
 - B. - people to suffer life-threatening injuries
@@ -35805,6 +27936,8 @@ Coming soon...
 
 **In what situations may I allow a cyclist to be pulled along?**
 
+I may allow it …
+
 **Options:**
 - A. - in no circumstances
 - B. - if I drive no faster than walking speed
@@ -35818,50 +27951,6 @@ Pulling along cyclists is dangerous for both you and the cyclist and is not allo
 
 ---
 
-#### Question 2.2.23-404
-
-**Points:** 4 Points
-
-**Licenses:** Mofa
-
-**As a moped driver (not a light moped), what precautions must you take against head injuries?**
-
-**Options:**
-- A. - a suitable crash helmet
-- B. - a certified helmet for cyclists
-- C. - a certified construction site helmet
-
-**Correct Answer(s):**
-- A. - a suitable crash helmet
-
-**Explanation:**
-To protect your head against injury, an adequate helmet is required. A cyclist or construction helmet is not legal nor sufficient.
-
----
-
-#### Question 2.2.23-406
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**Who is prohibited from using a mobile phone without a hands-free unit when driving?**
-
-**Options:**
-- A. - cars
-- B. - trucks
-- C. - motorcycles
-
-**Correct Answer(s):**
-- A. - cars
-- B. - trucks
-- C. - motorcycles
-
-**Explanation:**
-Car drivers are allowed to use mobile and car telephones while driving only with hands-free equipment. As soon as you need to pick up or hold the phone to make the call, it is forbidden to make a call while driving.
-
----
-
 #### Question 2.2.23-407
 
 **Points:** 4 Points
@@ -35869,6 +27958,8 @@ Car drivers are allowed to use mobile and car telephones while driving only with
 **Licenses:** C, L, T, C1E
 
 **You want to attach a device to your tractor. In what situations do you have to be particularly careful?**
+
+If the attached device …
 
 **Options:**
 - A. - laterally projects beyond the side of the vehicle
@@ -35882,50 +27973,6 @@ Car drivers are allowed to use mobile and car telephones while driving only with
 
 **Explanation:**
 Especially cautious you should be when the attachments through your vehicle far back. Or even far beyond stand forward and protrude sideways. Again, all three right.
-
----
-
-#### Question 2.2.23-408
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**When riding a motorbike, how can you help other road users to see you better and as early as possible?**
-
-**Options:**
-- A. By wearing conspicuous clothing
-- B. By wearing retro-reflective clothing after dark
-- C. By driving with the main beam light on
-
-**Correct Answer(s):**
-- A. By wearing conspicuous clothing
-- B. By wearing retro-reflective clothing after dark
-
-**Explanation:**
-Wearing highly visible clothes (conspicuous clothes) and retro-reflective clothes at night will increase your visibility to other people on the road. Wearing dark clothes with no retro-reflective clothes makes you hard to see on the road.
-
----
-
-#### Question 2.2.23-409
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What items form part of your protective clothing when riding a motorbike?**
-
-**Options:**
-- A. Suitable crash helmet
-- B. Suitable gloves
-- C. Suitable tank bag
-
-**Correct Answer(s):**
-- A. Suitable crash helmet
-- B. Suitable gloves
-
-**Explanation:**
-Wearing highly visible clothes (conspicuous clothes) and retro-reflective clothes at night will increase your visibility to other people on the road. Wearing dark clothes with no retro-reflective clothes makes you hard to see on the road.
 
 ---
 
@@ -36161,46 +28208,6 @@ With a special permit, you can with a support vehicle was which prescribed drive
 ### 2.2.30 Chapter Sunday Driving Ban
 
 
-#### Question 2.2.30-101
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**Between what hours does the sunday and public holiday driving ban apply?**
-
-**Options:**
-
-**Correct Answer(s):**
-- 0 
-
-**Explanation:**
-The driving ban, for trucks over 7.5t gross vehicle weight and for all trucks regardless of their gross vehicle weight, which carries a trailer, is valid on Sundays and public holidays from 0 to 22 o'clock.
-
----
-
-#### Question 2.2.30-102
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**To which vehicles does the sunday and public holiday driving ban apply?**
-
-**Options:**
-- A. Trucks with a permissible total mass exceeding 7.5 t
-- B. All trucks with trailers
-- C. Truck tractors with trailers
-
-**Correct Answer(s):**
-- A. Trucks with a permissible total mass exceeding 7.5 t
-- B. All trucks with trailers
-
-**Explanation:**
-Trucks over 7.5 tons and trucks with trailers may not be moved on public roads on Sundays and public holidays. However, trailers may be towed behind tractors.
-
----
-
 #### Question 2.2.30-103
 
 **Points:** 3 Points
@@ -36289,6 +28296,8 @@ For the paid transport of goods or business trips, the driving ban applies to th
 
 **You want to transport goods on a commercial basis or for payment. For which vehicles or vehicle combinations does the holiday travel regulation apply?**
 
+For a lorry with …
+
 **Options:**
 - A. - a maximum permissible mass of over 7.5 t
 - B. - a trailer
@@ -36335,6 +28344,8 @@ If you significantly pollute a road due to leaving an unpaved area, then you, th
 
 **What must you do to avoid endangering others by equipment or load which has fallen off your vehicle?**
 
+Depending on the situation, …
+
 **Options:**
 - A. - remove the parts yourself
 - B. - secure the danger spot and immediately inform the road service or police
@@ -36356,6 +28367,8 @@ You must immediately remove any objects from the roadway that have fallen down a
 **Licenses:** C, C1, L, T, C1E
 
 **Your vehicle has left a considerable amount of dirt on the carriageway, causing a risk to road traffic. What do you have to do?**
+
+I have to …
 
 **Options:**
 - A. - clean up the dirt without delay
@@ -36379,6 +28392,8 @@ The following road users will thank you if you eliminate immediately the polluti
 
 **What do you have to do when exiting a construction site in your vehicle?**
 
+If necessary, I have to …
+
 **Options:**
 - A. - clean the tyres and the lighting systems
 - B. - remove any stones jammed into between twin tyres
@@ -36401,6 +28416,8 @@ When leaving a construction site you should ensure that no charge can fall down 
 **Licenses:** C, C1, CE, L, T
 
 **How should you behave when you leave a construction site with your vehicle?**
+
+Where required, I must …
 
 **Options:**
 - A. - clean the lighting equipment
@@ -36469,6 +28486,8 @@ Coming soon...
 
 **You have dirtied the public highway with your agricultural vehicle. This is endangering or impeding traffic. What do you have to do?**
 
+I must …
+
 **Options:**
 - A. - remove such dirt without delay
 - B. - adequately indicate the dirty area until the dirt can be removed
@@ -36508,32 +28527,6 @@ Clean up the area and mark it visibly to eliminate a hazard.
 
 **Explanation:**
 It can be seen that the accident scene has already been adequately secured. For this reason, you should not brake sharply as this is unnecessary in this situation. A strong deceleration would only increase the risk of further accidents (especially rear-end collisions), since subsequent motorists do not expect a braking maneuver. While driving, photographing the accident is prohibited.
-
----
-
-#### Question 2.2.34-002-M
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What is the right course of action now?**
-
-![Question Image](images/2_2_34-002-M.png)
-
-[Video: videos/2_2_34-002-M.mp4](videos/2_2_34-002-M.mp4)
-
-**Options:**
-- A. I reduce my speed
-- B. I continue driving as far to the left as possible
-- C. I continue driving as before
-
-**Correct Answer(s):**
-- A. I reduce my speed
-- B. I continue driving as far to the left as possible
-
-**Explanation:**
-On the right lane there was an accident and you drive towards the still unsecured accident site. Since the situation is not completely clear to you, you must reduce your speed. Drive as far to the left as possible to keep enough distance to the right-hand vehicles.
 
 ---
 
@@ -36593,6 +28586,8 @@ After a deer accident, you should switch on the hazard warning lights, put on a 
 
 **Why should you always carry the European accident report form with you on your journey?**
 
+Because, in the event of an accident, the European accident report form …
+
 **Options:**
 - A. - makes it easier to document the accident with foreign-speaking parties involved in the accident
 - B. - enables the parties involved to independently document the accident
@@ -36614,6 +28609,8 @@ The European Accident Report should be carried at all times, because it makes it
 **Licenses:** B
 
 **How does an eCall system work in the event of a serious accident?**
+
+The eCall system automatically relays …
 
 **Options:**
 - A. - the position of the motor vehicle
@@ -36813,6 +28810,8 @@ A participant in the accident should drive his vehicle aside if only minor damag
 
 **You are involved in a traffic accident. To ensure that passengers are not endangered, they must leave the bus. However, it is no longer possible to open the doors of your bus. What must you do now?**
 
+I must …
+
 **Options:**
 - A. - calm the passengers
 - B. - request that the passengers use the emergency exits in the event of an emergency
@@ -36854,30 +28853,6 @@ The first thing you should do is reassure the passengers and inform them of the 
 ### 2.2.37 Chapter Variable And Steady Light Signals
 
 
-#### Question 2.2.37-001-B
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, T, A80
-
-**What do these signals indicate?**
-
-![Question Image](images/2_2_37-001-B.png)
-
-**Options:**
-- A. The two lanes on the right are open to traffic
-- B. You may not use the two lanes on the left
-- C. You may use the two lanes on the left for overtaking only
-
-**Correct Answer(s):**
-- A. The two lanes on the right are open to traffic
-- B. You may not use the two lanes on the left
-
-**Explanation:**
-These permanent lights can either enable or disable the lanes, depending on the traffic. They always relate directly to the lane over which they are mounted. A green sign indicates that you are allowed to drive on the lane, a red cross blocks it, a yellow sign with arrow means for you: lane change.
-
----
-
 #### Question 2.2.37-002
 
 **Points:** 4 Points
@@ -36918,50 +28893,6 @@ According to the rule of thumb, at a speed of 40 km/h your car comes to a stand 
 
 ---
 
-#### Question 2.2.37-004
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, B, T, A80
-
-**You are approaching a traffic light which has been "green" for some time. What do you do?**
-
-**Options:**
-- A. Watch the traffic light closely
-- B. Approach but be ready to stop
-- C. Accelerate even though the speed limit is exceeded
-
-**Correct Answer(s):**
-- A. Watch the traffic light closely
-- B. Approach but be ready to stop
-
-**Explanation:**
-Since the traffic light has been green for a while, it can switch at any moment. Continue at the same speed, watching the traffic light carefully and be ready to stop. Once you have reached your decision point - distance to the traffic light, from which a normal stop is no longer possible - drive on, even if the traffic light switches.
-
----
-
-#### Question 2.2.37-006
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, B, T, A80
-
-**The traffic light has just changed to yellow. What is the right course of action if you are turning left?**
-
-![Question Image](images/2_2_37-006.png)
-
-**Options:**
-- A. - stop
-- B. - turn
-
-**Correct Answer(s):**
-- A. - stop
-
-**Explanation:**
-The yellow traffic light indicates that you have to wait before the crossing. Since your distance to the stop line is far enough in this situation, you can safely stop.
-
----
-
 #### Question 2.2.37-007
 
 **Points:** 2 Points
@@ -36993,6 +28924,8 @@ If there are crossed red diagonal beams, drivers on the lane must neither drive 
 **Licenses:** A, A1, A2, B, C, C1, D, D1, C1E, D1E, DE, A80
 
 **What do these permanently illuminated signs mean?**
+
+Vehicles travelling in lane …
 
 ![Question Image](images/2_2_37-008.png)
 
@@ -37116,55 +29049,6 @@ Attention wild animals crossing: This sign is set up on routes, where a lot of w
 
 ---
 
-#### Question 2.4.40-005
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**What must you be prepared for upon seeing this traffic sign?**
-
-![Question Image](images/2_4_40-005.png)
-
-**Options:**
-- A. For side winds
-- B. For counter-steering
-- C. For aircraft overhead
-
-**Correct Answer(s):**
-- A. For side winds
-- B. For counter-steering
-
-**Explanation:**
-This traffic sign indicates a section of the route with crosswinds. This is especially true for bridges and overpasses. If there's strong wind from the side you have to reduce your speed. You need to be prepared to hold on and countersteer to stay in the lane. The traffic sign has nothing to do with air traffic.
-
----
-
-#### Question 2.4.40-006
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**What must you be prepared for upon seeing this traffic sign?**
-
-![Question Image](images/2_4_40-006.png)
-
-**Options:**
-- A. For an alteration in the responsiveness of the vehicle
-- B. For the necessity for counter-steering
-- C. For the necessity for adjusting speed
-
-**Correct Answer(s):**
-- A. For an alteration in the responsiveness of the vehicle
-- B. For the necessity for counter-steering
-- C. For the necessity for adjusting speed
-
-**Explanation:**
-If you encounter this traffic sign, you have to adjust to strong crosswinds. Most commonly, this traffic sign appears on road sections that are particularly exposed to the wind - for example, on bridges or overpasses. With strong crosswinds, the driver must countersteer in order to stay in the lane. You also need to adjust the speed of your car to the wind conditions.
-
----
-
 #### Question 2.4.40-007
 
 **Points:** 3 Points
@@ -37249,6 +29133,8 @@ This sign indicates that no vehicles can proceed, you therefore cannot ride your
 
 **To what does the "12 t" refer on this traffic sign?**
 
+To the weight …
+
 ![Question Image](images/2_4_41-002.png)
 
 **Options:**
@@ -37271,6 +29157,8 @@ The total mass (12 t) refers to the vehicle including charge.
 **Licenses:** C, C1, D, C1E, DE
 
 **On your 10 m-long vehicle, the load is projecting 60 cm over the vehicle’s rear edge. What applies to you when this traffic sign is displayed?**
+
+I may …
 
 ![Question Image](images/2_4_41-003.png)
 
@@ -37408,6 +29296,8 @@ If the symbol 't' for tons is in the traffic sign, it refers to the actual weigh
 
 **Which vehicles are prohibited from using a road sign-posted like this?**
 
+Vehicles …
+
 ![Question Image](images/2_4_41-104.png)
 
 **Options:**
@@ -37453,6 +29343,8 @@ The traffic sign "Width Limit including load" indicates road constrictions and b
 **Licenses:** B, L, T
 
 **Which vehicles can cause serious accidents when this traffic sign is ignored?**
+
+Vehicles of the following dimensions, including load: …
 
 ![Question Image](images/2_4_41-106.png)
 
@@ -37642,6 +29534,8 @@ This traffic sign indicates a ban on labeling requirements vehicles carrying dan
 
 **You want to enter a road displaying this road sign. To what does the information "12 t" refer?**
 
+To the …
+
 ![Question Image](images/2_4_41-205.png)
 
 **Options:**
@@ -37665,6 +29559,8 @@ This sign refers to the actual mass of the vehicle, including cargo. Please mind
 
 **On this road traffic sign, to what does the information “12 t” refer?**
 
+To the …
+
 ![Question Image](images/2_4_41-206.png)
 
 **Options:**
@@ -37684,6 +29580,8 @@ This sign refers to the actual mass of the vehicle, including cargo. Please mind
 **Licenses:** C, CE
 
 **You are driving a road haulage combination vehicle with a maximum authorised mass of 30 t. When may you continue driving after seeing this road traffic sign?**
+
+When I …
 
 ![Question Image](images/2_4_41-207.png)
 
@@ -37709,6 +29607,8 @@ You may only drive on this road if you have to deliver a load to a resident or i
 
 **You are driving a vehicle combination comprising a motor vehicle and trailer, and you want to enter a road that has this signpost. What does the reference to “5.5 t” mean?**
 
+To the …
+
 ![Question Image](images/2_4_41-208.png)
 
 **Options:**
@@ -37731,6 +29631,8 @@ The traffic sign refers to the actual mass of each individual vehicle, the vehic
 **Licenses:** C, C1, T
 
 **When you see this road sign, what is the situation in which you must keep a minimum distance of 70 metres from the vehicle in front?**
+
+When I …
 
 ![Question Image](images/2_4_41-209.png)
 
@@ -37891,30 +29793,6 @@ This traffic sign refers to a detour for freeway traffic. It is set up in the ev
 
 ---
 
-#### Question 2.4.42-007
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, T, A80
-
-**What applies from this traffic sign onwards?**
-
-![Question Image](images/2_4_42-007.png)
-
-**Options:**
-- A. Maximum permissible speed 50 km/h
-- B. Free choice of marked driving lanes for motor vehicles with a permissible total mass up to 3.5 t
-- C. Free choice of marked driving lanes for all motor vehicles
-
-**Correct Answer(s):**
-- A. Maximum permissible speed 50 km/h
-- B. Free choice of marked driving lanes for motor vehicles with a permissible total mass up to 3.5 t
-
-**Explanation:**
-This traffic sign is subject to regulations that apply to traffic within built-up areas. This includes limiting the maximum speed to 50 km/h. Free choice of lanes applies only to vehicles up to 3.5 t permissible maximum mass. Vehicles with more than 3.5 t drive on the right.
-
----
-
 #### Question 2.4.42-008-M
 
 **Points:** 3 Points
@@ -37922,6 +29800,8 @@ This traffic sign is subject to regulations that apply to traffic within built-u
 **Licenses:** A, A1, A2, B, A80
 
 **What applies when you see this traffic sign?**
+
+I may …
 
 ![Question Image](images/2_4_42-008-M.png)
 
@@ -37995,6 +29875,8 @@ This traffic sign signals to the vehicle driver that vehicles up to 2.8 t of per
 
 **What does this traffic sign indicate?**
 
+A …
+
 ![Question Image](images/2_4_42-103.png)
 
 **Options:**
@@ -38018,6 +29900,8 @@ The square traffic sign with a blue border indicates that there is a refuel poss
 
 **What does this traffic sign indicate?**
 
+A …
+
 ![Question Image](images/2_4_42-104.png)
 
 **Options:**
@@ -38040,6 +29924,8 @@ This traffic sign points out a natural gas filling station where drivers can ref
 **Licenses:** B
 
 **What does this traffic sign indicate?**
+
+A …
 
 ![Question Image](images/2_4_42-105.png)
 
@@ -38133,6 +30019,8 @@ You can only continue if the toll was paid for using the route and you should ch
 **Licenses:** B, C, C1, D, D1, L, T
 
 **What is correct in this situation?**
+
+I am …
 
 ![Question Image](images/2_4_42-109-M.png)
 
@@ -38228,95 +30116,6 @@ To avoid unnececessary noise, avoid making high revolutions with your engine and
 
 ---
 
-#### Question 2.5.01-002
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What can you do to avoid noise pollution?**
-
-**Options:**
-- A. Don't drive off with spinning wheels
-- B. Avoid "power sound" through loudspeakers
-- C. Push the vehicle on residential premises, if possible
-
-**Correct Answer(s):**
-- A. Don't drive off with spinning wheels
-- B. Avoid "power sound" through loudspeakers
-- C. Push the vehicle on residential premises, if possible
-
-**Explanation:**
-To avoid above normal level of noise called noise pollution, do all of the above.
-
----
-
-#### Question 2.5.01-004
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**How can you save fuel?**
-
-**Options:**
-- A. Change to a higher gear earlier
-- B. Change to a lower gear later
-- C. By driving frequently at high revolutions
-
-**Correct Answer(s):**
-- A. Change to a higher gear earlier
-- B. Change to a lower gear later
-
-**Explanation:**
-You as a car driver can save fuel when you are traveling with your vehicle at low speeds. You should shift as early as possible into a higher gear and switch back as late as possible to keep the engine speeds low.
-
----
-
-#### Question 2.5.01-005
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**How can noise be avoided?**
-
-**Options:**
-- A. If possible, avoid strong acceleration
-- B. By switching off the engine if you have to wait or stop for a longer period
-- C. By driving at high revolutions
-
-**Correct Answer(s):**
-- A. If possible, avoid strong acceleration
-- B. By switching off the engine if you have to wait or stop for a longer period
-
-**Explanation:**
-Noise is generally generated by the running engine of a car. Driving at high speeds and strong acceleration contributes to increased noise. Stop the engine if you wait or park your vehicle somewhere for a longer amount of time.
-
----
-
-#### Question 2.5.01-006
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**How is avoidable noise caused?**
-
-**Options:**
-- A. By driving with a defective exhaust
-- B. By "playing" with the accelerator when standing still
-- C. By sounding your horn when in danger
-
-**Correct Answer(s):**
-- A. By driving with a defective exhaust
-- B. By "playing" with the accelerator when standing still
-
-**Explanation:**
-Avoidable noise can be caused by driving with a defective exhaust system or by "playing" with the gas while standing. If a car driver honks because of a dangerous situation, this does not count as avoidable noise, but serves to avert danger.
-
----
-
 #### Question 2.5.01-007
 
 **Points:** 3 Points
@@ -38339,51 +30138,6 @@ Making a racing start is an additional noise pollution for other road users. You
 
 ---
 
-#### Question 2.5.01-009
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**How can you avoid pollution of the environment and benefit your engine after a cold start?**
-
-**Options:**
-- A. Set off at low revolutions per minute without running the engine until it warms up
-- B. Do not accelerate, let the engine warm up while the vehicle is stationary
-- C. Accelerate several times when stationary so that a favourable operation temperature is quickly reached
-
-**Correct Answer(s):**
-- A. Set off at low revolutions per minute without running the engine until it warms up
-
-**Explanation:**
-If possible, do not allow your vehicle to warm up while you are stationary as this will damage the engine and the environment. If warming up is done at low engine speeds, you will help to protect both. The engine is only fully resilient after reaching the operating temperature (green area).
-
----
-
-#### Question 2.5.01-010
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**Which vehicles are allowed to enter this environmental zone?**
-
-![Question Image](images/2_5_01-010.png)
-
-**Options:**
-- A. A car with a red emissions sticker
-- B. A motorcycle
-- C. A car which meets the requirements for a green sticker even if it does not have an emissions sticker
-
-**Correct Answer(s):**
-- A. A car with a red emissions sticker
-- B. A motorcycle
-
-**Explanation:**
-Motor vehicle drivers are only allowed to drive their vehicles into an environmental zone if the vehicle has a valid sticker visibly attached to it, which at least corresponds to the qualifying plate (red, yellow, green). Motorcycles and vehicles with special rights are excluded from this regulation.
-
----
-
 #### Question 2.5.01-011
 
 **Points:** 3 Points
@@ -38391,6 +30145,8 @@ Motor vehicle drivers are only allowed to drive their vehicles into an environme
 **Licenses:** B
 
 **What is caused by driving with winter tyres during the summer months?**
+
+It increases …
 
 **Options:**
 - A. - the fuel consumption
@@ -38458,6 +30214,8 @@ You should always wash your vehicle in a car wash. There, the wastewater is disp
 **Licenses:** B
 
 **What increases the fuel consumption of your vehicle considerably?**
+
+The use of …
 
 **Options:**
 - A. - heated seats
@@ -38549,6 +30307,8 @@ High-speed starting leads to unnecessary noise.
 
 **Why is an environmentally considerate driving style also beneficial for road safety?**
 
+Because environmentally considerate driving means …
+
 **Options:**
 - A. - driving in a far-sighted manner
 - B. - avoiding high speeds
@@ -38560,94 +30320,6 @@ High-speed starting leads to unnecessary noise.
 
 **Explanation:**
 Alternative fuels can also be used to drive fast. However, you will be driving in an environmentally friendly way if you avoid high speeds, if you drive with foresight and thus avoid, for example, braking hard and starting again.
-
----
-
-#### Question 2.5.01-102
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What must you know about catalytic converters?**
-
-**Options:**
-- A. A catalytic converter can be damaged or destroyed when the car is towed to start
-- B. A catalytic converter can be damaged when the engine starts after many unsuccessful attempts
-- C. Unburned fuel in the catalytic converter cannot cause any damage when the engine starts
-
-**Correct Answer(s):**
-- A. A catalytic converter can be damaged or destroyed when the car is towed to start
-- B. A catalytic converter can be damaged when the engine starts after many unsuccessful attempts
-
-**Explanation:**
-Vehicles with a catalytic converter should not be towed away. As a result, unburned fuel can flow into the catalytic converter and lead to damage or destruction of the catalyst. If the engine of the vehicle does not start even after several start attempts, the same consequences can occur.
-
----
-
-#### Question 2.5.01-103
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**Tyre wear is a burden to the environment. What can extend tyre life?**
-
-**Options:**
-- A. Avoiding high speeds
-- B. Observing the tyre pressure indicated in the owner's manual
-- C. Using winter tyres (M+S) in the summer
-
-**Correct Answer(s):**
-- A. Avoiding high speeds
-- B. Observing the tyre pressure indicated in the owner's manual
-
-**Explanation:**
-The wear of tires is the lowest when the tires are used as intended. Winter tires that are used in summer wear faster due to their material properties (rubber compound). Even with too little air pressure tires wear faster. Starting with high-speed and squealing tires wears tires due to increased abrasion.
-
----
-
-#### Question 2.5.01-104
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**How can you save fuel when driving a motor vehicle with automatic transmission?**
-
-**Options:**
-- A. By not using the "kick down" facility, if possible
-- B. When driving in town traffic, always keep the selector lever in the lowest gear
-- C. By driving in gear "P", if possible
-
-**Correct Answer(s):**
-- A. By not using the "kick down" facility, if possible
-
-**Explanation:**
-Avoid the kick-down. The high-speed acceleration gear causes increased fuel consumption. For overtaking or merging on the freeway, however, it can be useful. With P, Parking, a vehicle with automatic transmission cannot be driven. Changing gears early to a higher gear also saves fuel.
-
----
-
-#### Question 2.5.01-105
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**How can you keep the burden on the environment low?**
-
-**Options:**
-- A. By forming car pools
-- B. By avoiding peak traffic periods
-- C. By avoiding roads with frequent traffic jams
-
-**Correct Answer(s):**
-- A. By forming car pools
-- B. By avoiding peak traffic periods
-- C. By avoiding roads with frequent traffic jams
-
-**Explanation:**
-In order to relieve the environment, you should form carpools with others as a car driver. The environment is particularly burdened by the number of moving vehicles. In addition, you should avoid a concentrated accumulation of several vehicles such as traffic jams.
 
 ---
 
@@ -38695,52 +30367,6 @@ Additional load and additional attachments such as roof racks or ski holders inc
 
 ---
 
-#### Question 2.5.01-108
-
-**Points:** 3 Points
-
-**Licenses:** AM, B
-
-**What should you avoid for reasons of environmental protection?**
-
-**Options:**
-- A. Letting the engine warm up when the vehicle is stationary
-- B. Unnecessary trips
-- C. Loud music with windows opened
-
-**Correct Answer(s):**
-- A. Letting the engine warm up when the vehicle is stationary
-- B. Unnecessary trips
-- C. Loud music with windows opened
-
-**Explanation:**
-After starting the engine, you as a car driver should start immediately in a low-speed driving style. Warming up the engine while stationary is not permitted. Driving at high speeds, extending gears and switching late, wastes fuel. Unnecessary driving causes avoidable exhaust emissions.
-
----
-
-#### Question 2.5.01-109
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**Which conduct shows awareness of the environment?**
-
-**Options:**
-- A. Changing to public transport at collective parking areas ("P + R")
-- B. The formation of car pools
-- C. Switching off the engine in a traffic jam
-
-**Correct Answer(s):**
-- A. Changing to public transport at collective parking areas ("P + R")
-- B. The formation of car pools
-- C. Switching off the engine in a traffic jam
-
-**Explanation:**
-Avoid driving around aimlessly. Private transport pollutes the environment. Make carpools as often as you can. If possible, use public transport. If you are stuck in a traffic jam, do not run the engine unnecessarily, turn it off.
-
----
-
 #### Question 2.5.01-111
 
 **Points:** 3 Points
@@ -38759,29 +30385,6 @@ Avoid driving around aimlessly. Private transport pollutes the environment. Make
 
 **Explanation:**
 Driving in the high-speed range causes more noise than a low-speed driving style. In built-up areas you should drive in the highest possible gear, so that the engine causes the least possible noise. Avoid a high-speed start with squeaky tires.
-
----
-
-#### Question 2.5.01-112
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What does "power sound" in the car result in?**
-
-**Options:**
-- A. Signals from other traffic - in particular sirens - are not heard
-- B. There is noise pollution for others even when the windows are closed
-- C. Driving errors due to the driver being diverted
-
-**Correct Answer(s):**
-- A. Signals from other traffic - in particular sirens - are not heard
-- B. There is noise pollution for others even when the windows are closed
-- C. Driving errors due to the driver being diverted
-
-**Explanation:**
-"Power sound" in the car causes over-stimulation. This over-stimulation may distract the car driver so that he/she may miss important other signals. Bear in mind that other road users are also bothered by the noise.
 
 ---
 
@@ -38806,28 +30409,6 @@ Compared to driving at the advisory speed limit of 130 km/h, the fuel consumptio
 
 ---
 
-#### Question 2.5.01-116
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**When are you allowed to enter an environmental zone?**
-
-**Options:**
-- A. When your vehicle has a corresponding emissions sticker
-- B. When your vehicle enjoys special rights
-- C. When you have a low-emission vehicle
-
-**Correct Answer(s):**
-- A. When your vehicle has a corresponding emissions sticker
-- B. When your vehicle enjoys special rights
-
-**Explanation:**
-You may only drive into an environmental zone as a car driver if a valid badge is visibly attached to your vehicle that at least corresponds to the qualifying plate (red, yellow, green). Excluded from this rule are exclusively vehicles with special rights, for example historic motor vehicles.
-
----
-
 #### Question 2.5.01-117
 
 **Points:** 4 Points
@@ -38846,29 +30427,6 @@ You may only drive into an environmental zone as a car driver if a valid badge i
 
 **Explanation:**
 As a car driver, you must ensure that the carbon emission sticker is affixed to the inside of the windshield of your vehicle so that it clearly identifies your low-emission vehicle.
-
----
-
-#### Question 2.5.01-118
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**If your car has a petrol engine but does not have an emissions sticker, are you allowed to enter an environmental zone which is sign-posted as follows?**
-
-![Question Image](images/2_5_01-118.png)
-
-**Options:**
-- A. No, because my car does not have an emissions sticker
-- B. Yes, because I am driving a car with catalytic converter with lambda control
-- C. Yes, because this prohibition only applies to diesel vehicles
-
-**Correct Answer(s):**
-- A. No, because my car does not have an emissions sticker
-
-**Explanation:**
-Without visibly attached carbon emission sticker, motor vehicle drivers are not allowed to drive into an environmental zone with a gasoline engine. The badge on the vehicle must be valid and correspond at least to the qualifying plate (red, yellow, green).
 
 ---
 
@@ -38891,28 +30449,6 @@ Without visibly attached carbon emission sticker, motor vehicle drivers are not 
 
 **Explanation:**
 If possible, you should only store the luggage in the trunk of your vehicle. The use of a roof rack to carry luggage results in greatly increased aerodynamic drag, often resulting in a significant increase in fuel consumption.
-
----
-
-#### Question 2.5.01-120
-
-**Points:** 3 Points
-
-**Licenses:** B, C, C1, D, D1
-
-**Tyre wear negatively impacts the environment. How can you reduce this impact?**
-
-**Options:**
-- A. By employing an anticipatory driving style
-- B. By regularly checking the tyre inflation pressure in accordance with the manufacturer's guidelines
-- C. By using winter tyres in summer
-
-**Correct Answer(s):**
-- A. By employing an anticipatory driving style
-- B. By regularly checking the tyre inflation pressure in accordance with the manufacturer's guidelines
-
-**Explanation:**
-To reduce tyre wear (i.e. the wear on the tyres), you can drive with foresight and significantly minimise the load by regularly checking the tyre pressure in accordance with the manufacturer's specifications. Less wear = less load.
 
 ---
 
@@ -38968,6 +30504,8 @@ Unnecessary acceleration leads to high fuel consumption. Drive in eco mode if av
 **Licenses:** B
 
 **What cars that are driven within designated environmental zones must display a particulate matter sticker?**
+
+Cars with …
 
 **Options:**
 - A. - petrol engines
@@ -39081,6 +30619,8 @@ If you only brake slightly, the electric motor brakes and the kinetic energy is 
 
 **What is the benefit of recuperation in an electric vehicle?**
 
+Recuperation …
+
 **Options:**
 - A. - increases range
 - B. - conserves the service brake system
@@ -39103,6 +30643,8 @@ Recuperation means "recovery". Just as electrical energy was converted into kine
 **Licenses:** B
 
 **Your car is equipped with an automatic start-stop system. What is the environmental protection benefit from using this vehicle system?**
+
+The automatic start-stop system reduces …
 
 **Options:**
 - A. - fuel consumption
@@ -39240,6 +30782,8 @@ This road leads in an environmental zone. All buses with a corresponding emissio
 
 **How can you avoid creating noise?**
 
+By …
+
 **Options:**
 - A. - filling empty compressed air tanks from a stationary facility, if possible
 - B. - replacing worn-out side latches
@@ -39261,6 +30805,8 @@ Noise you can prevent this by you as possible befüllst empty compressed air tan
 **Licenses:** B
 
 **When planning your journeys, how can you make them environmentally-friendlier?**
+
+By …
 
 **Options:**
 - A. - combining several destinations into one single trip
@@ -39284,6 +30830,8 @@ For the sake of the environment, motorists should refrain from all trips that ar
 **Licenses:** B
 
 **How do you drive down a descending gradient safely?**
+
+I take my foot off the accelerator completely and …
 
 **Options:**
 - A. - select a gear in which I am not required to brake a great deal
@@ -39320,29 +30868,6 @@ All two- and three-wheeled motor vehicles and agricultural and forestry tractors
 
 ---
 
-#### Question 2.5.01-210
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What manufacturer specifications will allow you to know if your motor vehicle is environmentally-friendly?**
-
-**Options:**
-- A. - about the fuel consumption
-- B. - about the efficiency category
-- C. - about the emissions class
-
-**Correct Answer(s):**
-- A. - about the fuel consumption
-- B. - about the efficiency category
-- C. - about the emissions class
-
-**Explanation:**
-The emission class provides information about the emission of pollutants. The emission classes defined by the standard and/or the law subdivide products that emit exhaust emissions or interference signals. In the automotive sector, moreover, the following applies: The lower the fuel consumption, the higher the efficiency class and thus the environmental friendliness of the vehicle.
-
----
-
 #### Question 2.5.01-211
 
 **Points:** 3 Points
@@ -39350,6 +30875,8 @@ The emission class provides information about the emission of pollutants. The em
 **Licenses:** A, A1, A2, AM, B, A80
 
 **Why are short journeys performed with a cold engine especially damaging to the environment?**
+
+Because driving with a cold engine means …
 
 **Options:**
 - A. - more fuel is consumed
@@ -39394,6 +30921,8 @@ All noise disturbances arising during normal operation of a vehicle are consider
 **Licenses:** C, D, C1E, DE
 
 **How does the eco-roll mode in commercial vehicles contribute to the reduction of fuel consumption?**
+
+Because when the eco-roll mode is active, the …
 
 **Options:**
 - A. - vehicle's kinetic energy is utilised to its maximum
@@ -39454,27 +30983,6 @@ Similarly to cars, motorcycles should be inspected every two years
 
 **Explanation:**
 The date for the next main inspection of your vehicle can be found in the certificate of registration part 1. In addition, the appointment is clearly visible on the inspection plate printed on your license plate.
-
----
-
-#### Question 2.6.01-105
-
-**Points:** 2 Points
-
-**Licenses:** B
-
-**You have bought a second-hand car. The official inspection (Hauptuntersuchung) has just been carried out. When is it due for its next official inspection?**
-
-**Options:**
-- A. After two years
-- B. After one year
-- C. After three years
-
-**Correct Answer(s):**
-- A. After two years
-
-**Explanation:**
-If the main inspection of a used car has just happened, you must do the next general inspection after two years. Only for newly purchased cars, the deadline for the next general inspection is three years.
 
 ---
 
@@ -39626,6 +31134,8 @@ must be at the trailer with a maximum total weight of 18 t, which presented for 
 
 **What is entered in the inspection log book?**
 
+The date of the performed …
+
 **Options:**
 - A. - vehicle roadworthiness test
 - B. - safety test
@@ -39727,28 +31237,6 @@ Your vehicule's next roadworthiness test can be seen either in the Part I of the
 
 ---
 
-#### Question 2.6.02-005
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, AM, Mofa, A80
-
-**What alterations can result in the permit for use (Betriebserlaubnis) being cancelled?**
-
-**Options:**
-- A. Alterations to the gear ratio
-- B. Alterations to the engine to increase power
-- C. Fitting an electric starter
-
-**Correct Answer(s):**
-- A. Alterations to the gear ratio
-- B. Alterations to the engine to increase power
-
-**Explanation:**
-Changing the gear ratio or the engine power impact the way your vehicle behave and will thus lead the cancelation of your permit for use
-
----
-
 #### Question 2.6.02-007
 
 **Points:** 3 Points
@@ -39777,6 +31265,8 @@ With a A1 driving permit you can ride a vehicle that has a 80km/h maximum speed,
 **Licenses:** AM, Mofa
 
 **What are the requirements when the motor liability insurance of your vehicle has expired?**
+
+The vehicle …
 
 **Options:**
 - A. - may no longer be used in road traffic
@@ -39938,27 +31428,6 @@ You are required by law to have a motor vehicle liability insurance to drive you
 
 **Explanation:**
 You can provide an insurance certificate or have a valid insurance number plate
-
----
-
-#### Question 2.6.02-018
-
-**Points:** 2 Points
-
-**Licenses:** AM, Mofa
-
-**What is the maximum validity of the insurance number plate?**
-
-**Options:**
-- A. 1 year
-- B. 2 years
-- C. The entire vehicle life
-
-**Correct Answer(s):**
-- A. 1 year
-
-**Explanation:**
-The insurance number plate is valid for a maximum of 1 year
 
 ---
 
@@ -40126,6 +31595,8 @@ If you use your vehicle on public roads despite the expired operating license, y
 
 **What type of trailers used in agriculture and forestry do not have to have their own registration number?**
 
+Any trailer …
+
 **Options:**
 - A. - with a "25" speed limit sign attached to the rear
 - B. - used to transport agricultural goods
@@ -40146,6 +31617,8 @@ Coming soon...
 **Licenses:** C, C1, CE, C1E
 
 **You want to transport hazardous goods, but have more than the permissible exempted allowance. What conditions must you fulfil in order to transport the goods?**
+
+I have to …
 
 **Options:**
 - A. - hold a driving licence for the relevant driving licence class
@@ -40168,6 +31641,8 @@ Because you have exceeded the quantitative restrictions, you need to for your li
 **Licenses:** C, C1, C1E
 
 **What is the meaning of the numbers on a sign of this kind?**
+
+The numbers …
 
 ![Question Image](images/2_6_02-034.png)
 
@@ -40192,6 +31667,8 @@ These figures provide information about the transported hazardous goods. 33 is o
 
 **You would like to drive a truck with a gross vehicle weight rating of 8.0 t, which is carrying orange warning plates. Which of the following conditions do you have to fulfil?**
 
+I have to …
+
 **Options:**
 - A. - carry an ADR certificate with me
 - B. - hold a Class C driving licence
@@ -40213,6 +31690,8 @@ With your truck with 8.0 t permissible gross weight, you must meet the following
 **Licenses:** A, A1, A2, AM, B, A80
 
 **An inspection has been performed because of a technical modification made to your vehicle. What are you obliged to do?**
+
+I have to …
 
 **Options:**
 - A. - carry the inspection report or confirmation in my vehicle, and have the registration in certificate Part I corrected if necessary
@@ -40323,6 +31802,8 @@ The operating licence of your two-wheeler may lose its validity if, for example,
 
 **What is the latest date on which you must display the new proof of insurance on your two-wheeler in order to continue driving without any gap in your cover?**
 
+Each year on …
+
 **Options:**
 - A. - 1st March
 - B. - 1st January
@@ -40344,6 +31825,8 @@ From 1 March 2023, the new insurance licence plates will become invalid. In orde
 
 **The validity of the insurance plate on your bike has expired. What are the consequences for its use on public roads?**
 
+I may …
+
 **Options:**
 - A. - no longer ride the bike
 - B. - push the bike on a pavement
@@ -40359,27 +31842,6 @@ You are allowed to push your two-wheeler on a sidewalk without a valid insurance
 
 ---
 
-#### Question 2.6.02-101
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**The suspension of your motor vehicle has been lowered and an expert opinion must be obtained. When is this required?**
-
-**Options:**
-- A. Immediately after the alteration
-- B. Together with the next official inspection (Hauptuntersuchung), at least 1 year after the alteration
-- C. When requested by the vehicle licensing authority
-
-**Correct Answer(s):**
-- A. Immediately after the alteration
-
-**Explanation:**
-If you lower a car you need this change on the chassis to be officially accepted. Therefore, the assessment must be done immediately. You must always carry the report or confirmation with you and, if necessary, have this technical change registered in the certificate of registration part 1, the registration certificate.
-
----
-
 #### Question 2.6.02-104
 
 **Points:** 3 Points
@@ -40387,6 +31849,8 @@ If you lower a car you need this change on the chassis to be officially accepted
 **Licenses:** B
 
 **You are holding a driving permit class B. Your car has the following specifications: - empty mass 1900 kg - permissible total mass 2400 kg - permissible towed load 1500 kg Which trailer are you allowed to tow?**
+
+A trailer with a permissible total mass of …
 
 **Options:**
 - A. 1000 kg
@@ -40409,6 +31873,8 @@ Regardless of the information, a vehicle plus a trailer may only have a restrict
 
 **You are holding a driving permit class C. Your truck has the following specifications: - empty mass 9000 kg - permissible total mass 18000 kg - permissible towed load 22000 kg Which trailer are you allowed to tow?**
 
+A trailer with a permissible total mass of …
+
 **Options:**
 - A. 750 kg
 - B. 18000 kg
@@ -40430,6 +31896,8 @@ The trailer has a maximum authorized mass of 750 kg must not be exceeded for Cla
 
 **You are holding a driving permit class C1. Your truck has the following specifications: - empty mass 3500 kg - permissible total mass 6200 kg - permissible towed load 9300 kg Which trailer are you allowed to tow?**
 
+A trailer with a permissible total mass of …
+
 **Options:**
 - A. 750 kg
 - B. 3500 kg
@@ -40450,6 +31918,8 @@ With these data your followers must not weigh over 750 kg more.
 **Licenses:** D, DE
 
 **You are holding a driving permit class D. Your bus has the following specifications: - empty mass 13000 kg - permissible total mass 18000 kg - permissible towed load 2000 kg Which trailer are you allowed to tow?**
+
+A trailer with a permissible total mass of …
 
 **Options:**
 - A. 750 kg
@@ -40489,6 +31959,8 @@ Coming soon...
 **Licenses:** D, D1, D1E, DE
 
 **What can result in your qualification as a bus driver having to be reviewed?**
+
+Doubts concerning …
 
 **Options:**
 - A. - your knowledge and ability as a bus driver
@@ -40642,6 +32114,8 @@ You have to carry the CMR at an international furniture transport. CRM is a CMR 
 
 **You hold a certificate of approval in accordance with the passenger transportation law. When must this be carried during the occasional carriage of passengers?**
 
+During all journeys …
+
 **Options:**
 - A. - within Germany
 - B. - outside of Germany within the EU
@@ -40745,6 +32219,8 @@ All three answers are correct. The classes mentioned are all limited to a maximu
 
 **What proof do you need to extend the period of validity of your driving licence?**
 
+Proof of …
+
 **Options:**
 - A. - my aptitude
 - B. - my vision
@@ -40794,6 +32270,8 @@ Carrying these documents is required by law and serves to ensure orderly and saf
 **Licenses:** C, C1
 
 **When do you need an authorisation to transport goods in accordance with the Road Haulage Act?**
+
+Only when …
 
 **Options:**
 - A. - transport is carried out on a commercial basis
@@ -40874,27 +32352,6 @@ Coming soon...
 
 ---
 
-#### Question 2.6.02-406
-
-**Points:** 3 Points
-
-**Licenses:** AM, Mofa
-
-**What are the consequences of an invalid insurance indicator on using a vehicle on public roads?**
-
-**Options:**
-- A. - no longer be used
-- B. - continue to be used, if the driver is prepared to personally pay for damage caused
-- C. - continue to be used, if you do not drive faster than a cyclist
-
-**Correct Answer(s):**
-- A. - no longer be used
-
-**Explanation:**
-It is legally required to have an insurance to drive. Without one you are not allowed to drive and are at risk of a fine or imprisonment. If you have an accident without an insurance, you will have to pay for any third party damage yourself
-
----
-
 #### Question 2.6.02-407
 
 **Points:** 2 Points
@@ -40945,6 +32402,8 @@ The ADR certificate (the driver training for hazardous cargo) is valid for 5 yea
 
 **What duties do you have when driving a commercial freight transport vehicle?**
 
+I have to …
+
 **Options:**
 - A. - implement all the measures necessary to secure the load
 - B. - carry with me an accompanying document detailing the transported cargo, the place of loading and unloading and the instructing party
@@ -40967,6 +32426,8 @@ Your duties in a commercial freight are to take all necessary measures for secur
 
 **What vehicles - including with trailer - may be driven by someone even before their 18th birthday if they hold a Class T driving licence?**
 
+Agricultural tractors with a maximum speed of …
+
 **Options:**
 - A. 40 km/h
 - B. 50 km/h
@@ -40988,6 +32449,8 @@ Coming soon...
 
 **What vehicles - including with trailer - may be driven by someone after their 18th birthday if they hold a Class T driving licence?**
 
+Agricultural tractors with a maximum speed of …
+
 **Options:**
 - A. 60 km/h
 - B. 70 km/h
@@ -40998,28 +32461,6 @@ Coming soon...
 
 **Explanation:**
 Coming soon...
-
----
-
-#### Question 2.6.02-412
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, AM, Mofa, A80
-
-**What modifications to the vehicle could result in the license to drive it being cancelled?**
-
-**Options:**
-- A. Installing a different type steering wheel
-- B. Modifying the exhaust system
-- C. Installing a replacement engine
-
-**Correct Answer(s):**
-- A. Installing a different type steering wheel
-- B. Modifying the exhaust system
-
-**Explanation:**
-Changing the type of steering wheel or modifying the exhaust system impact the way your vehicle behave and will thus lead the cancelation of your permit for use. Replacing an engine by a similar one does not change the way your vehicle behave and thus is permitted.
 
 ---
 
@@ -41073,6 +32514,8 @@ Coming soon...
 **Licenses:** C, C1, C1E
 
 **What proofs may be necessary for cross-border road haulage services?**
+
+Proof of …
 
 **Options:**
 - A. - ECMT permit
@@ -41134,88 +32577,6 @@ Coming soon...
 
 ---
 
-#### Question 2.6.03-101
-
-**Points:** 2 Points
-
-**Licenses:** B
-
-**What is the maximum number of trailers allowed to be towed by a class B truck?**
-
-**Options:**
-
-**Correct Answer(s):**
-- 1 
-
-**Explanation:**
-Only one trailer may be carried behind motor vehicles (class B). However, none for passenger transport (bus trailer).
-
----
-
-#### Question 2.6.03-102
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**You are driving on a road with potholes and your trailer starts "jumping". What must you do?**
-
-**Options:**
-- A. Reduce speed in order to avoid skidding
-- B. Accelerate to keep the combination of vehicles straight
-- C. Proceed at the same speed and avoid potholes
-
-**Correct Answer(s):**
-- A. Reduce speed in order to avoid skidding
-
-**Explanation:**
-You should not accelerate any further as this would cause the trailer to build up vibrations. Brake slightly instead. A reduced speed brings the trailer back under control.
-
----
-
-#### Question 2.6.03-105
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What must you remember when you want to use a trailer with overrun brakes behind your car?**
-
-**Options:**
-- A. The actual total mass of the trailer must not exceed the towed load permitted for the car
-- B. The breakaway cable is connected to the towing vehicle
-- C. The permissible maximum speed for this combination of vehicles is 60 km/h, including on autobahns
-
-**Correct Answer(s):**
-- A. The actual total mass of the trailer must not exceed the towed load permitted for the car
-- B. The breakaway cable is connected to the towing vehicle
-
-**Explanation:**
-Make sure that the breakaway cable is properly fastened. It has the effect that, in case of detachment, the trailer brake will automatically tighten and bring the trailer to a halt. The overrun brake has nothing to do with the maximum permissible speed.
-
----
-
-#### Question 2.6.03-106
-
-**Points:** 3 Points
-
-**Licenses:** B, L, T
-
-**What is designated as towed load?**
-
-**Options:**
-- A. The actual load being towed
-- B. The permissible total mass of the trailer
-- C. The useful load of the trailer
-
-**Correct Answer(s):**
-- A. The actual load being towed
-
-**Explanation:**
-Only the actually dragged load is called trailer load, in other words the weight of the trailer. The manufacturer sets this value for carrying a trailer.
-
----
-
 #### Question 2.6.03-111
 
 **Points:** 3 Points
@@ -41266,6 +32627,8 @@ The information on how much weight a towing vehicle can tow can be found in the 
 
 **You want to couple a trailer to your car. Where will you find details about the maximum permissible vertical loading of your car?**
 
+In the …
+
 **Options:**
 - A. - operating manual
 - B. - registration certificate Part I
@@ -41287,6 +32650,8 @@ Information about the permissible trailer load can be found in part 1 in the cer
 **Licenses:** B
 
 **You want to pull a trailer. What must you be aware of?**
+
+The maximum permitted …
 
 **Options:**
 - A. - towable weight of the towing vehicle
@@ -41310,6 +32675,8 @@ The manufacturer specifies how high the maximum drawbar load, the payload and th
 **Licenses:** B
 
 **You are driving with a trailer on a road with potholes. Your combination vehicle begins to swing up. What must you do now?**
+
+I have to …
 
 **Options:**
 - A. - reduce my speed to avoid skidding
@@ -41398,6 +32765,8 @@ The brake brake is only activated when the trailer on the towing vehicle. If you
 
 **What should you note when driving a car after coupling a trailer caravan to it?**
 
+The trailer caravan means that …
+
 **Options:**
 - A. - the overtaking distance is extended
 - B. - the acceleration capacity decreases
@@ -41419,6 +32788,8 @@ When overtaking, your overtaking path is extended by the length of the residenti
 **Licenses:** B
 
 **You hold a Class B driving licence. What trailer are you allowed to tow?**
+
+A trailer with a maximum authorised mass …
 
 **Options:**
 - A. - up to 750 kg
@@ -42075,6 +33446,8 @@ For you as a driver of your truck with a maximum authorized mass of 6 tonnes in 
 
 **You are driving a truck with a maximum authorised mass of more than 3.5 t for commercial transport purposes. What period of time is deemed to constitute a driving break for you?**
 
+The time …
+
 **Options:**
 - A. - of the prescribed rest period
 - B. - spent travelling as a passenger
@@ -42097,6 +33470,8 @@ Time spent by the driver in the passenger seat is also a break from driving.
 **Licenses:** C, C1, D, D1
 
 **You are driving a vehicle in commercial freight or passenger transport. By when do you have to compensate for an abbreviated weekly rest period at the latest?**
+
+Until the end of the …
 
 **Options:**
 - A. - third week following
@@ -42239,6 +33614,8 @@ Rule of thumb: Always half the daily driving time. Since this is 9 hours, the an
 **Licenses:** C, C1, C1E
 
 **Who is subject to prescribed commercial freight transport driving and rest?**
+
+For drivers …
 
 **Options:**
 - A. - of trucks or semi-trailer trucks with a gross vehicle weight rating in excess of 2.8 t (as a rule)
@@ -42605,29 +33982,6 @@ If a second driver mitfährt, the second slot to be used for the tachograph. Thi
 ### 2.6.06 Chapter Dimensions Weights And Speed Limiters
 
 
-#### Question 2.6.06-101
-
-**Points:** 3 Points
-
-**Licenses:** B, C, C1, CE, L, T
-
-**When operating a vehicle, what must you observe regarding the vehicle height?**
-
-**Options:**
-- A. - ascertain the actual height of the vehicle
-- B. - ascertain the actual height of the load protruding beyond the external bodywork of the vehicle
-- C. - observe the restraints applicable to the actual height
-
-**Correct Answer(s):**
-- A. - ascertain the actual height of the vehicle
-- B. - ascertain the actual height of the load protruding beyond the external bodywork of the vehicle
-- C. - observe the restraints applicable to the actual height
-
-**Explanation:**
-Before starting your journey, you should find out about the actual height of the vehicle, find out about the actual height of the load that protrudes beyond the outline of the vehicle and observe the prohibitions on the actual height (underpasses / bridges)
-
----
-
 #### Question 2.6.06-102
 
 **Points:** 3 Points
@@ -42675,6 +34029,8 @@ Without a load, your car can be up to 18.00 m long.
 **Licenses:** B, C, C1, CE, L, T
 
 **What applies to the operation of vehicles with regard to the height of the vehicle, including the height of the load?**
+
+I must …
 
 **Options:**
 - A. - check the vehicle height in Part I of the registration certificate
@@ -42872,6 +34228,8 @@ You should make sure that the exterior mirrors protrude above the specified in t
 
 **When are you allowed to remain on the left-hand lane in this situation?**
 
+If my vehicle …
+
 ![Question Image](images/2_6_06-213.png)
 
 **Options:**
@@ -43048,6 +34406,8 @@ Permissible total mass (Semitrailer) = 34 t
 Semitrailer load/Vertical load (Truck tractor) = 16 t
 Semitrailer load/Vertical load (Semitrailer) = 16 t**
 
+Operation of this combination …
+
 **Options:**
 - A. - is allowed if you carry at least 3 t less than the useful load
 - B. - is allowed also if the semitrailer is fully loaded with 34 t
@@ -43086,6 +34446,8 @@ Your train consisting of a truck and two-axle, and its load may be more than 20,
 **Licenses:** CE, T
 
 **How do you determine the maximum authorised combination mass of a vehicle combination consisting of a towing vehicle with rigid drawbar trailer?**
+
+Maximum authorised mass of the towing vehicle plus …
 
 **Options:**
 - A. - maximum authorised mass of the trailer less the vertical load of the trailer, if this is greater than the permissible vertical load of the towing vehicle
@@ -43302,6 +34664,8 @@ When using a navigation system, you should be aware that even current content ca
 **Licenses:** B, C, C1, D, D1
 
 **What must you be aware of when route planning abroad?**
+
+When abroad, there may be different …
 
 **Options:**
 - A. - applicable conditions for inner city road use (a city toll for example)
@@ -43610,6 +34974,8 @@ All three activities distract the car driver from traffic during the journey. Th
 
 **Why do the driving and rest periods have to be taken into account in the route planning?**
 
+Because this …
+
 **Options:**
 - A. - ensures that the driver is able to observe the prescribed rest times
 - B. - is intended to avoid impairments to the driving style
@@ -43787,6 +35153,8 @@ When transporting general cargo, you should consider all 3 answers. The order of
 
 **What must you note when driving in other European countries in winter?**
 
+European countries may have different regulations on the …
+
 **Options:**
 - A. - minimum tread depth of tyres
 - B. - obligation to fit your vehicle with winter tyres
@@ -43805,205 +35173,6 @@ When transporting general cargo, you should consider all 3 answers. The order of
 ### 2.7.01 Chapter Driving Operation Driving Physics Driving Technique
 
 
-#### Question 2.7.01-008
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, A80
-
-**Your motorcycle is fully loaded. How do you drive down a long mountain pass road?**
-
-**Options:**
-- A. Utilize the braking effect of the engine by changing to a lower gear
-- B. Do not drive too fast between bends in order to avoid overheating the brakes
-- C. Use the front wheel brake only
-
-**Correct Answer(s):**
-- A. Utilize the braking effect of the engine by changing to a lower gear
-- B. Do not drive too fast between bends in order to avoid overheating the brakes
-
-**Explanation:**
-When driving down over a long period of time, your brakes are at risk to overheat. To avoid this, try to use the braking effect of the engine on a low gear and limit the acceleration/deceleration in between turns.
-
----
-
-#### Question 2.7.01-009
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**When is there a danger of the motorcycle's front wheel lifting off the road?**
-
-**Options:**
-- A. On rapid acceleration in low gear
-- B. If the clutch is suddenly released on starting off
-- C. When the handbrake is pulled on hard
-
-**Correct Answer(s):**
-- A. On rapid acceleration in low gear
-- B. If the clutch is suddenly released on starting off
-
-**Explanation:**
-Fast and sudden accelerations could lead to the front wheel lifting off the road. This could happen when accelerating on low gear or releasing the clutch suddenly when starting to drive
-
----
-
-#### Question 2.7.01-014
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**You have changed the motorcycle. For the first time, you are driving a motorcycle with fairings. What is different?**
-
-**Options:**
-- A. As the wind pressure is reduced, there is a tendency to drive faster
-- B. Sensitivity to side wind increases
-- C. The danger of falling has decreased
-
-**Correct Answer(s):**
-- A. As the wind pressure is reduced, there is a tendency to drive faster
-- B. Sensitivity to side wind increases
-
-**Explanation:**
-Fairings do not decrease the danger of falling. However, it increases the sensitivity to the side wind but diminishes the front wind which creates a tendency to drive faster
-
----
-
-#### Question 2.7.01-018
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What must you particularly remember when carrying side-mounted cases or bags?**
-
-**Options:**
-- A. To avoid an uneven distribution of weight
-- B. Not to exceed the top speed recommended by the manufacturer of the motorcycle
-- C. With a full load, apply the rear brakes only
-
-**Correct Answer(s):**
-- A. To avoid an uneven distribution of weight
-- B. Not to exceed the top speed recommended by the manufacturer of the motorcycle
-
-**Explanation:**
-Adding luggage to your motorcycle will impact its behavior on the road. Make sure you do not exceed the maximum speed recommended by your manufacturer for driving with luggage and that you distribute weight evenly (on the right and left) to keep your motorcycle stable
-
----
-
-#### Question 2.7.01-019
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What happens if you engage too low a gear and quickly release the clutch when driving at high speed?**
-
-**Options:**
-- A. The rear wheel locks and can slip sideways
-- B. A fall is often unavoidable
-- C. The front wheel lifts off the ground
-
-**Correct Answer(s):**
-- A. The rear wheel locks and can slip sideways
-- B. A fall is often unavoidable
-
-**Explanation:**
-If you engage a gear that is too low and release the clutch, your motorcycle will brutally decelerate and could cause you to fall or slip sideways
-
----
-
-#### Question 2.7.01-020
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What must you check on your motorcycle before you set off?**
-
-**Options:**
-- A. The adjustment of the rear-view mirrors
-- B. Brake fluid level, lever travel
-- C. Setting of the camshaft
-
-**Correct Answer(s):**
-- A. The adjustment of the rear-view mirrors
-- B. Brake fluid level, lever travel
-
-**Explanation:**
-Before starting to drive, make sure that the rearview mirrors are correctly installed, adjusted and work properly (not broken, blind) and that the breaks work properly
-
----
-
-#### Question 2.7.01-022
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**When do you have to increase tyre pressure?**
-
-**Options:**
-- A. When you have a passenger
-- B. When driving on autobahns for longer periods of time at high speed
-- C. When driving with heavy luggage
-
-**Correct Answer(s):**
-- A. When you have a passenger
-- B. When driving on autobahns for longer periods of time at high speed
-- C. When driving with heavy luggage
-
-**Explanation:**
-Tire pressure need to be increased if driving with more weight (additional passenger, heavy luggage) or when driving for long distances especially at high speed
-
----
-
-#### Question 2.7.01-023
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What must you remember when taking a passenger?**
-
-**Options:**
-- A. Driving characteristics change on bends, particularly when entering and leaving the bend
-- B. Under the same conditions, overtaking requires a longer distance
-- C. Under the same conditions, the braking distance is reduced
-
-**Correct Answer(s):**
-- A. Driving characteristics change on bends, particularly when entering and leaving the bend
-- B. Under the same conditions, overtaking requires a longer distance
-
-**Explanation:**
-A passenger increases the weight on your motorcycle. This makes accelerating and thus overtaking longer. It increases the centrifugal force when turning and increases the braking distance.
-
----
-
-#### Question 2.7.01-024
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What must you do to be ready to brake?**
-
-**Options:**
-- A. Place your hand on the handbrake lever
-- B. Position your foot over the brake pedal
-- C. Change to a higher gear
-
-**Correct Answer(s):**
-- A. Place your hand on the handbrake lever
-- B. Position your foot over the brake pedal
-
-**Explanation:**
-By placing your hand on the handbrakes and foot over the brake pedal you improve your reaction time to break
-
----
-
 #### Question 2.7.01-025
 
 **Points:** 3 Points
@@ -44011,6 +35180,8 @@ By placing your hand on the handbrakes and foot over the brake pedal you improve
 **Licenses:** A, A1, A2, AM, A80
 
 **Why does the rear wheel of a motorcycle tend to lock when braking rather than the front wheel?**
+
+Because when braking …
 
 **Options:**
 - A. - the load on the rear wheel is reduced
@@ -44022,94 +35193,6 @@ By placing your hand on the handbrakes and foot over the brake pedal you improve
 
 **Explanation:**
 When breaking, more weight is applied on the front wheel and less on the back wheel which can lock the back wheel
-
----
-
-#### Question 2.7.01-026
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What is correct when driving round bends on downhill slopes?**
-
-**Options:**
-- A. Brake adequately before the bend so that no additional braking is needed on the bend
-- B. Start taking the bend so that you do not get into the area of oncoming traffic even when you are leaning far over
-- C. When you do not see any oncoming traffic, follow the ideal line and use the whole width of the roadway
-
-**Correct Answer(s):**
-- A. Brake adequately before the bend so that no additional braking is needed on the bend
-- B. Start taking the bend so that you do not get into the area of oncoming traffic even when you are leaning far over
-
-**Explanation:**
-When going downhill you need to break more than on bends on flat areas. You should therefore break enough before the bend, you should also keep your distance from the demarcation line from the oncoming traffic in case you need to tilt your motorcycle more
-
----
-
-#### Question 2.7.01-027
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**You are driving round a bend at a brisk pace which is tighter than you first thought. What do you do?**
-
-**Options:**
-- A. Throttle back, lean further over
-- B. Do not brake sharply
-- C. Make an immediate sharp steering movement
-
-**Correct Answer(s):**
-- A. Throttle back, lean further over
-- B. Do not brake sharply
-
-**Explanation:**
-In this situation, making a sharp steering movement will be dangerous and could lead to a fall. You should decelerate gradually and lean further to turn more. If you brake sharply while turning, a torque force would tilt you from leaning to one side to a more upward position which will increase the radius of your turn
-
----
-
-#### Question 2.7.01-028
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What must you particularly remember when raising motorcycles onto their stands (centre stands)?**
-
-**Options:**
-- A. - must be hard and even
-- B. - should not slope steeply downwards
-- C. - must not slope upwards
-
-**Correct Answer(s):**
-- A. - must be hard and even
-- B. - should not slope steeply downwards
-
-**Explanation:**
-To avoid the motorcycle to tip over or fall, you must ensure that the ground is firm, even and not too steep on a downward slope
-
----
-
-#### Question 2.7.01-029
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**Why is the rule of having to adapt your driving to your visibility particularly important in bends?**
-
-**Options:**
-- A. Because bends can be tighter than expected
-- B. Because dangerously soiled roadways may be recognized too late
-- C. Because otherwise you lose too much momentum
-
-**Correct Answer(s):**
-- A. Because bends can be tighter than expected
-- B. Because dangerously soiled roadways may be recognized too late
-
-**Explanation:**
-In a bend, there is limited visibility due to the curvature of the road. You should reduce your speed as unforeseen risk factors such as dirt on the road, obstacles or tighter bends could appear
 
 ---
 
@@ -44132,28 +35215,6 @@ In a bend, there is limited visibility due to the curvature of the road. You sho
 
 **Explanation:**
 The centrifugal force can be either reduced by driving at a slower speed or be counteracted by leaning over more. Accelerating will do the opposite and increase the centrifugal force
-
----
-
-#### Question 2.7.01-031
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What can happen if a motorcycle is accelerated rapidly?**
-
-**Options:**
-- A. If turning left, the motorcycle could leave the roadway and endanger pedestrians on the pavement
-- B. If turning right, the motorcycle can veer into the path of oncoming traffic
-- C. If driving straight ahead, driving stability is increased in any case
-
-**Correct Answer(s):**
-- A. If turning left, the motorcycle could leave the roadway and endanger pedestrians on the pavement
-- B. If turning right, the motorcycle can veer into the path of oncoming traffic
-
-**Explanation:**
-Accelerating while turning will increase the centrifugal force which will increase the radius of your turn. This could result in being directed in incoming traffic or on the pavement. In a straight line accelerating rapidly decrease stability
 
 ---
 
@@ -44289,49 +35350,6 @@ When breaking, more weight is applied on the front wheel and less on the back wh
 
 ---
 
-#### Question 2.7.01-038
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, Mofa, A80
-
-**Is there a difference in the braking action?**
-
-**Options:**
-- A. Yes, as a rule the front wheel brake has greater braking action
-- B. Yes, as a rule the rear wheel brake has greater braking action
-- C. No, as a rule, both brakes have the same braking action
-
-**Correct Answer(s):**
-- A. Yes, as a rule the front wheel brake has greater braking action
-
-**Explanation:**
-When breaking, more weight is applied on the front wheel and less on the back wheel thus the front brake provides more braking power
-
----
-
-#### Question 2.7.01-039
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, Mofa, A80
-
-**You come unexpectedly upon a stretch of road with loose chippings. What do you do?**
-
-**Options:**
-- A. Reduce speed cautiously
-- B. Avoid braking hard and leaning over
-- C. Apply the front brake only
-
-**Correct Answer(s):**
-- A. Reduce speed cautiously
-- B. Avoid braking hard and leaning over
-
-**Explanation:**
-Coming soon...
-
----
-
 #### Question 2.7.01-040
 
 **Points:** 3 Points
@@ -44399,48 +35417,6 @@ The heavier the vehicle, the longer will be the braking distance. Downward slope
 
 ---
 
-#### Question 2.7.01-043
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**What particular characteristics of disc brakes must you remember when driving on a wet road surface?**
-
-**Options:**
-- A. As a rule, the effect of disc brakes starts later than on a dry road surface
-- B. As a rule, the effect of disc brakes starts earlier than on a dry road surface
-
-**Correct Answer(s):**
-- A. As a rule, the effect of disc brakes starts later than on a dry road surface
-
-**Explanation:**
-As a car driver you have to take into account that when the street is wet the effect of the disc brakes usually takes effect much later than on a dry road.
-
----
-
-#### Question 2.7.01-044
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**What increases the danger of "flying out" of a bend when driving at high speed?**
-
-**Options:**
-- A. Braking
-- B. Accelerating
-- C. Disengaging the clutch
-
-**Correct Answer(s):**
-- A. Braking
-- B. Accelerating
-
-**Explanation:**
-Decelerating or accelerating your car will result in less steering effort. As a result, there is an increased danger of "flying out" of the curve at high speed. Uncouple to get more steering power.
-
----
-
 #### Question 2.7.01-045
 
 **Points:** 3 Points
@@ -44470,6 +35446,8 @@ When checking tire pressure, you must also take into account the temperature and
 **Licenses:** A, A1, A2, B, T, A80
 
 **You drive round a bend once at 30 km/h and again at 60 km/h. How does the centrifugal force change?**
+
+Centrifugal force at 60 km/h …
 
 **Options:**
 - A. - is four times as high
@@ -44549,28 +35527,6 @@ In order to keep a motorcycle with a sidecar stable, the weight should be equaly
 
 ---
 
-#### Question 2.7.01-050
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What can you do if the sidecar lifts off the ground on a right-hand bend when you are driving a motorcycle and sidecar (sidecar on the right)?**
-
-**Options:**
-- A. Release throttle, brake, shift your body weight to the right
-- B. Reduce steering lock angle, trace a wider arc within the lane you are travelling
-- C. Increase steering lock angle, accelerate
-
-**Correct Answer(s):**
-- A. Release throttle, brake, shift your body weight to the right
-- B. Reduce steering lock angle, trace a wider arc within the lane you are travelling
-
-**Explanation:**
-When turning right, a torque force will push the sidecar up. To reduce this torque you can slow down, shift your body weight to the right and make a wider turn.
-
----
-
 #### Question 2.7.01-051
 
 **Points:** 3 Points
@@ -44588,28 +35544,6 @@ When turning right, a torque force will push the sidecar up. To reduce this torq
 
 **Explanation:**
 When turning right, a torque force will push the sidecar up. At high speed the sidecar could be lifted-up, loose contact with the ground and tip over.
-
----
-
-#### Question 2.7.01-052
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**So far, you have only driven solo motorcycles. You now change over to a combination (sidecar on the right, unbraked). How does driving differ?**
-
-**Options:**
-- A. When accelerating, the combination pulls to the right
-- B. When driving on bends, you must steer instead of leaning over
-- C. When braking, the combination pulls to the right
-
-**Correct Answer(s):**
-- A. When accelerating, the combination pulls to the right
-- B. When driving on bends, you must steer instead of leaning over
-
-**Explanation:**
-As the sidecar is attached to your right, you cannot lean right and need to steer instead. When accelerating the sidecar tends to be pulled to the right. When breaking the sidecar will be pulled to the left
 
 ---
 
@@ -44643,6 +35577,8 @@ As the sidecar is attached to your right, you cannot lean right and need to stee
 
 **What should you know about using the emergency operation of bus doors?**
 
+The emergency operation …
+
 **Options:**
 - A. - should enable anyone on the bus to open the doors following accidents and breakdowns
 - B. - if misused, can lead to the doors being opened when the bus is moving
@@ -44657,29 +35593,6 @@ Coming soon...
 
 ---
 
-#### Question 2.7.01-055
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What can happen if you accelerate very rapidly when moving off on your motorbike?**
-
-**Options:**
-- A. The passenger can fall off
-- B. The front lift can lift up from the road surface
-- C. I can lose control over the motorbike
-
-**Correct Answer(s):**
-- A. The passenger can fall off
-- B. The front lift can lift up from the road surface
-- C. I can lose control over the motorbike
-
-**Explanation:**
-Fast and sudden accelerations could lead to the front wheel lifting off the road, passenger falling and losing control overt the motorcycle as there is less or no steering due to less or no contact between the front wheel and the road
-
----
-
 #### Question 2.7.01-056
 
 **Points:** 4 Points
@@ -44687,6 +35600,8 @@ Fast and sudden accelerations could lead to the front wheel lifting off the road
 **Licenses:** D, D1, D1E, DE
 
 **You are driving a local transport bus and want to drive away from a bus stop. What must you look out for?**
+
+I must ensure that …
 
 **Options:**
 - A. - all doors are properly closed
@@ -44733,6 +35648,8 @@ Decrease your speed before the turn. Take the weather conditions into account. K
 
 **What do you have to pay attention to, when jacking up a motorbike on its centre stand?**
 
+The motorbike …
+
 **Options:**
 - A. - can tip over even when just slightly tilted
 - B. - can be difficult to jack up when on a steep gradient
@@ -44744,92 +35661,6 @@ Decrease your speed before the turn. Take the weather conditions into account. K
 
 **Explanation:**
 Setting a motorcycle on its centre stand requires more effort and can be difficult when on a steep slope. It is also sensitive to tipping over when tilted on the side
-
----
-
-#### Question 2.7.01-061
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What should you do if your motorbike starts to wobble?**
-
-**Options:**
-- A. - throttle back, disengage the clutch and brake carefully
-- B. - change down gears and accelerate as quickly as possible
-- C. - compensate wobbling by quickly counter-steering
-
-**Correct Answer(s):**
-- A. - throttle back, disengage the clutch and brake carefully
-
-**Explanation:**
-If your motorcycle starts to wobble, decelerate, disengage the clutch and brake. Do not accelerate as it might increase the wobble and lead to an accident. Also do not try to compensate it as it is dangerous and could also lead to an accident
-
----
-
-#### Question 2.7.01-062
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**You are driving a motorbike equipped with an anti-lock braking system (ABS). How do you perform an emergency braking manoeuvre?**
-
-**Options:**
-- A. Effect the best-possible deceleration using hand and foot brake
-- B. Do not press the foot brake lever, because the ABS only functions at the front
-- C. Operate the hand and foot brake lever intermittently ("intermittent braking")
-
-**Correct Answer(s):**
-- A. Effect the best-possible deceleration using hand and foot brake
-
-**Explanation:**
-Breaking both foot and hand brake will result in the shortest stopping distance. ABS improves the stopping distance by un-blocking the wheels during strong brakes
-
----
-
-#### Question 2.7.01-063
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, B, C, C1, D, D1, C1E, D1E, DE, A80
-
-**How can driver assistance systems be helpful?**
-
-**Options:**
-- A. In increasing road safety
-- B. In assisting the driver
-- C. To compensate for unfitness to drive
-
-**Correct Answer(s):**
-- A. In increasing road safety
-- B. In assisting the driver
-
-**Explanation:**
-Driver assistance systems assist the car driver and increase traffic safety when the navigation device is programmed before driving. However, driver assistance systems can not compensate for an unfitness to drive.
-
----
-
-#### Question 2.7.01-064
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, A80
-
-**What must you be aware of, if you have to brake sharply while in a bend?**
-
-**Options:**
-- A. My motorcycle will become upright
-- B. I have to steer more strongly in order to maintain my cornering line
-- C. My cornering line decreases
-
-**Correct Answer(s):**
-- A. My motorcycle will become upright
-- B. I have to steer more strongly in order to maintain my cornering line
-
-**Explanation:**
-If you have to brake sharply in a curve, make sure that your motorcycle straightens up (inertia force). You have to turn harder to maintain the curve line.
 
 ---
 
@@ -44930,6 +35761,8 @@ Make sure that the weight is evenly distributed to stabilise the driving behavio
 **Licenses:** A, A1, A2, A80
 
 **Your motorbike is equipped with a traction control system (TCS). What is the system designed to do?**
+
+The traction control system (TCS) …
 
 **Options:**
 - A. - prevents the rear wheel spinning when moving off
@@ -45045,6 +35878,8 @@ Use the front and rear brakes evenly and try to use the braking effect of the mo
 
 **When is there a risk that the front wheel of the motorbike will lose contact with the carriageway?**
 
+If I …
+
 **Options:**
 - A. - accelerate in a low gear
 - B. - accelerate while carrying a pillion passenger
@@ -45090,6 +35925,8 @@ The sudden, rapid increase in engine speed when engaging the clutch creates a br
 
 **How should you respond if your motorbike begins to wobble?**
 
+I should …
+
 **Options:**
 - A. - immediately release the accelerator and slow down
 - B. - avoid high speeds as I continue my journey
@@ -45112,6 +35949,8 @@ By reducing the speed immediately, you can reduce swaying and increase driving s
 
 **What is the purpose of an emergency stop switch on a motorbike?**
 
+The emergency stop switch …
+
 **Options:**
 - A. - turns off the engine
 - B. - turns off the lights
@@ -45133,6 +35972,8 @@ The emergency stop switch switches off the engine. You can use it to switch off 
 
 **What applies to the effectiveness of the front and rear wheel brakes, especially at higher speeds?**
 
+The effect …
+
 **Options:**
 - A. - of the front brake is larger
 - B. - of the rear wheel brake is larger
@@ -45153,6 +35994,8 @@ When braking, the weight shifts forward, which puts greater strain on the front 
 **Licenses:** A, A1, A2, A80
 
 **What can cause a motorcycle to oscillate at high speed?**
+
+Driving …
 
 **Options:**
 - A. - with unbalanced wheels
@@ -45189,28 +36032,6 @@ If you have a heavy load on the rear of your motorcycle, there will be less weig
 
 **Explanation:**
 If you drive with a caravan, not only does it increase the risk of skidding, the overtaking and braking distances will be longer as well. This is due to the additional load to be pulled and the pulling motion of the trailer.
-
----
-
-#### Question 2.7.01-103
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**What changes in a car when towing a two-axle trailer?**
-
-**Options:**
-- A. More space is needed when turning and driving round bends
-- B. Acceleration capacity is reduced
-- C. Driving stability increases
-
-**Correct Answer(s):**
-- A. More space is needed when turning and driving round bends
-- B. Acceleration capacity is reduced
-
-**Explanation:**
-The combination of car and trailer requires more space when driving on bends and when turning. Likewise, the mass changes the accelerating ability. It is decreasing significantly.
 
 ---
 
@@ -45388,49 +36209,6 @@ Emergency wheels have a different design than conventional wheels and are only a
 
 ---
 
-#### Question 2.7.01-113
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**When driving, you notice that the car constantly pulls to the left. What could be the cause of this?**
-
-**Options:**
-- A. Too little air in the front left tyre
-- B. Incorrect wheel adjustment at the front axle (track, wheel camber)
-- C. The left rear tyre is extensively worn
-
-**Correct Answer(s):**
-- A. Too little air in the front left tyre
-- B. Incorrect wheel adjustment at the front axle (track, wheel camber)
-
-**Explanation:**
-If your vehicle pulls to the left so that countersteering is required, too little air pressure in the left tire could be the cause or a different wheel setting. A badly worn tire usually does not have this effect.
-
----
-
-#### Question 2.7.01-114
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What does a front-wheel drive car tend to do if you accelerate too much on a bend?**
-
-**Options:**
-- A. The front end tends to turn out to the side
-- B. The vehicle tends to oversteer
-- C. The rear end tends to turn out to the side
-
-**Correct Answer(s):**
-- A. The front end tends to turn out to the side
-
-**Explanation:**
-As a car driver, you must always expect your vehicle with front-wheel drive to swing off in front if you over-accelerate on a turn. Your vehicle will more likely under than oversteer.
-
----
-
 #### Question 2.7.01-115
 
 **Points:** 3 Points
@@ -45527,6 +36305,8 @@ The breakaway cable must be hung on the coupling device of the towing vehicle. W
 
 **What must you bear in mind when loading a single-axle trailer?**
 
+The permissible …
+
 **Options:**
 - A. - axle load
 - B. - load on the coupling
@@ -45594,6 +36374,8 @@ If you leave a trailer standing somewhere for a long time, the weather can cause
 
 **What must you remember when loading a trailer?**
 
+The load …
+
 **Options:**
 - A. - must be securely packed
 - B. - must not project more than 1 m beyond the rear reflectors, unless specially marked
@@ -45605,28 +36387,6 @@ If you leave a trailer standing somewhere for a long time, the weather can cause
 
 **Explanation:**
 Always pay attention to the proper securing of your cargo. In order not to endanger yourself and other road users, you must always have a clear view and full control over your vehicle. The cargo must be marked at the rear and may not protrude more than 50 cm at the front.
-
----
-
-#### Question 2.7.01-126
-
-**Points:** 3 Points
-
-**Licenses:** B, T
-
-**Why should you not press the clutch and switch off the engine at the same time when driving down a long slope?**
-
-**Options:**
-- A. The steering of vehicles with servo-assisted steering immediately becomes unusually heavy
-- B. Full braking power cannot be reached in vehicles with brake booster system despite great force being applied to the pedal
-- C. The battery will be overcharged
-
-**Correct Answer(s):**
-- A. The steering of vehicles with servo-assisted steering immediately becomes unusually heavy
-- B. Full braking power cannot be reached in vehicles with brake booster system despite great force being applied to the pedal
-
-**Explanation:**
-When the engine is off, the engine brake (brake booster) cannot work. Even power steering is not turned on then. To respond quickly and effectively to dangerous situations, you may need both.
 
 ---
 
@@ -45660,6 +36420,8 @@ If you step down the clutch, the engine brake will not work and you will have to
 
 **What is correct when coupling a full trailer?**
 
+A suitable person …
+
 **Options:**
 - A. - should be positioned in the driver's line of vision and guide him
 - B. - warns of obstacles and road users not visible to the driver
@@ -45681,6 +36443,8 @@ You should make sure that a suitable person in the viewing area is about you and
 **Licenses:** A, A1, A2, A80
 
 **You are driving in a pair with a load. What should be noted when performing an emergency stop?**
+
+That I …
 
 **Options:**
 - A. - have to apply more braking force
@@ -45725,6 +36489,8 @@ On wet roads, the antilocking system prevents the wheels from locking and shorte
 
 **What is the effect of the cornering characteristics of a combination vehicle (car towing a caravan) when taking a turn?**
 
+The caravan …
+
 **Options:**
 - A. - can jut out
 - B. - can cut the corner
@@ -45736,28 +36502,6 @@ On wet roads, the antilocking system prevents the wheels from locking and shorte
 
 **Explanation:**
 Despite careful driving, it is possible that the trailer cuts the curve or even swings out. The car driver must therefore proceed with caution in order to exclude hazards to others.
-
----
-
-#### Question 2.7.01-132
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**You experience pendular movements on your motorbike. What could be the cause of these?**
-
-**Options:**
-- A. The load
-- B. A wheel imbalance
-- C. Driving at low revs
-
-**Correct Answer(s):**
-- A. The load
-- B. A wheel imbalance
-
-**Explanation:**
-If your entire motorcycle swings to the front and back, this could be caused by heavy load or imbalance in the wheel
 
 ---
 
@@ -45859,6 +36603,8 @@ When charging pure electric vehicles, you must be aware that they cannot be rech
 
 **How is a purely electric vehicle different from a vehicle with a combustion engine?**
 
+Purely electric vehicles …
+
 **Options:**
 - A. - have a lower engine noise
 - B. - do not have any direct exhaust emissions
@@ -45903,6 +36649,8 @@ With a pure electric vehicle, you are almost noiseless on the road and you can a
 
 **You are driving a motor vehicle fitted with anti-lock braking system (ABS). How do you achieve the shortest possible braking distance?**
 
+I apply the brakes …
+
 **Options:**
 - A. - suddenly and with maximum force
 - B. - carefully and then increasingly harder
@@ -45916,28 +36664,6 @@ If you drive a car with an automatic anti-lock braking system, you achieve the s
 
 ---
 
-#### Question 2.7.01-140
-
-**Points:** 3 Points
-
-**Licenses:** B, C, C1, D, D1, C1E, D1E, DE
-
-**A lane assist system with corrective steer control can help you when driving. What should you be aware of?**
-
-**Options:**
-- A. - keep the vehicle in lane if the road markings are clear
-- B. - not function if the road markings are poor
-- C. - compensate for a lack of fitness to drive (e.g. tiredness)
-
-**Correct Answer(s):**
-- A. - keep the vehicle in lane if the road markings are clear
-- B. - not function if the road markings are poor
-
-**Explanation:**
-A prerequisite for a perfect function of the lane departure warning system are good road markings. Keep in mind that technical driving assistants cannot compensate for inability to drive. As a car driver, you must be able to intervene into the driving experience at all times.
-
----
-
 #### Question 2.7.01-141
 
 **Points:** 4 Points
@@ -45945,6 +36671,8 @@ A prerequisite for a perfect function of the lane departure warning system are g
 **Licenses:** B
 
 **You are driving at high speed into a bend. What could happen if you had to brake suddenly?**
+
+My vehicle …
 
 **Options:**
 - A. - could lose its grip on the road
@@ -46010,6 +36738,8 @@ If you drift out of your lane, the lane departure warning system detects this by
 **Licenses:** B, C, D1
 
 **In what situation can the lane keep assist system with steering override help you?**
+
+When driving …
 
 **Options:**
 - A. - on motorways
@@ -46095,29 +36825,6 @@ Weather conditions can affect the sensors of the lane departure warning system. 
 
 ---
 
-#### Question 2.7.01-148
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What driver assistance system offers a high degree of road safety potential?**
-
-**Options:**
-- A. The brake assist
-- B. The autonomous emergency brake
-- C. The cruise control system
-
-**Correct Answer(s):**
-- A. The brake assist
-- B. The autonomous emergency brake
-
-**Explanation:**
-The Autonomous Emergency Brake Assist constantly detects the traffic in front of the vehicle. If a hazard is imminent, the Emergency Brake Assist can carry out an emergency braking manoeuvre. 
-Braking too late or too timidly are often causes of traffic accidents. Brake assistants usually react faster than humans and thus offer more safety.
-
----
-
 #### Question 2.7.01-149
 
 **Points:** 3 Points
@@ -46125,6 +36832,8 @@ Braking too late or too timidly are often causes of traffic accidents. Brake ass
 **Licenses:** B, C, C1, D, D1
 
 **How can driver assistance systems help you?**
+
+Driver assistance systems can …
 
 **Options:**
 - A. - warn me of danger
@@ -46172,6 +36881,8 @@ If you give a front-wheel drive car too much gas in a bend, it can swerve over t
 
 **Under what conditions can an active lane change assist system perform a lane change?**
 
+If the system …
+
 **Options:**
 - A. - has detected an adequately marked carriageway with multiple lanes
 - B. - has not detected any vehicles in the relevant safety zone
@@ -46193,6 +36904,8 @@ The Active Lane Change Assistant only performs a lane change when it cannot dete
 **Licenses:** B, C, C1, D1
 
 **Your motor vehicle is equipped with an active lane keep assist system. What information can be indicated by the status display of this system?**
+
+The assist system …
 
 **Options:**
 - A. - is activated
@@ -46216,6 +36929,8 @@ The system must be able to display when it is switched on, switched off or has a
 **Licenses:** B, C, C1, D, D1
 
 **Your motor vehicle is equipped with a lane keep assist system. In what situation can this system help you?**
+
+The system will warn me when …
 
 **Options:**
 - A. - I depart from my lane unintentionally
@@ -46327,6 +37042,8 @@ Countersteering and activating the indicator overrides the intervention of Lane 
 
 **In which situation is it purposeful to use an active lane change assist system?**
 
+When overtaking on …
+
 **Options:**
 - A. - motorways
 - B. - motorway-like roads
@@ -46393,6 +37110,8 @@ The active parking assistant and the adaptive cruise control system do not count
 
 **You want to transport furniture in the van shown here (up to 3.5 t). Compared to driving a car, what do you have to be aware of?**
 
+The van …
+
 ![Question Image](images/2_7_01-161.png)
 
 **Options:**
@@ -46417,6 +37136,8 @@ A van is much higher, longer and wider than a normal car. Therefore, you should 
 **Licenses:** B
 
 **How does the active park assist help you when parking?**
+
+The active park assist …
 
 **Options:**
 - A. - detects sufficiently large parking spaces
@@ -46462,6 +37183,8 @@ A turning assistant can work incorrectly due to various circumstances. So it is 
 
 **What must you note when using the active park assist?**
 
+The active park assist …
+
 **Options:**
 - A. - must be overridden if hazards exist
 - B. - means I no longer have to pay attention to other road traffic
@@ -46482,6 +37205,8 @@ After activating the active park assistant, the system supports you in finding a
 **Licenses:** B
 
 **You are driving an electric vehicle. When can recuperation inhibit the braking action?**
+
+When driving …
 
 **Options:**
 - A. - with a fully charged battery
@@ -46504,6 +37229,8 @@ By recuperation, the engine of the electric vehicle works like a generator when 
 **Licenses:** B, C, C1, D, D1
 
 **Your vehicle is equipped with a hill-start assist. What benefit does this assist system provide?**
+
+When starting on a hill, the assist system can …
 
 **Options:**
 - A. - prevent my vehicle from rolling backwards unintentionally
@@ -46680,6 +37407,8 @@ Coming soon...
 
 **On which journeys are you not allowed to transport persons who are standing up?**
 
+When driving …
+
 **Options:**
 - A. - in non-regular traffic
 - B. - in tourist traffic to holiday destinations
@@ -46790,6 +37519,8 @@ Coming soon...
 
 **When must you intervene as bus driver?**
 
+When passengers …
+
 **Options:**
 - A. - improperly use safety devices (e.g. emergency door openers)
 - B. - throw objects out of the bus
@@ -46812,6 +37543,8 @@ Coming soon...
 **Licenses:** D, D1, D1E, DE
 
 **When must you intervene as bus driver?**
+
+When passengers …
 
 **Options:**
 - A. - annoy others by making noise
@@ -46923,6 +37656,8 @@ Coming soon...
 
 **What must you reckon with at a bus stop when driving a school bus?**
 
+Children …
+
 **Options:**
 - A. - may try to board the bus while the doors are closing
 - B. - may still push into a fully loaded bus
@@ -46987,6 +37722,8 @@ Coming soon...
 
 **When must you intervene as driver of a school bus while you are driving?**
 
+When children …
+
 **Options:**
 - A. - enter the marked off area
 - B. - are standing on the seats
@@ -47008,6 +37745,8 @@ Coming soon...
 **Licenses:** D, D1, D1E, DE
 
 **What must you remember as driver of a regular bus or school bus when approaching bus stops?**
+
+You must …
 
 **Options:**
 - A. - switch on the hazard warning lights when approaching certain bus stops
@@ -47334,6 +38073,8 @@ A turn assistant checks the area to the right of the truck for bikers and walker
 
 **Your motor vehicle is equipped with a turn assist system. What function does this perform during a turning manoeuvre?**
 
+The turn assist system …
+
 **Options:**
 - A. - warns the driver of weaker road users on the passenger side
 - B. - warns the driver of obstructions on the passenger side
@@ -47434,72 +38175,6 @@ You should try to increase the engine braking effect of your truck for a downgra
 
 ---
 
-#### Question 2.7.01-307
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What should be noted with a motorbike with a conventional anti-lock braking system (ABS) when braking in a bend?**
-
-**Options:**
-- A. You should nevertheless perform controlled braking when in a declined position
-- B. The self-righting torque is dependent on the braking force
-- C. The transmissible braking forces increase in the declined position
-
-**Correct Answer(s):**
-- A. You should nevertheless perform controlled braking when in a declined position
-- B. The self-righting torque is dependent on the braking force
-
-**Explanation:**
-Even if your motorcycle has ABS, you should still use controlled braking as ABS is mostly made for strong braking in straight lines. In a bend, the stronger you break, the more torque you will feel which will tend to put your motorcycle from a tilted to a straight position.
-
----
-
-#### Question 2.7.01-308
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What can help the wobbling of a motorbike?**
-
-**Options:**
-- A. Driving at a higher speed
-- B. One-sided weight loading
-- C. Driving at a slower speed
-
-**Correct Answer(s):**
-- A. Driving at a higher speed
-- B. One-sided weight loading
-
-**Explanation:**
-Wobbling increases at higher speed and if the weight is not well distributed such as more weight on the right or left side
-
----
-
-#### Question 2.7.01-309
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What can cause a motorbike to start wobbling?**
-
-**Options:**
-- A. Wrongly fitted fairings
-- B. Unbalanced loading of side panniers
-- C. Poor fuel quality
-
-**Correct Answer(s):**
-- A. Wrongly fitted fairings
-- B. Unbalanced loading of side panniers
-
-**Explanation:**
-Wobbling can be due to unbalanced weights (more weight to the right or left side) or wrongly fitted fairings that cause more drag to one or the other side
-
----
-
 #### Question 2.7.01-310
 
 **Points:** 3 Points
@@ -47507,6 +38182,8 @@ Wobbling can be due to unbalanced weights (more weight to the right or left side
 **Licenses:** CE, L, T
 
 **What is the effect of the cornering characteristics of a combination vehicle (motor vehicle towing a trailer) when taking a turn?**
+
+The trailer …
 
 **Options:**
 - A. - can jut out
@@ -47524,67 +38201,6 @@ The cornering characteristics of a vehicle combination can swing when turning an
 
 ### 2.7.02 Chapter Fault Detection Localisation Of Faults
 
-
-#### Question 2.7.02-001
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, A80
-
-**You notice there is play on the handlebar bearing. What must you do?**
-
-**Options:**
-- A. Have the play eliminated
-- B. Leave the play because it is easier to move the handlebar
-
-**Correct Answer(s):**
-- A. Have the play eliminated
-
-**Explanation:**
-Having a loose handlebar with some play is dangerous and make your motorcycle more difficult to control, make sure to not have any play to guarantee your safety
-
----
-
-#### Question 2.7.02-002
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, A80
-
-**When you move the handlebar, you notice that the handlebar bearing is catching in one place. What must you do?**
-
-**Options:**
-- A. Have the catching eliminated
-- B. Increase the play of the handlebar bearing to improve track-holding
-
-**Correct Answer(s):**
-- A. Have the catching eliminated
-
-**Explanation:**
-Having catching in your handelbar bearing makes your motorcycle more difficult to control, make sure to not have any to garantee your safety
-
----
-
-#### Question 2.7.02-003
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What can play in the handlebar bearing cause?**
-
-**Options:**
-- A. It can have a negative influence on road behaviour
-- B. Road behaviour is improved
-- C. Track-holding is improved
-
-**Correct Answer(s):**
-- A. It can have a negative influence on road behaviour
-
-**Explanation:**
-Having a loose handlebar with some play is dangerous and make your motorcycle more difficult to control, make sure to not have any play to garantee your safety
-
----
 
 #### Question 2.7.02-004
 
@@ -47605,50 +38221,6 @@ Having a loose handlebar with some play is dangerous and make your motorcycle mo
 
 **Explanation:**
 A defective steering shock absorber can cause the steering wheel to vibrate/shimmy and decrease the stability and roadworthiness of your motorcycle
-
----
-
-#### Question 2.7.02-005
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, A80
-
-**What can decisively impair road behaviour?**
-
-**Options:**
-- A. Deflected handlebar bearing
-- B. Defective steering shock absorber
-- C. Play in the handlebar bearing
-
-**Correct Answer(s):**
-- A. Deflected handlebar bearing
-- B. Defective steering shock absorber
-- C. Play in the handlebar bearing
-
-**Explanation:**
-All three will worsen the steering of your motorcycle making it more difficult to control and drive safely
-
----
-
-#### Question 2.7.02-006
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, A80
-
-**You notice your motorcycle has poor track-holding. What can be the cause?**
-
-**Options:**
-- A. Too much play in the wheel bearings
-- B. Deflected backfork
-
-**Correct Answer(s):**
-- A. Too much play in the wheel bearings
-- B. Deflected backfork
-
-**Explanation:**
-Both play in the wheel bearings and deflected back fork can cause your motorcycle to not keep its course and make handling more difficult and less safe
 
 ---
 
@@ -47674,156 +38246,6 @@ A bent fork or frame can make your motorcycle not aligned which will result in d
 
 ---
 
-#### Question 2.7.02-008
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, A80
-
-**When you throttle down without disengaging the clutch, your motorcycle no longer keeps to the track. What can be the cause of this?**
-
-**Options:**
-- A. Too much play of the fork bearing
-- B. Too much play of the rear-wheel bearing
-- C. Idle speed too high
-
-**Correct Answer(s):**
-- A. Too much play of the fork bearing
-- B. Too much play of the rear-wheel bearing
-
-**Explanation:**
-Both play in the rear wheel bearing and fork bearing can cause your motorcycle to not keep its course and make handling more difficult and less safe
-
----
-
-#### Question 2.7.02-010
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, A80
-
-**You notice that the lever travel of the hydraulic front wheel brake on your motorcycle has become considerably longer. What must you do?**
-
-**Options:**
-- A. Have the front wheel brake repaired
-- B. Only use the rear wheel brake until the next service
-- C. Fill up the brake fluid immediately
-
-**Correct Answer(s):**
-- A. Have the front wheel brake repaired
-
-**Explanation:**
-It is a sign of a defective front wheel brake which needs to be repaired or replaced
-
----
-
-#### Question 2.7.02-012
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, A80
-
-**The mirror holder on your motorcycle is loose. What do you do?**
-
-**Options:**
-- A. Fix the mirror holder
-- B. Remove the mirror
-
-**Correct Answer(s):**
-- A. Fix the mirror holder
-
-**Explanation:**
-You should never remove your mirror and need to fix them as they are required at all time to see the traffic behind you
-
----
-
-#### Question 2.7.02-015
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**What can you check on your tyre?**
-
-**Options:**
-- A. Uniform wear of the profile
-- B. Profile
-- C. The age of the tyre
-
-**Correct Answer(s):**
-- A. Uniform wear of the profile
-- B. Profile
-- C. The age of the tyre
-
-**Explanation:**
-The driver can check on the tire whether the prescribed tread depth is present and whether the tread has a consistent wear. In addition, the age of the tire can be read off the so-called DOT number.
-
----
-
-#### Question 2.7.02-016
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**When do you need to renew the brake pads?**
-
-**Options:**
-- A. If they have become oiled
-- B. If they have reached the wear limit
-- C. If they have got wet
-
-**Correct Answer(s):**
-- A. If they have become oiled
-- B. If they have reached the wear limit
-
-**Explanation:**
-The car driver must replace the brake pads on the vehicle if they are heavily contaminated by oil. Replacement is also necessary and mandatory when reaching the wear limit.
-
----
-
-#### Question 2.7.02-017
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**Just after driving off, you test the brakes. Why?**
-
-**Options:**
-- A. To check the effectiveness of the brakes
-- B. To bleed the brake system quickly
-
-**Correct Answer(s):**
-- A. To check the effectiveness of the brakes
-
-**Explanation:**
-Immediately after the start of the journey you should check the effectiveness of the service brake with a brake test for your own safety. Unlike bleeding the brake system, you can do this yourself by pressing the brake comfortably.
-
----
-
-#### Question 2.7.02-019
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**Why does the brake fluid have to be exchanged according to the instructions of the vehicle manufacturer?**
-
-**Options:**
-- A. To ensure the brake system continues to function even under higher stress
-- B. To ensure the percentage of water in the brake fluid does not reach a level which is unacceptable
-- C. To ensure the brake system does not leak
-
-**Correct Answer(s):**
-- A. To ensure the brake system continues to function even under higher stress
-- B. To ensure the percentage of water in the brake fluid does not reach a level which is unacceptable
-
-**Explanation:**
-The brake fluid also draws water from the air, so the proportion of water in the brake fluid increases over time. Too much water will cause bubbles in the brake fluid. If air bubbles get into the brake line, the braking action can completely fail.
-
----
-
 #### Question 2.7.02-020
 
 **Points:** 3 Points
@@ -47843,135 +38265,6 @@ The brake fluid also draws water from the air, so the proportion of water in the
 
 **Explanation:**
 A brake test is always essential if a vehicle has not been moved for a long period of time or if you are taking over a vehicle from someone else. If an oil change has been made on a vehicle, this has no effect on the brake system.
-
----
-
-#### Question 2.7.02-021
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**What do you have to check the tyres on your vehicle at regular intervals for?**
-
-**Options:**
-- A. For correct air pressure
-- B. For sufficient profile
-- C. For external damage
-
-**Correct Answer(s):**
-- A. For correct air pressure
-- B. For sufficient profile
-- C. For external damage
-
-**Explanation:**
-At regular intervals you should check the air pressure and tread depth of your vehicle tires. In addition, you should regularly check the tires on your vehicle for external damage.
-
----
-
-#### Question 2.7.02-022
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**If tyre pressure is too high or too low, what can this cause?**
-
-**Options:**
-- A. Road behaviour can deteriorate
-- B. Tyre wear can increase
-- C. Reaction distance can be longer
-
-**Correct Answer(s):**
-- A. Road behaviour can deteriorate
-- B. Tyre wear can increase
-
-**Explanation:**
-If the internal tire pressure is too high or too low, the driving behavior will deteriorate. In addition, the tire wear increases. If the tire pressure is too low, the tire heats up by flexing, while the "soft" tire is excessively compressed and relieved at the footprint. The consequences are an increased fuel consumption and a high rolling resistance, in addition, the driving stability decreases. If the tire pressure is too high, the tire may burst. It is important to check the tire pressure regularly and to take the information recommended by the manufacturer into account. The tire pressure has no influence on the thinking distance.
-
----
-
-#### Question 2.7.02-023
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**You hit a tyre against a hard obstacle with force. What must you do?**
-
-**Options:**
-- A. Have the tyres and rim checked immediately
-- B. Retighten the wheel bolts
-
-**Correct Answer(s):**
-- A. Have the tyres and rim checked immediately
-
-**Explanation:**
-Tire and wheel rim must be thoroughly checked before proceeding. Damage to the tire flanks is particularly critical. A deformed wheel rim can cause the tire to slip off the rim. A torn alloy wheel can also have dire consequences. The wheel bolts are not subjected to extraordinary strain, so they do not need to be tightened.
-
----
-
-#### Question 2.7.02-024
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**What happens when you drive with a tyre pressure which is far too low?**
-
-**Options:**
-- A. Tyres heat up excessively
-- B. Driving stability decreases
-- C. Tyre wear decreases
-
-**Correct Answer(s):**
-- A. Tyres heat up excessively
-- B. Driving stability decreases
-
-**Explanation:**
-If you drive with significantly too low tire pressure, the tire may overheat. The low air pressure decreases the driving stability, the vehicle "floats" on the road. A reduction in tire footprint due to concavity in the tread center increases tire wear. Too little tire pressure also increases fuel consumption.
-
----
-
-#### Question 2.7.02-025
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**What can be the cause of a rear light not to work?**
-
-**Options:**
-- A. Bulb is defective
-- B. Fuse has blown
-- C. Starter is defective
-
-**Correct Answer(s):**
-- A. Bulb is defective
-- B. Fuse has blown
-
-**Explanation:**
-If the taillight fails, you should first check the bulb. Even a defective fuse can cause a failure. The starter, however, does not matter because it is not related to the lighting system.
-
----
-
-#### Question 2.7.02-026
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**The control light of your indicator is blinking considerably faster than usual. What can be the cause of this?**
-
-**Options:**
-- A. A bulb is defective
-- B. The direction indicator switch is defective
-
-**Correct Answer(s):**
-- A. A bulb is defective
-
-**Explanation:**
-The flashing interval of the control lamp is shortened significantly if a bulb of the turn signal is defective. A fault with the flashing light switch cannot be the cause of the faster flashing.
 
 ---
 
@@ -47997,70 +38290,6 @@ You must repair a rusted exhaust system immediately, otherwise parts of the exha
 
 ---
 
-#### Question 2.7.02-028
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**The noise of the exhaust has suddenly become louder than usual. What do you do?**
-
-**Options:**
-- A. Check the exhaust system
-- B. Nothing because nobody is endangered
-- C. Renew the engine air filter
-
-**Correct Answer(s):**
-- A. Check the exhaust system
-
-**Explanation:**
-It is likely that the exhaust system is broken or rusted. A rusted exhaust system can endanger other road users if parts fall off. The exhaust must be checked and repaired. The air filter cannot be the cause of the loud exhaust sound.
-
----
-
-#### Question 2.7.02-029
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**If the horn does not work, what can be the reason?**
-
-**Options:**
-- A. Blown fuse
-- B. The horn's operating device is defective
-- C. Defective starter
-
-**Correct Answer(s):**
-- A. Blown fuse
-- B. The horn's operating device is defective
-
-**Explanation:**
-If the horn of your vehicle does not work, it may be due to a faulty fuse or a faulty switch. A malfunction on the starter has no effect on the function of the horn.
-
----
-
-#### Question 2.7.02-030
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**When braking, you note that your vehicle pulls to the right. What should you do?**
-
-**Options:**
-- A. I go to a car workshop
-- B. I do not need to fix the problem, as long as I can compensate by counter-steering
-- C. I oil the brake pads
-
-**Correct Answer(s):**
-- A. I go to a car workshop
-
-**Explanation:**
-A defective brake system poses a significant risk, which can lead to accidents. The car driver must have the problem remedied in a specialist workshop.
-
----
-
 #### Question 2.7.02-031
 
 **Points:** 4 Points
@@ -48080,24 +38309,6 @@ A defective brake system poses a significant risk, which can lead to accidents. 
 
 **Explanation:**
 One cause of an excessive brake cylinder stroke is a worn out bearing of the transmission devices and a failure of the automatic slack adjuster. Too high a reservoir pressure does not affect too much brake cylinder stroke.
-
----
-
-#### Question 2.7.02-032
-
-**Points:** 3 Points
-
-**Licenses:** A, A2, B, A80
-
-**What is the permissible minimum tread depth of the main tread of all your vehicle's tyres?**
-
-**Options:**
-
-**Correct Answer(s):**
-- 1,6 
-
-**Explanation:**
-Reifen von Krafträder und PKW müssen eine Profiltiefe von mindesten 1,6 mm aufweisen.
 
 ---
 
@@ -48175,6 +38386,8 @@ The brake indicator light warns of a defective brake system; if it lights up whi
 **Licenses:** A, A1, A2, A80
 
 **How do you properly perform a visual check to ensure the brake lights are working?**
+
+I engage …
 
 **Options:**
 - A. - the hand and footbrake one after the other
@@ -48309,6 +38522,8 @@ Check the exhaust immediately, e.g. if it is no longer sufficiently secured, thi
 
 **You discover a considerable amount of play on the steering head bearings of your motorbike. What is the right course of action?**
 
+I must immediately and professionally …
+
 **Options:**
 - A. - arrange for the steering head bearings to be properly repaired
 - B. - have the quick-release axle of the front wheel properly tightened
@@ -48329,6 +38544,8 @@ Significant play in the steering head bearing indicates that the bearing is brok
 **Licenses:** A, A1, A2, A80
 
 **How can you detect a fault in the steering head bearings of your motorbike?**
+
+When moving the handlebars, I detect …
 
 **Options:**
 - A. - the presence of click stop sounds
@@ -48443,6 +38660,8 @@ You can recognise a worn and slipping clutch by the fact that it no longer engag
 
 **You are on a lengthy journey and stop to refuel. What checks should you perform on your motorbike at this time?**
 
+I should check …
+
 **Options:**
 - A. - my tyres
 - B. - my lights
@@ -48550,28 +38769,6 @@ Blockages and dirt can impair the function of the radiator. Avoid this by keepin
 
 ---
 
-#### Question 2.7.02-103
-
-**Points:** 4 Points
-
-**Licenses:** B
-
-**The steering wheel is harder to turn than usual. What can cause this?**
-
-**Options:**
-- A. Defective steering gear
-- B. Servo-steering is not working
-- C. Tyre pressure is too high
-
-**Correct Answer(s):**
-- A. Defective steering gear
-- B. Servo-steering is not working
-
-**Explanation:**
-If the steering is stiff, a defect in the steering gear can be the cause. Also, the failure of power steering can cause the steering wheel to be moved more difficult than normal. You have a similar effect with too low tire pressure, but not too high.
-
----
-
 #### Question 2.7.02-107
 
 **Points:** 3 Points
@@ -48613,88 +38810,6 @@ If the brake on the car has a strong one-sided effect, this has a significant ne
 
 **Explanation:**
 If the brake pedal can be pushed down to the floor of the vehicle and the pedal travel becomes shorter after repeatedly stepping on it, there is air in the brake system. This means that the brake has to be serviced and repaired immediately. It's not possible to continue your journey. Also, refilling the brake fluid does not solve the problem.
-
----
-
-#### Question 2.7.02-112
-
-**Points:** 4 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**The brake lights do not function. What do you do?**
-
-**Options:**
-- A. Repair them immediately
-- B. Renew the brake fluid
-
-**Correct Answer(s):**
-- A. Repair them immediately
-
-**Explanation:**
-A defect in the brake lights must be rectified immediately in order not to endanger anyone on the road and to avoid accidents. Defective bulbs or broken fuses can be a cause for malfunctioning brake lights.
-
----
-
-#### Question 2.7.02-113
-
-**Points:** 2 Points
-
-**Licenses:** B
-
-**How can you tell while driving that an indicator lamp is not working?**
-
-**Options:**
-- A. The indicator signal light will flash faster than usual
-- B. You cannot detect a defective indicator lamp while driving
-
-**Correct Answer(s):**
-- A. The indicator signal light will flash faster than usual
-
-**Explanation:**
-A faulty indicator is noticeable because the indicator light in the instrument display flashes much faster than usual. As a driver, you are able to quickly identify the defect while driving.
-
----
-
-#### Question 2.7.02-114
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**You are driving in the dark with dipped headlights. Oncoming traffic flash their headlights at you. What can this mean?**
-
-**Options:**
-- A. The headlamps on your vehicle are set incorrectly and are dazzling
-- B. The light range adjustment is not adapted to your vehicle load
-- C. Other drivers are telling you to turn on your main beam
-
-**Correct Answer(s):**
-- A. The headlamps on your vehicle are set incorrectly and are dazzling
-- B. The light range adjustment is not adapted to your vehicle load
-
-**Explanation:**
-If the oncoming driver is turning the headlights up and dips them again this is a typical sign that you are dazzling oncoming traffic with your front lights. The reason for this are incorrectly set head lamps or setting the headlight range in a way that does not correspond to the load condition. Do not misunderstand turning the headlights up and dipping them again as an invitation to turn on the high beam of your car.
-
----
-
-#### Question 2.7.02-115
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, AM, B, A80
-
-**The glass in your left outside mirror is broken. What do you do?**
-
-**Options:**
-- A. Renew the mirror glass
-- B. Do not renew the mirror glass because you can still partly see to the rear
-
-**Correct Answer(s):**
-- A. Renew the mirror glass
-
-**Explanation:**
-On each vehicle, a left exterior mirror is mandatory. If the glass has cracked, you must replace the mirror immediately, even if all other mirrors are working properly. Only then can you continue your journey.
 
 ---
 
@@ -48765,159 +38880,6 @@ If the wipers do not wipe clean, this may be due to an oil film on the windscree
 
 ---
 
-#### Question 2.7.02-120
-
-**Points:** 2 Points
-
-**Licenses:** B
-
-**The windscreen wipers on your car do not function. What can be the cause of this?**
-
-**Options:**
-- A. Blown fuse
-- B. Windscreen wiper motor defective
-- C. Too much water in the windscreen washer
-
-**Correct Answer(s):**
-- A. Blown fuse
-- B. Windscreen wiper motor defective
-
-**Explanation:**
-If the windscreen wipers on your car do not work, it may be due to a faulty engine in the windscreen washer system. Even a blown fuse can be the cause. By contrast, too much water is not responsible for any failure.
-
----
-
-#### Question 2.7.02-121
-
-**Points:** 2 Points
-
-**Licenses:** B
-
-**A safety belt lock does not close. What do you do?**
-
-**Options:**
-- A. Have the lock repaired
-- B. Nothing because the seat is equipped with an airbag
-- C. Drive at a low speed
-
-**Correct Answer(s):**
-- A. Have the lock repaired
-
-**Explanation:**
-If the lock of a seatbelt does not close properly, you must first take care of the repair or get a replacement. Without proper operation of the seat belts driving even at low speed is not allowed because intact seat belts are mandatory.
-
----
-
-#### Question 2.7.02-122
-
-**Points:** 2 Points
-
-**Licenses:** B
-
-**A safety belt does not roll up automatically. What can be the reason for this?**
-
-**Options:**
-- A. Safety belt is twisted
-- B. Automatic retractor is defective
-- C. Seat adjustment is defective
-
-**Correct Answer(s):**
-- A. Safety belt is twisted
-- B. Automatic retractor is defective
-
-**Explanation:**
-It sometimes happens that the belt is twisted and jammed in the guide provided when unbuckling. If this happens it is not possible for the strap to roll up anymore. In addition, the device may have a defect. It then has to be repaired or replaced.
-
----
-
-#### Question 2.7.02-123
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**Your car’s steering wheel wobbles while you are driving. What can be the reason?**
-
-**Options:**
-- A. Wheels are unbalanced
-- B. Shock absorbers are defective
-- C. Wheel suspension-spring is damaged
-
-**Correct Answer(s):**
-- A. Wheels are unbalanced
-- B. Shock absorbers are defective
-- C. Wheel suspension-spring is damaged
-
-**Explanation:**
-If the steering wheel flutters while driving, defective shock absorbers may be the reason. They prevent vertical movements of the tires. Damage of the suspension can also be a possible cause. The same flutter effect is also caused by wheels with an imbalance.
-
----
-
-#### Question 2.7.02-124
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What can be the reason for a tyre on front axle wearing on one side more than the other?**
-
-**Options:**
-- A. Track alignment not in order
-- B. Steering axle is bent
-
-**Correct Answer(s):**
-- A. Track alignment not in order
-- B. Steering axle is bent
-
-**Explanation:**
-Basically, there are two causes for the different degrees of wear of the front tires: Either the wheel alignment is not correct or an axle guide is bent. You should immediately correct the wheel alignment or carry out a repair of the axle guide.
-
----
-
-#### Question 2.7.02-125
-
-**Points:** 3 Points
-
-**Licenses:** AM, B
-
-**What can cause excessive wear on tyres?**
-
-**Options:**
-- A. Damage to the wheel suspension-spring
-- B. Incorrect tyre pressure
-- C. Mounting a front spoiler
-
-**Correct Answer(s):**
-- A. Damage to the wheel suspension-spring
-- B. Incorrect tyre pressure
-
-**Explanation:**
-Improper tire pressure and suspension damage are the most common causes of excessive tire wear. Tire pressure refers to too little air pressure. This increases the abrasion. The attachment of a front spoiler does not lead to tire damage.
-
----
-
-#### Question 2.7.02-126
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**Whilst driving, your vehicle pulls to the right. What can be the reason for this?**
-
-**Options:**
-- A. Steering axle bent
-- B. Wheel alignment not in order
-- C. Loose steering shock absorber
-
-**Correct Answer(s):**
-- A. Steering axle bent
-- B. Wheel alignment not in order
-
-**Explanation:**
-If your vehicle pulls to the right while driving, the wheel position may be responsible. But even a bent axle guide can be the cause. In contrast, the steering damper usually has no influence on the directional stability of your vehicle.
-
----
-
 #### Question 2.7.02-127
 
 **Points:** 2 Points
@@ -48969,6 +38931,8 @@ The brake control light warns of a defective brake system; if it lights up while
 **Licenses:** B
 
 **While driving, you notice that your car pulls heavily to the left when you brake. What is the right course of action?**
+
+I should …
 
 **Options:**
 - A. - have my car inspected in a garage without delay
@@ -49063,6 +39027,8 @@ Further driving would involve too much risk.
 
 **When must you arrange for your car to be inspected by a garage?**
 
+When you detect defects …
+
 **Options:**
 - A. - to the chassis
 - B. - to the steering system
@@ -49129,6 +39095,8 @@ You should have your car checked by a workshop if the airbag indicator light doe
 
 **When accelerating, you notice that the steering wheel trembles. How should you do here?**
 
+I check the …
+
 **Options:**
 - A. - front wheels for damage
 - B. - mounting of the front wheels
@@ -49140,28 +39108,6 @@ You should have your car checked by a workshop if the airbag indicator light doe
 
 **Explanation:**
 If the steering wheel "flutters" under acceleration, you should take a closer look at the front wheels. You should first check the front wheels for damage and then check whether the front wheels are still properly attached.
-
----
-
-#### Question 2.7.02-137
-
-**Points:** 2 Points
-
-**Licenses:** B
-
-**The front passenger seatbelt is defective. What must you do?**
-
-**Options:**
-- A. I have to arrange for the seatbelt to be replaced
-- B. I may not use the seat any longer
-- C. I have to adjust the seatbelt height adjuster
-
-**Correct Answer(s):**
-- A. I have to arrange for the seatbelt to be replaced
-- B. I may not use the seat any longer
-
-**Explanation:**
-A defective seat belt must be professionally replaced. As long as the seat belt is defective, the seat may no longer be used, as the person in this seat is very endangered.
 
 ---
 
@@ -49194,6 +39140,8 @@ If there are an oncoming vehicles, then this can be because you have switched on
 **Licenses:** B
 
 **The indicator lamp of your car’s Electronic Stability Program (ESC) is continuously illuminated. What might this indicate?**
+
+The Electronic Stability Program (ESC) …
 
 **Options:**
 - A. - has been deactivated
@@ -49528,6 +39476,8 @@ Check the operating instructions for what to do now.
 
 **In a two-line braking system, what is the effect of a rupture in the emergency line to the trailer?**
 
+The trailer brake valve …
+
 **Options:**
 - A. - causes the trailer to brake
 - B. - seals off the trailer air supply from the broken emergency line
@@ -49690,6 +39640,8 @@ The slack of the chain is important and must comply with the manufacturer's spec
 
 **Your motorcycle is equipped with a belt drive to the rear wheel. What should you check regularly?**
 
+I check …
+
 **Options:**
 - A. - the tension of the belt
 - B. - the belt for damage
@@ -49714,6 +39666,8 @@ Likewise, too little tension on the belt on your motorcycle can lead to loss of 
 
 **What may be the result of too little coolant in the engine?**
 
+Too little coolant can …
+
 **Options:**
 - A. - lead to engine damage
 - B. - lead to overheating of the engine
@@ -49735,6 +39689,8 @@ Too little coolant can lead to engine damage and should always be checked by you
 **Licenses:** B, C, C1, D, D1
 
 **You are in a traffic jam, driving at walking speed. When is the least wear exerted on the clutch of your manual transmission vehicle?**
+
+When I …
 
 **Options:**
 - A. - drive in a low gear without pressing the clutch if at all possible
@@ -49904,6 +39860,8 @@ If you drive possible without the use of the clutch when driving in a low gear, 
 
 **What is the function of a differential lock?**
 
+A differential lock …
+
 **Options:**
 - A. - improves the traction during slow off-road driving and on slippery road surfaces
 - B. - distributes the drive torque evenly across the drive wheels
@@ -49926,6 +39884,8 @@ The differential lock distributes the drive torque evenly to the driving time, t
 
 **When it is helpful to activate the differential lock?**
 
+When I …
+
 **Options:**
 - A. - have become bogged down and individual drive wheels are spinning
 - B. - am slowly driving straight ahead on slippery road surfaces
@@ -49947,6 +39907,8 @@ The differential lock you should go straight on slippery roads during slow and i
 **Licenses:** C, D, L, T, C1E, DE
 
 **When can I activate the differential lock so that this does not possibly damage the motor vehicle?**
+
+When my motor vehicle …
 
 **Options:**
 - A. - is stationary
@@ -50014,6 +39976,8 @@ In order to protect the clutch components in motor vehicles with manual transmis
 
 **What is the function of a differential lock (mechanically locked differential transmission)?**
 
+A differential lock …
+
 **Options:**
 - A. - improves traction for low-speed off-road driving and on slippery road surfaces
 - B. - evenly distributes the torque to the driving wheels
@@ -50031,28 +39995,6 @@ The differential lock improves traction when driving slowly off-road and on slip
 ### 2.7.04 Chapter Lubricants And Antifreeze
 
 
-#### Question 2.7.04-001
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, B, C, C1, D, D1, L, T, C1E, D1E, DE, A80
-
-**What should I ensure when refilling with engine oil?**
-
-**Options:**
-- A. That I use engine oil that meets the vehicle manufacturer's specifications
-- B. That I do not exceed the maximum fill level
-- C. That I refill the engine oil while the engine is running
-
-**Correct Answer(s):**
-- A. That I use engine oil that meets the vehicle manufacturer's specifications
-- B. That I do not exceed the maximum fill level
-
-**Explanation:**
-Engine oil may only be used according to the specifications of the manufacturer. You are only allowed to refill the right oil. Make sure that you do not exceed the maximum permissible fill level, otherwise damage to the motor may occur. Never fill engine oil while the engine is running.
-
----
-
 #### Question 2.7.04-002
 
 **Points:** 2 Points
@@ -50060,6 +40002,8 @@ Engine oil may only be used according to the specifications of the manufacturer.
 **Licenses:** A, A1, A2, AM, B, C, D, D1, L, T, A80
 
 **What is the function of engine oil in a combustion engine?**
+
+Engine oil boosts …
 
 **Options:**
 - A. - wear protection
@@ -50084,6 +40028,8 @@ Engine oil has different effects on an internal combustion engine. It is used fo
 
 **How can you check the engine oil level?**
 
+Depending on the motorcycle, by checking the …
+
 **Options:**
 - A. - sight-glass
 - B. - oil dipstick
@@ -50105,6 +40051,8 @@ There is a sight glass where you can read the oil level. Otherwise, you can read
 **Licenses:** B, C, C1, D, D1, L, T
 
 **How can you check the engine oil level?**
+
+Depending on the motor vehicle, by checking the …
 
 **Options:**
 - A. - driver information system
@@ -50219,6 +40167,8 @@ Lubricating oils of diesel engines are used for heat resistance, fluidity in col
 **Licenses:** A, A1, A2, AM, B, C, C1, CE, D, D1, Mofa, T, C1E, D1E, DE, A80
 
 **What is the meaning of the date of manufacture "1217" specified on the tyre?**
+
+The tyre was …
 
 ![Question Image](images/2_7_05-001.png)
 
@@ -50457,6 +40407,8 @@ Secure the vehicle against rolling away unintentionally. Put the jack on. Loosen
 
 **What does the red symbol on the tyre indicate?**
 
+This tyre …
+
 ![Question Image](images/2_7_05-103.png)
 
 **Options:**
@@ -50481,6 +40433,8 @@ The symbol means that this tyre is suitable for winter weather conditions and su
 
 **To what must you pay particular attention when driving with winter tyres?**
 
+I may …
+
 **Options:**
 - A. - not exceed the permissible maximum speed for these tyres
 - B. - not exceed 80 km/h
@@ -50501,6 +40455,8 @@ With winter tyres, you must ensure that you do not exceed the maximum permitted 
 **Licenses:** B
 
 **Your car is equipped with winter tyres. What is the meaning of the speed label "max. 190 km/h" on your dashboard?**
+
+The maximum speed of 190 km/h …
 
 **Options:**
 - A. - may not be exceeded
@@ -50742,6 +40698,8 @@ The designation on the tires to check for eligibility is required at each wheel 
 
 **Before beginning the journey, what do I have to check in connection with the tyres?**
 
+I check the tyres …
+
 **Options:**
 - A. - for visible damage
 - B. - for loss of pressure
@@ -50807,6 +40765,8 @@ If the wheel fasteners are not tightened after a wheel change or this has been n
 
 **You have to change the front-right wheel of your biaxial motor vehicle. You apply a wheel chock to prevent the vehicle from accidentally rolling off. What must you be aware of when doing so?**
 
+I secure …
+
 **Options:**
 - A. - the motor vehicle on the most stable ground possible
 - B. - a wheel on the rear axle
@@ -50829,6 +40789,8 @@ You should one wheel of the rear axle back up and the vehicle should be on a sol
 
 **You have to change the front-right wheel of your triaxial motor vehicle on flat ground. What should you be aware of when doing so?**
 
+I secure the vehicle on the most stable ground possible using …
+
 **Options:**
 - A. - two wheel chocks on one rear axle wheel
 - B. - two wheel chocks on the undamaged wheel on the front axle
@@ -50849,6 +40811,8 @@ You should two chocks on one wheel of the rear ashes have backed up on a solid g
 **Licenses:** C, C1, D, D1, C1E, D1E, DE
 
 **What does "L" refer to in the following tyre designation: 315/80 R 22.5 156/150 L?**
+
+It provides information about the …
 
 ![Question Image](images/2_7_05-220.png)
 
@@ -50872,6 +40836,8 @@ The L stands in this case for the maximum speed of the tire. The other two answe
 **Licenses:** C, C1, D, D1, C1E, D1E, DE
 
 **What does "156/150" refer to in the following tyre designation: 315/80 R 22.5 156/150 L?**
+
+It provides information about …
 
 ![Question Image](images/2_7_05-221.png)
 
@@ -50916,6 +40882,8 @@ When the pressure drops in a dual tires you should at the nearest suitable place
 **Licenses:** C, C1, D, D1
 
 **What does the red symbol on the tyre indicate?**
+
+This tyre …
 
 ![Question Image](images/2_7_05-223.png)
 
@@ -50986,6 +40954,8 @@ You check the admissibility based on the tire designation every time you change 
 
 **Before beginning your journey, what do you have to check in connection with the tyres?**
 
+I perform a visual inspection to check if …
+
 **Options:**
 - A. - there is any damage
 - B. - there is any loss of pressure
@@ -51008,6 +40978,8 @@ With a visual inspection you can check the tyres and see if there is any damage 
 
 **You are driving a coach or bus. What must you note during wintry conditions?**
 
+The vehicle must have winter tyres fitted …
+
 **Options:**
 - A. - to its drive axle
 - B. - to its front steering axles
@@ -51026,6 +40998,8 @@ With a visual inspection you can check the tyres and see if there is any damage 
 **Licenses:** C, C1
 
 **You are driving a motor vehicle with a maximum authorised mass of more than 3.5 t for transporting freight. What must you note during wintry conditions?**
+
+The motor vehicle must have winter tyres fitted …
 
 **Options:**
 - A. - to its drive axle
@@ -51115,6 +41089,8 @@ Nevertheless, you should brake in a controlled manner when leaning, as the motor
 **Licenses:** A, A1, A2, A80
 
 **Your motorbike is equipped with a cornering optimised anti-lock braking system (ABS). What is the purpose of this assist system?**
+
+The assist system …
 
 **Options:**
 - A. - enhances manoeuvrability during critical braking manoeuvres while cornering
@@ -51268,6 +41244,8 @@ If the truck when cornering brake more than the trailer, the risk on a slippery 
 
 **You are pulling a trailer with overrun brakes. What must you be aware of?**
 
+With some trailers the overrun brake function must be manually blocked so that you …
+
 **Options:**
 - A. - can reverse
 - B. - can forwards
@@ -51349,28 +41327,6 @@ An adaptive speed control system evaluates the position and the speed of the veh
 
 ---
 
-#### Question 2.7.06-113
-
-**Points:** 3 Points
-
-**Licenses:** B, C, C1, D, D1, C1E, D1E, DE
-
-**What function is performed by an adaptive cruise control system on a motor vehicle?**
-
-**Options:**
-- A. - independently accelerates the vehicle to a previously configured speed
-- B. - brakes independently, when the vehicle ahead is moving slower
-- C. - automatically maintains the prescribed safety distance
-
-**Correct Answer(s):**
-- A. - independently accelerates the vehicle to a previously configured speed
-- B. - brakes independently, when the vehicle ahead is moving slower
-
-**Explanation:**
-An adaptive cruise control system, also known as adaptive cruise control, determines the position and the speed of the vehicle in front of you with a sensor and adjusts the speed and the distance of the subsequent vehicle. This is adaptively regulated with engine control and brake intervention (in-phase control). The system cannot recognize and set the prescribed safety distance.
-
----
-
 #### Question 2.7.06-114
 
 **Points:** 3 Points
@@ -51378,6 +41334,8 @@ An adaptive cruise control system, also known as adaptive cruise control, determ
 **Licenses:** B, C, C1, D, D1, T
 
 **What benefits does the driver of a motor vehicle have by using a cruise control system?**
+
+The cruise control …
 
 **Options:**
 - A. - maintains a constant pre-set speed on a level carriageway
@@ -51400,6 +41358,8 @@ The cruise control maintains a steady vehicle speed on a level road and relieves
 **Licenses:** B, C, C1, CE, D, D1
 
 **In which situation is it helpful to use an adaptive cruise control system (ACC)?**
+
+When driving on …
 
 **Options:**
 - A. - motorways
@@ -51444,6 +41404,8 @@ An active cruise control system is overridden by applying the brakes or accelera
 **Licenses:** B, C, C1, D, D1, A, A1, A2, A80
 
 **What is the purpose of an adaptive cruise control system (ACC) in motor vehicles?**
+
+The system …
 
 **Options:**
 - A. - independently accelerates the vehicle until it reaches a previously set speed
@@ -51494,6 +41456,8 @@ You have set the speed of the AGR to 100 km/h. Because the vehicle in front is n
 **Licenses:** B, C, C1, D, D1
 
 **What is the function of your vehicle’s emergency brake assist?**
+
+The emergency brake assist …
 
 **Options:**
 - A. - issues warnings about the immediate risk of a rear-end collision
@@ -52013,6 +41977,8 @@ If the pressure in the compressed air system of your vehicle drops by more than 
 
 **What is the purpose of an automatic load-sensitive braking system (ALB)?**
 
+The brake power is …
+
 **Options:**
 - A. - adjusted to the actual vehicle mass
 - B. - adjusted to the condition of the road surface
@@ -52100,6 +42066,8 @@ If your speed increases on a steep incline, brake with the service brake and shi
 
 **Your motor vehicle is equipped with an emergency brake assist. Which is correct?**
 
+The emergency brake assist should …
+
 **Options:**
 - A. - always be activated
 - B. - only be activated in heavy traffic
@@ -52121,6 +42089,8 @@ If it is present, it should be activated. It is a great help during emergency br
 
 **Your motor vehicle is equipped with an emergency brake assist. Which is correct?**
 
+The emergency brake assist should …
+
 **Options:**
 - A. - always be activated
 - B. - only be activated in dangerous situations
@@ -52141,6 +42111,8 @@ If it is present, it should be activated. It is a great help during emergency br
 **Licenses:** C, D
 
 **Why should you use the permanent brake (retarder) of your motor vehicle?**
+
+Because the permanent brake …
 
 **Options:**
 - A. - operates without wear
@@ -52225,6 +42197,8 @@ The speed must be as low as possible.
 **Licenses:** C, C1, D, D1
 
 **Your vehicle is equipped with an emergency brake assistant. What is correct?**
+
+The emergency brake assistant …
 
 **Options:**
 - A. - must be switched on at a speed of more than 30 km/h
@@ -52416,6 +42390,8 @@ By pressing the release valve, you can release the service brake of the trailer.
 **Licenses:** CE
 
 **Only the towing vehicle of a semi-trailer unit is equipped with an anti-lock braking system (ABS). What could the effect of this be when performing an emergency braking manoeuvre on a wet carriageway?**
+
+The locking of the trailer wheels can …
 
 **Options:**
 - A. - extend the braking distance
@@ -52630,6 +42606,8 @@ Selecting the right gear can contribute to a more fuel-efficient driving style w
 
 **What function is performed by an automatic load-sensitive braking system?**
 
+The braking power is …
+
 **Options:**
 - A. - adjusted to the actual gross weight of the vehicle
 - B. - adjusted to the condition of the road surface
@@ -52650,6 +42628,8 @@ causes the function of the load sensing valve, that the braking force of the act
 **Licenses:** B
 
 **You want to drive a vehicle with a trailer equipped with overrun braking. What do you have to check before beginning the journey?**
+
+I check …
 
 **Options:**
 - A. - that the connecting device is locked
@@ -53262,6 +43242,8 @@ A longitudinal play in the drawbar of your trailer is not permitted and must be 
 
 **The drawbar of a full trailer is to be kept level with the coupling height of the approaching towing vehicle. How is this ensured?**
 
+By the …
+
 **Options:**
 - A. - height adjustment system of the trailer
 - B. - person directing the manoeuvre
@@ -53345,6 +43327,8 @@ The diameter must not exceed 1.5 mm.
 **Licenses:** L, T
 
 **Your tractor is equipped with a K 80 coupling system with manual locking. What must you ensure when coupling a trailer?**
+
+I have to …
 
 **Options:**
 - A. - lock the retainer on the coupling system after coupling the trailer
@@ -53834,6 +43818,8 @@ The marking on the side of more than 0.4 m above the vehicle running lights also
 
 **What do you have to make sure of regarding the load on your vehicle?**
 
+I check …
+
 **Options:**
 - A. - that the gross vehicle weight rating is observed
 - B. - that the gross axle weight rating is observed
@@ -53856,6 +43842,8 @@ When you load your vehicle, please pay attention to compliance with the maximum 
 **Licenses:** C, C1, CE, C1E
 
 **What does this sign mean?**
+
+It indicates …
 
 ![Question Image](images/2_7_09-224.png)
 
@@ -53924,6 +43912,8 @@ Do you drive a load handling with different sized and heavy transport units, ple
 
 **You are transporting logs. The driving route means you have to drive along poor quality roads. What do you have to do?**
 
+I have to …
+
 **Options:**
 - A. - regularly check that the load is secure
 - B. - adapt my speed to the carriageway and the load
@@ -53946,6 +43936,8 @@ When tree trunks transport over bad roads, you should regularly review and adjus
 
 **What do you have to ensure when taking receipt of a load, if it is expected that transporting this load will create a risk?**
 
+I have to …
+
 **Options:**
 - A. - refuse to accept the load if I am unable to avert the risk
 - B. - adapt my driving speed to the condition of the load
@@ -53966,6 +43958,8 @@ Accepting the award of damaged cargo, you should note that the charge must rejec
 **Licenses:** C, C1, CE, L, T, C1E
 
 **When are you required to cover bulk material loaded on your vehicle?**
+
+If the load …
 
 **Options:**
 - A. - could fall off
@@ -54088,28 +44082,6 @@ Coming soon...
 
 **Explanation:**
 When driving with these tires they must not exceed the speed indicated on the sticker, the tires are not approved for higher speeds. If you drive faster, the tires could overheat and get damaged.
-
----
-
-#### Question 2.7.10-102
-
-**Points:** 3 Points
-
-**Licenses:** B
-
-**What must you remember when fitting winter tyres (M+S)?**
-
-**Options:**
-- A. The air pressure should be slightly higher than with summer tyres (approx. 0.2 bar)
-- B. Driving characteristics can be different on dry roadways
-- C. The air pressure should be lower than with summer tyres
-
-**Correct Answer(s):**
-- A. The air pressure should be slightly higher than with summer tyres (approx. 0.2 bar)
-- B. Driving characteristics can be different on dry roadways
-
-**Explanation:**
-The optimal air pressure for winter tires may be different when there is no snow and the road is dry. It's recommended to increase the air pressure by approx. 0.2 bar compared to summer tires.
 
 ---
 
@@ -54443,49 +44415,6 @@ At the retraining seminar you will learn how to analyze your daily driving behav
 
 ---
 
-#### Question 2.8.01-011
-
-**Points:** 2 Points
-
-**Licenses:** A, A1, A2, B, A80
-
-**Having committed several violations during the probationary period, the authorities have ordered a driver to attend an advanced seminar. The new driver fails to comply with the order. What may he now anticipate?**
-
-**Options:**
-- A. The withdrawal of the driving licence
-- B. A notice to pay a public fine
-- C. Additional points in the Central Register of Road Traffic Offenders
-
-**Correct Answer(s):**
-- A. The withdrawal of the driving licence
-
-**Explanation:**
-If the novice driver fails to attend the retraining seminar as required, he is threatened with the immediate loss of his driving license. An additional fine will not be imposed. Also, no points will be entered in the register of driver fitness.
-
----
-
-#### Question 2.8.01-012
-
-**Points:** 3 Points
-
-**Licenses:** A, A1, A2, AM, B, L, T, A80
-
-**What should a driving licence applicant anticipate if he is found driving without a licence?**
-
-**Options:**
-- A. The driving licence authority may withdraw the application inspection order
-- B. A test may be ordered to ascertain your aptitude for driving motor vehicles
-- C. No consequences, as long as you are registered with a driving school
-
-**Correct Answer(s):**
-- A. The driving licence authority may withdraw the application inspection order
-- B. A test may be ordered to ascertain your aptitude for driving motor vehicles
-
-**Explanation:**
-A person who wants to obtain a driving license not only has to bring along the necessary physical and mental requirements. In addition, he must not have repeatedly violated traffic regulations or penal laws. This would show that the applicant is not suitable for driving a motor vehicle. The same applies to driving without a license. Should a person, who wants to obtain a driving license, drive without one, the authorities might not allow you to attend the exam.
-
----
-
 #### Question 2.8.01-013
 
 **Points:** 2 Points
@@ -54603,6 +44532,8 @@ If you are transporting people commercially by bus, within 35-hour training cour
 
 **What can lead to a review of your fitness to be a bus driver?**
 
+Doubts about …
+
 **Options:**
 - A. - my physical capabilities
 - B. - my mental capacity
@@ -54642,6 +44573,8 @@ If you are transporting people commercially by bus, within 35-hour training cour
 
 **After receiving your Class C driving licence for the first time, you want to transport goods commercially. How can you meet the requirements?**
 
+By successfully completing …
+
 **Options:**
 - A. - the accelerated initial qualification
 - B. - a professional driver training programme
@@ -54660,6 +44593,8 @@ If you are transporting people commercially by bus, within 35-hour training cour
 **Licenses:** D
 
 **After receiving your Class D driving licence for the first time, you want to transport passengers commercially. How can you meet the requirements?**
+
+By successfully completing …
 
 **Options:**
 - A. - the accelerated initial qualification
@@ -54701,6 +44636,8 @@ Professional drivers who work in the transport of goods or passengers on public 
 **Licenses:** C, C1, D, D1
 
 **What is documented on the driver qualification card?**
+
+The validity of the …
 
 **Options:**
 - A. - initial qualification
