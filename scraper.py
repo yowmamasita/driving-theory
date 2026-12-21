@@ -17,6 +17,8 @@ import requests
 from bs4 import BeautifulSoup
 import pandas as pd
 
+from catalogue import drop_retired, question_intro
+
 
 def in_class(item: Dict, license_class: str) -> bool:
     """True if the question belongs to the pool of the given licence class, e.g. 'B'"""
@@ -237,6 +239,8 @@ class DrivingTheoryScraper:
             # Extract question text
             question_title = soup.find('h2', class_='title')
             question_text = question_title.text.strip() if question_title else ""
+            # The sentence the options complete, e.g. "Der Junge auf dem Fahrrad wird" (#3)
+            intro = question_intro(soup)
             
             # Extract options
             options = []
@@ -374,6 +378,7 @@ class DrivingTheoryScraper:
                 'points': points,
                 'licenses': licenses,
                 'question_text': question_text,
+                'question_intro': intro,
                 'options': options,
                 'correct_answers': correct_answers,
                 'comment': comment,
@@ -437,6 +442,7 @@ class DrivingTheoryScraper:
                 'points': item['points'],
                 'licenses': '; '.join(item.get('licenses', [])),
                 'question_text': item['question_text'],
+                'question_intro': item.get('question_intro', ''),
                 'options': '; '.join([f"{opt['letter']} {opt['text']}" for opt in item['options']]),
                 'correct_answers': '; '.join([f"{ans['letter']} {ans['text']}" for ans in item['correct_answers']]),
                 'comment': item['comment'],
@@ -474,6 +480,8 @@ class DrivingTheoryScraper:
                 f.write(f"**Points:** {item['points']}\n\n")
                 f.write(f"**Licenses:** {', '.join(item.get('licenses', []))}\n\n")
                 f.write(f"**{item['question_text']}**\n\n")
+                if item.get('question_intro'):
+                    f.write(f"{item['question_intro']} …\n\n")
                 
                 # Images
                 if item['local_image_paths']:
@@ -507,23 +515,24 @@ class DrivingTheoryScraper:
         print(f"Exported to {filename}")
 
 
-def main():
-    scraper = DrivingTheoryScraper()
-    
-    # Scrape all data
-    scraper.scrape_all()
-    
-    # Export to all formats
-    scraper.export_json()
-    scraper.export_csv()
-    scraper.export_markdown()
-    
+def export_all(scraper):
+    """Write the full bank and the class B pool, leaving out retired questions"""
+    scraper.data = drop_retired(scraper.data)
+    scraper.export_json("driving_theory_questions.json")
+    scraper.export_csv("driving_theory_questions.csv")
+    scraper.export_markdown("driving_theory_questions.md")
+
     # Class B (car) pool only
     scraper.data = [item for item in scraper.data if in_class(item, 'B')]
     scraper.export_json("driving_theory_questions_b.json")
     scraper.export_csv("driving_theory_questions_b.csv")
     scraper.export_markdown("driving_theory_questions_b.md")
-    
+
+
+def main():
+    scraper = DrivingTheoryScraper()
+    scraper.scrape_all()
+    export_all(scraper)
     print("\nAll done!")
 
 

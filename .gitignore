@@ -9,3 +9,4 @@ venv/
 .env.bot
 .env.*
 !.env.example*
+intros.json

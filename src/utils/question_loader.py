@@ -91,12 +91,17 @@ class QuestionLoader:
                 if local_images and len(local_images) > 0:
                     image_path = local_images[0]
                 
+                # Options such as "- auf die Fahrbahn fahren" complete the intro line (#3)
+                text = q.get('question_text', '')
+                if q.get('question_intro'):
+                    text = f"{text}\n{q['question_intro']} …"
+
                 transformed_q = {
                     'id': q.get('question_id', q.get('question_number', '')),
                     'question_id': q.get('question_id', ''),
                     'question_number': q.get('question_number', ''),
-                    'question': q.get('question_text', ''),
-                    'question_text': q.get('question_text', ''),
+                    'question': text,
+                    'question_text': text,
                     'theme_name': q.get('theme_name', ''),
                     'chapter_name': q.get('chapter_name', ''),
                     'points': q.get('points', ''),

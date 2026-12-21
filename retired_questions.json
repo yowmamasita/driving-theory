@@ -1,0 +1,3882 @@
+[
+ {
+  "question_id": "1.1.01-104",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-kann-eine-gefaehrdung-entstehen-1-1-01-104",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.01"
+  ]
+ },
+ {
+  "question_id": "1.1.01-111",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-kann-eine-gefaehrliche-situation-entstehen-1-1-01-111",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.01"
+  ]
+ },
+ {
+  "question_id": "1.1.02-004",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-ist-zu-rechnen-wenn-man-sich-kindern-naehert-1-1-02-004",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-009-B",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-muessen-sie-sich-verhalten-1-1-02-009-b",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-023",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/ein-radweg-auf-dem-eine-gruppe-von-kindern-faehrt-endet-womit-muss-gerechnet-werden-1-1-02-023",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-024-B",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-hier-richtig-1-1-02-024-b",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-026-B",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-in-dieser-situation-beachten-1-1-02-026-b",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-036",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-1-1-02-036",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-037",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-muessen-sie-rechnen-1-1-02-037",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-038-M",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/mit-welchen-gefahren-muessen-sie-rechnen-1-1-02-038-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-040-M",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-muessen-sie-rechnen-1-1-02-040-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-046-M",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-fahrzeuge-duerfen-hier-nur-mit-schrittgeschwindigkeit-und-unter-ausschluss-jeglicher-gefaehrdung-der-fahrgaeste-vorbeifahren-1-1-02-046-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-049",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-in-dieser-situation-1-1-02-049",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-107",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/auf-dem-gehweg-laeuft-ein-kind-mit-einem-hund-an-der-leine-kann-hieraus-eine-gefahr-entstehen-1-1-02-107",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-109-B",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-in-dieser-situation-richtig-1-1-02-109-b",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-110-B",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-in-dieser-situation-richtig-1-1-02-110-b",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-112",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/in-einem-wohngebiet-rollt-ein-ball-vor-ihr-fahrzeug-wie-muessen-sie-reagieren-1-1-02-112",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-113",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-naehern-sich-kindern-die-auf-dem-gehweg-spielen-wie-muessen-sie-sich-verhalten-1-1-02-113",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-114",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-sollten-sie-sich-in-dieser-situation-einstellen-1-1-02-114",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-115",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/muessen-sie-hier-langsam-und-bremsbereit-fahren-1-1-02-115",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-117",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-muessen-sie-hier-verzoegern-1-1-02-117",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-120-M",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-sollten-sie-sich-verhalten-1-1-02-120-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-127",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-muessen-sie-in-wohnvierteln-mit-geringem-verkehr-rechnen-1-1-02-127",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.02-134-M",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-muessen-sie-hier-die-geschwindigkeit-verringern-1-1-02-134-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.02"
+  ]
+ },
+ {
+  "question_id": "1.1.03-002",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-muessen-sie-bei-naesse-einen-erheblich-groesseren-sicherheitsabstand-einhalten-als-bei-trockener-fahrbahn-1-1-03-002",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.03"
+  ]
+ },
+ {
+  "question_id": "1.1.03-004",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-besonderheiten-ergeben-sich-in-der-kalten-jahreszeit-beim-befahren-von-alleen-1-1-03-004",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.03"
+  ]
+ },
+ {
+  "question_id": "1.1.03-115",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-wollen-die-autobahn-verlassen-worauf-muessen-sie-besonders-achten-1-1-03-115",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.03"
+  ]
+ },
+ {
+  "question_id": "1.1.03-117",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-fahren-auf-dieser-strasse-ausserhalb-geschlossener-ortschaften-worauf-stellen-sie-sich-ein-1-1-03-117",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.03"
+  ]
+ },
+ {
+  "question_id": "1.1.03-118",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-beachten-1-1-03-118",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.03"
+  ]
+ },
+ {
+  "question_id": "1.1.03-119-M",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-ist-hier-ein-groesserer-sicherheitsabstand-zum-vorausfahrenden-fahrzeug-erforderlich-1-1-03-119-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.03"
+  ]
+ },
+ {
+  "question_id": "1.1.04-001",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-biegen-von-einer-hell-erleuchteten-in-eine-dunkle-strasse-ein-was-muessen-sie-dabei-beruecksichtigen-1-1-04-001",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.04"
+  ]
+ },
+ {
+  "question_id": "1.1.04-109",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/weshalb-ist-es-moeglich-dass-fahrzeugfuehrer-das-zeichen-vorfahrt-gewaehren-nicht-wahrnehmen-1-1-04-109",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.04"
+  ]
+ },
+ {
+  "question_id": "1.1.05-103",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-beachten-1-1-05-103",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.05"
+  ]
+ },
+ {
+  "question_id": "1.1.05-105",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-in-dieser-situation-beachten-1-1-05-105",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.05"
+  ]
+ },
+ {
+  "question_id": "1.1.06-103",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-fehler-machen-das-ueberholen-auch-auf-uebersichtlichen-und-geraden-fahrbahnen-gefaehrlich-1-1-06-103",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.06"
+  ]
+ },
+ {
+  "question_id": "1.1.06-113",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-in-dieser-situation-1-1-06-113",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.06"
+  ]
+ },
+ {
+  "question_id": "1.1.06-121-M",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-muessen-sie-in-dieser-situation-rechnen-1-1-06-121-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.06"
+  ]
+ },
+ {
+  "question_id": "1.1.06-123",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-moechten-ueberholen-worauf-stellen-sie-sich-ein-1-1-06-123",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.06"
+  ]
+ },
+ {
+  "question_id": "1.1.06-125",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-moechten-radfahrer-ueberholen-was-ist-bei-der-wahl-des-seitenabstandes-zu-beruecksichtigen-1-1-06-125",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.06"
+  ]
+ },
+ {
+  "question_id": "1.1.06-129-M",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-moechten-ueberholen-worauf-sollten-sie-sich-jetzt-einstellen-1-1-06-129-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.06"
+  ]
+ },
+ {
+  "question_id": "1.1.07-005-B",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-muessen-sie-sich-einstellen-1-1-07-005-b",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-008",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-wollen-aus-einer-reihe-parkender-fahrzeuge-in-den-fliessenden-verkehr-einfahren-hinter-ihnen-parkt-ein-lastzug-wie-beurteilen-sie-diese-situation-1-1-07-008",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-016",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-muessen-sie-vor-dem-rechtsabbiegen-warten-1-1-07-016",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-021",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-muessen-sie-hier-beim-rechtsabbiegen-achten-1-1-07-021",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-022",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-sollten-sie-sich-verhalten-1-1-07-022",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-105-B",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-1-1-07-105-b",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-109-B",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-stellen-sie-sich-ein-1-1-07-109-b",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-111",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-warten-an-einer-ampel-und-wollen-nach-rechts-abbiegen-worauf-muessen-sie-achten-1-1-07-111",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-114",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/vor-ihrem-fahrzeug-fluechten-mehrere-rehe-ueber-die-strasse-womit-muessen-sie-rechnen-1-1-07-114",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-123",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-bei-einer-tunneldurchfahrt-besonders-zu-beachten-1-1-07-123",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-132",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/weshalb-muessen-sie-hier-warten-1-1-07-132",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-140",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-fahren-zuegig-auf-einer-landstrasse-und-sehen-ein-reh-in-einiger-entfernung-in-der-naehe-zur-fahrbahn-wie-muessen-sie-sich-verhalten-1-1-07-140",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-144",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/waehrend-der-fahrt-in-einem-tunnel-bemerken-sie-ein-feuer-in-ihrem-fahrzeug-das-verlassen-des-tunnels-ist-nicht-mehr-moeglich-wie-verhalten-sie-sich-1-1-07-144",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-150",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-jetzt-richtig-1-1-07-150",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-151",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-sollten-sie-sich-jetzt-verhalten-1-1-07-151",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.07-201-M",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-in-dieser-situation-richtig-1-1-07-201-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.07"
+  ]
+ },
+ {
+  "question_id": "1.1.09-001",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/ein-kraftfahrer-hat-zu-viel-alkohol-getrunken-und-darf-deshalb-nicht-mehr-fahren-wie-kann-er-seine-fahrtuechtigkeit-kurzfristig-nicht-wiederherstellen-1-1-09-001",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.09"
+  ]
+ },
+ {
+  "question_id": "1.1.09-003",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-mittel-koennen-die-fahrtuechtigkeit-aehnlich-beeintraechtigen-wie-alkohol-1-1-09-003",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.09"
+  ]
+ },
+ {
+  "question_id": "1.1.09-007",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-kann-die-berauschende-wirkung-von-alkohol-verstaerken-1-1-09-007",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.09"
+  ]
+ },
+ {
+  "question_id": "1.1.09-009",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-koennen-drogen-bewirken-1-1-09-009",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.09"
+  ]
+ },
+ {
+  "question_id": "1.1.09-010",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/bei-welchen-drogen-kann-schon-einmaliger-konsum-zu-voruebergehender-fahruntuechtigkeit-fuehren-1-1-09-010",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.09"
+  ]
+ },
+ {
+  "question_id": "1.1.09-014",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wann-ist-ein-drogenabhaengiger-zum-fuehren-von-kraftfahrzeugen-wieder-geeignet-1-1-09-014",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.09"
+  ]
+ },
+ {
+  "question_id": "1.1.09-025",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-auswirkung-kann-der-konsum-von-cannabisprodukten-auf-das-fahrverhalten-haben-1-1-09-025",
+   "https://www.fahrschule.de/Fragenkatalog/1.1.09"
+  ]
+ },
+ {
+  "question_id": "1.2.01-001",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/die-teilnahme-am-strassenverkehr-erfordert-staendige-vorsicht-und-gegenseitige-ruecksicht-was-bedeutet-das-fuer-sie-1-2-01-001",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.01"
+  ]
+ },
+ {
+  "question_id": "1.2.04-103",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-richtig-1-2-04-103",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.04"
+  ]
+ },
+ {
+  "question_id": "1.2.05-115",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wo-ist-das-ueberholen-verboten-1-2-05-115",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.05"
+  ]
+ },
+ {
+  "question_id": "1.2.05-117",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-beim-ueberholen-hinsichtlich-des-abstandes-beachten-1-2-05-117",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.05"
+  ]
+ },
+ {
+  "question_id": "1.2.05-121",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-moechten-eine-pferdekutsche-auf-einer-landstrasse-ueberholen-wie-verhalten-sie-sich-1-2-05-121",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.05"
+  ]
+ },
+ {
+  "question_id": "1.2.05-122",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-fahren-mit-einem-langsamen-fahrzeug-auf-einer-landstrasse-hinter-ihnen-hat-sich-eine-fahrzeugschlange-gebildet-wie-verhalten-sie-sich-1-2-05-122",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.05"
+  ]
+ },
+ {
+  "question_id": "1.2.06-002-B",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wer-muss-warten-1-2-06-002-b",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.06"
+  ]
+ },
+ {
+  "question_id": "1.2.06-004",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-sollten-sie-hier-besonders-langsam-fahren-1-2-06-004",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.06"
+  ]
+ },
+ {
+  "question_id": "1.2.06-005",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-richtig-1-2-06-005",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.06"
+  ]
+ },
+ {
+  "question_id": "1.2.07-103",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/auf-nebeneinanderliegenden-fahrstreifen-fuer-eine-fahrtrichtung-endet-ein-fahrstreifen-sie-befinden-sich-auf-dem-nicht-durchgehend-befahrbaren-fahrstreifen-welches-verhalten-ist-richtig-1-2-07-103",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.07"
+  ]
+ },
+ {
+  "question_id": "1.2.07-104",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-in-einem-tunnel-mit-gegenverkehr-1-2-07-104",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.07"
+  ]
+ },
+ {
+  "question_id": "1.2.07-112",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/fuer-welche-faelle-ist-das-reissverschlussverfahren-vorgesehen-1-2-07-112",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.07"
+  ]
+ },
+ {
+  "question_id": "1.2.07-115",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-moechten-geradeaus-weiterfahren-wie-sollten-sie-sich-verhalten-1-2-07-115",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.07"
+  ]
+ },
+ {
+  "question_id": "1.2.09-006",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-wollen-nach-links-abbiegen-wann-haben-sie-auf-den-nachfolgenden-verkehr-zu-achten-1-2-09-006",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.09"
+  ]
+ },
+ {
+  "question_id": "1.2.09-009",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/zwei-fahrzeuge-kommen-sich-entgegen-und-wollen-beide-links-abbiegen-wie-muessen-sie-sich-im-regelfall-verhalten-1-2-09-009",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.09"
+  ]
+ },
+ {
+  "question_id": "1.2.09-010",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/zwei-fahrzeuge-kommen-sich-entgegen-und-wollen-beide-links-abbiegen-in-welchen-faellen-muessen-sie-darauf-verzichten-voreinander-links-abzubiegen-1-2-09-010",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.09"
+  ]
+ },
+ {
+  "question_id": "1.2.09-012-M",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-verhalten-ist-richtig-1-2-09-012-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.09"
+  ]
+ },
+ {
+  "question_id": "1.2.09-013-M",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-fahrlinie-muessen-sie-zum-linksabbiegen-einhalten-1-2-09-013-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.09"
+  ]
+ },
+ {
+  "question_id": "1.2.09-116-M",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wer-muss-die-fahrtrichtungsaenderung-anzeigen-1-2-09-116-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.09"
+  ]
+ },
+ {
+  "question_id": "1.2.09-122",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-haben-sie-sich-zu-verhalten-1-2-09-122",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.09"
+  ]
+ },
+ {
+  "question_id": "1.2.09-130-M",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-moechten-nach-links-abbiegen-welche-fahrlinie-muessen-sie-einhalten-1-2-09-130-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.09"
+  ]
+ },
+ {
+  "question_id": "1.2.11-004",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/bei-stockendem-verkehr-muessen-bestimmte-bereiche-freigehalten-werden-welche-sind-dies-1-2-11-004",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.11"
+  ]
+ },
+ {
+  "question_id": "1.2.11-005-B",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-1-2-11-005-b",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.11"
+  ]
+ },
+ {
+  "question_id": "1.2.11-107",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-verhalten-ist-richtig-1-2-11-107",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.11"
+  ]
+ },
+ {
+  "question_id": "1.2.11-109",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/in-welchen-faellen-duerfen-sie-in-eine-kreuzung-nicht-einfahren-obwohl-sie-vorfahrt-haben-1-2-11-109",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.11"
+  ]
+ },
+ {
+  "question_id": "1.2.11-113-M",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wann-duerfen-sie-losfahren-1-2-11-113-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.11"
+  ]
+ },
+ {
+  "question_id": "1.2.12-109",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/in-welchem-bereich-vor-und-hinter-kreuzungen-und-einmuendungen-ist-das-parken-verboten-1-2-12-109",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.12"
+  ]
+ },
+ {
+  "question_id": "1.2.12-118",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-fahrzeuge-duerfen-neben-anderen-fahrzeugen-in-zweiter-reihe-halten-1-2-12-118",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.12"
+  ]
+ },
+ {
+  "question_id": "1.2.12-120-M",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wer-haelt-falsch-1-2-12-120-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.12"
+  ]
+ },
+ {
+  "question_id": "1.2.12-129",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/rechts-neben-ihrer-fahrbahn-verlaeuft-ein-radweg-wie-viel-meter-vor-und-hinter-einer-kreuzung-duerfen-sie-nicht-parken-1-2-12-129",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.12"
+  ]
+ },
+ {
+  "question_id": "1.2.12-130",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/rechts-neben-ihrer-fahrbahn-verlaeuft-ein-radweg-wie-viel-meter-vor-und-hinter-einer-einmuendung-duerfen-sie-nicht-parken-1-2-12-130",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.12"
+  ]
+ },
+ {
+  "question_id": "1.2.16-001",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-muessen-sie-rechnen-wenn-sie-warnblinklicht-sehen-1-2-16-001",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.16"
+  ]
+ },
+ {
+  "question_id": "1.2.17-101",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-kann-auch-mit-abblendlicht-der-gegenverkehr-geblendet-werden-1-2-17-101",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.17"
+  ]
+ },
+ {
+  "question_id": "1.2.19-001",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/an-einem-bahnuebergang-schwenkt-ein-bahnbediensteter-eine-weiss-rot-weisse-fahne-was-bedeutet-dies-1-2-19-001",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.19"
+  ]
+ },
+ {
+  "question_id": "1.2.19-003",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-naehern-sich-einem-bahnuebergang-mit-blinklichtanlage-und-halbschranke-das-rote-blinklicht-leuchtet-auf-die-halbschranke-ist-noch-geoeffnet-wie-verhalten-sie-sich-1-2-19-003",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.19"
+  ]
+ },
+ {
+  "question_id": "1.2.19-005",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-naehern-sich-einem-bahnuebergang-dessen-schranken-geoeffnet-sind-wie-verhalten-sie-sich-1-2-19-005",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.19"
+  ]
+ },
+ {
+  "question_id": "1.2.19-106-B",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-hier-1-2-19-106-b",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.19"
+  ]
+ },
+ {
+  "question_id": "1.2.20-001",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/an-einer-strassenbahnhaltestelle-steigen-fahrgaeste-auf-der-fahrbahn-ein-und-aus-wie-verhalten-sie-sich-wenn-sie-rechts-vorbeifahren-wollen-1-2-20-001",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.20"
+  ]
+ },
+ {
+  "question_id": "1.2.20-003",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-wenn-ein-bus-an-einer-haltestelle-haelt-und-warnblinklicht-eingeschaltet-ist-1-2-20-003",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.20"
+  ]
+ },
+ {
+  "question_id": "1.2.20-005",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/im-gegenverkehr-auf-derselben-fahrbahn-haelt-ein-linienbus-mit-eingeschalteter-warnblinkanlage-an-einer-haltestelle-wie-verhalten-sie-sich-1-2-20-005",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.20"
+  ]
+ },
+ {
+  "question_id": "1.2.20-101",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-naehern-sich-einem-linienbus-der-auf-ihrer-fahrbahn-in-gegenrichtung-an-einer-haltestelle-haelt-und-warnblinklicht-eingeschaltet-hat-worauf-stellen-sie-sich-ein-1-2-20-101",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.20"
+  ]
+ },
+ {
+  "question_id": "1.2.20-102",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-verhalten-ist-jetzt-richtig-1-2-20-102",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.20"
+  ]
+ },
+ {
+  "question_id": "1.2.20-104",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-naehern-sich-einem-linienbus-der-an-einer-haltestelle-angehalten-hat-worauf-muessen-sie-beim-vorbeifahren-achten-1-2-20-104",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.20"
+  ]
+ },
+ {
+  "question_id": "1.2.20-105",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-muessen-sie-sich-einstellen-1-2-20-105",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.20"
+  ]
+ },
+ {
+  "question_id": "1.2.20-106",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/alle-fahrzeuge-stehen-schon-einige-sekunden-an-der-kreuzung-wie-sollten-sie-sich-in-dieser-situation-verhalten-1-2-20-106",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.20"
+  ]
+ },
+ {
+  "question_id": "1.2.26-109",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-gegenueber-personen-welche-die-strasse-ueberqueren-in-die-sie-einbiegen-moechten-1-2-26-109",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.26"
+  ]
+ },
+ {
+  "question_id": "1.2.26-110-M",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-verhalten-ist-richtig-1-2-26-110-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.26"
+  ]
+ },
+ {
+  "question_id": "1.2.26-112",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/ein-fussgaengerueberweg-ist-verschneit-sichtbar-ist-nur-das-hinweiszeichen-fussgaengerueberweg-ein-fussgaenger-moechte-die-fahrbahn-ueberqueren-was-ist-richtig-1-2-26-112",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.26"
+  ]
+ },
+ {
+  "question_id": "1.2.34-002",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-haben-ein-geparktes-fahrzeug-beschaedigt-trotz-angemessener-wartezeit-ist-der-geschaedigte-nicht-erschienen-was-muessen-sie-tun-1-2-34-002",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.34"
+  ]
+ },
+ {
+  "question_id": "1.2.34-005",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/unter-welcher-notrufnummer-erreichen-sie-in-deutschland-die-polizei-und-den-rettungsdienst-1-2-34-005",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.34"
+  ]
+ },
+ {
+  "question_id": "1.2.34-102",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-kommen-als-erster-an-eine-unfallstelle-mit-verletzten-in-welcher-reihenfolge-gehen-sie-vor-1-2-34-102",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.34"
+  ]
+ },
+ {
+  "question_id": "1.2.36-002",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/ein-polizeibeamter-regelt-den-verkehr-auf-einer-kreuzung-an-der-vorfahrtregelnde-verkehrszeichen-aufgestellt-sind-was-gilt-1-2-36-002",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.36"
+  ]
+ },
+ {
+  "question_id": "1.2.36-005-B",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-verhalten-ist-richtig-1-2-36-005-b",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.36"
+  ]
+ },
+ {
+  "question_id": "1.2.36-006-B",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-verhalten-ist-richtig-1-2-36-006-b",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.36"
+  ]
+ },
+ {
+  "question_id": "1.2.36-008",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/an-einem-direkt-vor-ihnen-fahrenden-polizeifahrzeug-leuchtet-bitte-folgen-auf-welche-bedeutung-hat-dies-1-2-36-008",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.36"
+  ]
+ },
+ {
+  "question_id": "1.2.37-004-B",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/die-ampel-zeigt-gelbes-blinklicht-welches-verhalten-ist-richtig-1-2-37-004-b",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.37"
+  ]
+ },
+ {
+  "question_id": "1.2.37-007",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-bei-dieser-ampel-mit-gruenpfeilschild-erlaubt-1-2-37-007",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.37"
+  ]
+ },
+ {
+  "question_id": "1.2.37-016",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-wollen-an-dieser-ampel-mit-gruenpfeilschild-nach-rechts-abbiegen-welches-verhalten-ist-richtig-1-2-37-016",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.37"
+  ]
+ },
+ {
+  "question_id": "1.2.38-001",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/es-naehert-sich-ein-fahrzeug-mit-blauem-blinklicht-und-einsatzhorn-wie-verhalten-sie-sich-1-2-38-001",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.38"
+  ]
+ },
+ {
+  "question_id": "1.2.38-002",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-hoeren-ein-einsatzhorn-welche-fragen-muessen-sie-sich-in-diesem-moment-stellen-1-2-38-002",
+   "https://www.fahrschule.de/Fragenkatalog/1.2.38"
+  ]
+ },
+ {
+  "question_id": "1.3.01-055-M",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-richtig-1-3-01-055-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.3.01"
+  ]
+ },
+ {
+  "question_id": "1.3.01-101-M",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wer-muss-warten-1-3-01-101-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.3.01"
+  ]
+ },
+ {
+  "question_id": "1.3.01-115",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-verhalten-ist-richtig-1-3-01-115",
+   "https://www.fahrschule.de/Fragenkatalog/1.3.01"
+  ]
+ },
+ {
+  "question_id": "1.3.01-121-M",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-verhalten-ist-richtig-1-3-01-121-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.3.01"
+  ]
+ },
+ {
+  "question_id": "1.3.01-122-M",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-verhalten-ist-richtig-1-3-01-122-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.3.01"
+  ]
+ },
+ {
+  "question_id": "1.3.01-123-M",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-verhalten-ist-richtig-1-3-01-123-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.3.01"
+  ]
+ },
+ {
+  "question_id": "1.3.01-124-M",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-verhalten-ist-richtig-1-3-01-124-m",
+   "https://www.fahrschule.de/Fragenkatalog/1.3.01"
+  ]
+ },
+ {
+  "question_id": "1.4.40-002",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-bei-diesem-verkehrszeichen-beruecksichtigen-1-4-40-002",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.40-004",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-bei-diesem-verkehrszeichen-1-4-40-004",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.40-005",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-sehen-dieses-verkehrszeichen-womit-muessen-sie-rechnen-1-4-40-005",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.40-008",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-weist-diese-kombination-von-verkehrszeichen-hin-1-4-40-008",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.40-107",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-bei-diesem-verkehrszeichen-1-4-40-107",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.40-133",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-weist-diese-verkehrszeichenkombination-hin-1-4-40-133",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.40-134",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-muessen-sie-bei-dieser-verkehrszeichenkombination-rechnen-1-4-40-134",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.40-136",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-erwartet-sie-bei-dieser-verkehrszeichenkombination-1-4-40-136",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.40-138",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-sollten-sie-bei-einer-so-gekennzeichneten-gefahrenstelle-vermeiden-1-4-40-138",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.40-139",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-weist-diese-verkehrszeichenkombination-hin-1-4-40-139",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.40-140",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-haben-sie-bei-dieser-verkehrszeichenkombination-zu-beachten-1-4-40-140",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.40-141",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-haben-sie-bei-dieser-verkehrszeichenkombination-zu-beachten-1-4-40-141",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.40-145",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-muessen-sie-bei-dieser-verkehrszeichenkombination-rechnen-1-4-40-145",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.40-146",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-weist-diese-verkehrszeichenkombination-hin-1-4-40-146",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.40-155",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-weist-dieses-verkehrszeichen-hin-1-4-40-155",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.40"
+  ]
+ },
+ {
+  "question_id": "1.4.41-005",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-bei-diesem-verkehrszeichen-1-4-41-005",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-010",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-bei-diesem-verkehrszeichen-beachten-1-4-41-010",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-013",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-bei-diesem-verkehrszeichen-beachten-1-4-41-013",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-014",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-haben-sie-bei-diesem-verkehrszeichen-zu-beachten-1-4-41-014",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-016",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-bei-diesen-verkehrszeichen-erlaubt-1-4-41-016",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-102",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-bei-diesem-verkehrszeichen-1-4-41-102",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-128",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-bei-diesem-verkehrszeichen-1-4-41-128",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-132",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-weist-dieses-verkehrszeichen-hin-1-4-41-132",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-142",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-bei-diesen-verkehrszeichen-zu-beachten-1-4-41-142",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-143",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-bei-diesen-verkehrszeichen-zu-beachten-1-4-41-143",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-144",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-haben-sie-sich-bei-dieser-verkehrszeichen-kombination-zu-verhalten-1-4-41-144",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-148",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-fahrzeuge-duerfen-diese-strasse-benutzen-1-4-41-148",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-150",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-muessen-sie-sich-bei-diesem-verkehrszeichen-verhalten-1-4-41-150",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-151",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-weist-dieses-verkehrszeichen-hin-1-4-41-151",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-155",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-muessen-sie-sich-bei-diesem-verkehrszeichen-verhalten-1-4-41-155",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-157",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-muessen-sie-sich-in-dieser-verkehrssituation-verhalten-1-4-41-157",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-158",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-befahren-eine-vorfahrtstrasse-welches-verkehrszeichen-beendet-ihre-vorfahrt-1-4-41-158",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.41-166",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-auf-dieser-vorfahrtstrasse-zu-beachten-1-4-41-166",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.41"
+  ]
+ },
+ {
+  "question_id": "1.4.42-101",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-verkehrszeichen-gibt-an-der-naechsten-kreuzung-vorfahrt-1-4-42-101",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.42"
+  ]
+ },
+ {
+  "question_id": "1.4.42-106",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-endet-hier-1-4-42-106",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.42"
+  ]
+ },
+ {
+  "question_id": "1.4.42-129",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-fahren-mit-tagfahrlicht-in-einen-so-gekennzeichneten-beleuchteten-tunnel-wie-verhalten-sie-sich-1-4-42-129",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.42"
+  ]
+ },
+ {
+  "question_id": "1.4.42-130",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-weist-dieses-verkehrszeichen-hin-1-4-42-130",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.42"
+  ]
+ },
+ {
+  "question_id": "1.4.42-131",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-bei-diesem-verkehrszeichen-zu-tun-1-4-42-131",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.42"
+  ]
+ },
+ {
+  "question_id": "1.4.42-134",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-bedeutet-dieses-verkehrszeichen-1-4-42-134",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.42"
+  ]
+ },
+ {
+  "question_id": "1.4.42-137",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-verhalten-ist-auf-strassen-mit-solchen-schutzstreifen-fuer-radfahrer-richtig-1-4-42-137",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.42"
+  ]
+ },
+ {
+  "question_id": "1.4.42-140",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-gilt-nach-diesem-verkehrszeichen-1-4-42-140",
+   "https://www.fahrschule.de/Fragenkatalog/1.4.42"
+  ]
+ },
+ {
+  "question_id": "1.5.01-001",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-muessen-sie-im-interesse-der-umweltschonung-achten-1-5-01-001",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-003",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muss-regelmaessig-gewartet-werden-um-zu-hohen-kraftstoffverbrauch-und-uebermaessigen-schadstoffausstoss-zu-vermeiden-1-5-01-003",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-005",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wann-sollten-sie-den-motor-abstellen-um-kraftstoff-zu-sparen-und-die-umweltbelastung-zu-vermindern-1-5-01-005",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-008",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/an-einem-fahrzeug-sind-motor-und-schalldaempfer-frisiert-welche-folgen-kann-das-haben-1-5-01-008",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-009",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-kann-man-den-laerm-verringern-der-durch-ein-fahrzeug-verursacht-wird-1-5-01-009",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-011",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-kann-man-bei-gleichbleibender-geschwindigkeit-kraftstoffsparend-fahren-1-5-01-011",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-012",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/in-welchem-drehzahlbereich-hat-der-motor-den-geringeren-kraftstoffverbrauch-1-5-01-012",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-013",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-muessen-wegen-geschlossener-bahnschranken-warten-wodurch-koennen-sie-nun-die-umwelt-schonen-und-kraftstoff-sparen-1-5-01-013",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-015",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-sollten-sie-tun-um-die-umwelt-zu-schonen-1-5-01-015",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-102",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-kann-beim-fahren-eine-vermeidbare-laermbelaestigung-entstehen-1-5-01-102",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-103",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-soll-man-schalten-um-besonders-umweltbewusst-und-sparsam-zu-fahren-1-5-01-103",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-104",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-fuer-umweltschonendes-und-energiesparendes-fahren-wichtig-1-5-01-104",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-106",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-wird-kraftstoff-verschwendet-und-die-umwelt-belastet-1-5-01-106",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-108",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-weist-auf-ueberhoehten-kraftstoffverbrauch-wegen-starkem-verschleiss-oder-falscher-einstellung-des-motors-hin-1-5-01-108",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-109",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-fahrweise-fuehrt-zu-hohem-kraftstoffverbrauch-1-5-01-109",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-112",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-lassen-sich-mit-weniger-kraftstoff-mehr-kilometer-fahren-1-5-01-112",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-116",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-erreichen-sie-einen-guenstigen-kraftstoffverbrauch-und-geringen-schadstoffausstoss-1-5-01-116",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-117",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/andere-verkehrsteilnehmer-machen-sie-auf-anhaltend-starkes-qualmen-ihres-auspuffs-aufmerksam-was-muessen-sie-tun-1-5-01-117",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-119",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-sollten-sie-nach-dem-starten-des-fahrzeuges-tun-1-5-01-119",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-120",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-koennen-sie-kraftstoff-sparen-1-5-01-120",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.5.01-123",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wann-ist-es-sinnvoll-einen-verbrennungsmotor-abzustellen-1-5-01-123",
+   "https://www.fahrschule.de/Fragenkatalog/1.5.01"
+  ]
+ },
+ {
+  "question_id": "1.7.01-003",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-wird-die-groesse-der-fliehkraft-in-kurven-beeinflusst-1-7-01-003",
+   "https://www.fahrschule.de/Fragenkatalog/1.7.01"
+  ]
+ },
+ {
+  "question_id": "2.1.01-001",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-kann-in-kurven-zum-schleudern-fuehren-2-1-01-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.01"
+  ]
+ },
+ {
+  "question_id": "2.1.01-003",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-kann-in-kurven-zum-schleudern-fuehren-2-1-01-003",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.01"
+  ]
+ },
+ {
+  "question_id": "2.1.01-005-B",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-hier-wenn-der-weisse-pkw-nicht-stehen-bleibt-2-1-01-005-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.01"
+  ]
+ },
+ {
+  "question_id": "2.1.01-101",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-kann-eine-gefaehrdung-entstehen-2-1-01-101",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.01"
+  ]
+ },
+ {
+  "question_id": "2.1.02-004",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-jetzt-richtig-2-1-02-004",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.02"
+  ]
+ },
+ {
+  "question_id": "2.1.03-001",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-muessen-sie-rechnen-wenn-sie-mit-hoher-geschwindigkeit-auf-dem-linken-fahrstreifen-einer-autobahn-fahren-2-1-03-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-002",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wann-besteht-die-gefahr-dass-ein-motorrad-bei-hoher-geschwindigkeit-seitlich-versetzt-wird-2-1-03-002",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-003",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-muessen-sie-sich-einstellen-wenn-es-nach-laengerer-trockenheit-anfaengt-zu-regnen-2-1-03-003",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-004",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-kommen-unerwartet-auf-ein-strassenstueck-mit-rollsplitt-wie-verhalten-sie-sich-2-1-03-004",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-005",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-kann-eintreten-wenn-sie-eine-linkskurve-nahe-der-markierten-mittellinie-durchfahren-2-1-03-005",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-007",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-gefahren-bestehen-auf-nassem-kopfsteinpflaster-2-1-03-007",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-009",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-muessen-sie-bei-regen-besonders-achten-2-1-03-009",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-012",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-kann-in-kurven-sturzgefahr-entstehen-2-1-03-012",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-013",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-kann-in-kurven-sturzgefahr-entstehen-2-1-03-013",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-014",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wann-muessen-sie-die-bremsen-besonders-vorsichtig-betaetigen-2-1-03-014",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-017-B",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-kann-das-ueberholen-hier-gefaehrlich-sein-2-1-03-017-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-018",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-muessen-sie-sich-verhalten-wenn-ihr-fahrzeug-von-starkem-seitenwind-erfasst-wird-2-1-03-018",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-020",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wann-kann-starker-seitenwind-besonders-gefaehrlich-werden-2-1-03-020",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-021-B",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-muessen-sie-hier-rechnen-2-1-03-021-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-022-B",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/es-herrscht-starker-seitenwind-von-rechts-wann-sind-sie-beim-ueberholen-besonders-gefaehrdet-2-1-03-022-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-023",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-muessen-sie-bei-starkem-regen-die-geschwindigkeit-verringern-2-1-03-023",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-024-B",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-beeintraechtigt-hier-die-verkehrssicherheit-2-1-03-024-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-027",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-besonderheiten-ergeben-sich-beim-befahren-von-alleen-2-1-03-027",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-030",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-muessen-sie-sich-hier-darauf-einstellen-anhalten-zu-muessen-2-1-03-030",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-102",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wozu-fuehrt-aquaplaning-wasserglaette-2-1-03-102",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-109",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-moechten-ausserhalb-geschlossener-ortschaften-auf-einer-schmalen-allee-ueberholen-worauf-muessen-sie-besonders-achten-2-1-03-109",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-110",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-in-dieser-situation-beachten-2-1-03-110",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-112",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-fahren-in-einer-gruppe-mit-mehreren-kraftraedern-welches-verhalten-verringert-unfallgefahren-2-1-03-112",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-113",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wo-besteht-bei-lenk-oder-bremsvorgaengen-erhoehte-sturzgefahr-2-1-03-113",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-114",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/von-nassen-fahrbahnmarkierungen-geht-eine-erhoehte-sturzgefahr-aus-wie-kann-man-diese-sturzgefahr-verringern-2-1-03-114",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.03-118",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/die-anzeige-fuer-das-elektronische-stabilitaetsprogramm-esp-hat-mehrfach-geleuchtet-wie-verhalten-sie-sich-in-dieser-situation-richtig-2-1-03-118",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.03"
+  ]
+ },
+ {
+  "question_id": "2.1.04-001",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-erkennen-nachts-auf-einer-landstrasse-fussgaenger-auf-ihrer-seite-wie-verhalten-sie-sich-wenn-sie-durch-ein-entgegenkommendes-fahrzeug-geblendet-werden-2-1-04-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.04"
+  ]
+ },
+ {
+  "question_id": "2.1.04-101",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/bei-dunkelheit-blendet-ein-entgegenkommendes-fahrzeug-nicht-ab-was-koennen-sie-tun-um-noch-einigermassen-sehen-zu-koennen-2-1-04-101",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.04"
+  ]
+ },
+ {
+  "question_id": "2.1.04-105",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-befahren-eine-allee-mit-schmaler-fahrbahn-was-muessen-sie-beachten-2-1-04-105",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.04"
+  ]
+ },
+ {
+  "question_id": "2.1.05-001",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-fahren-schon-lange-mit-hoeherer-geschwindigkeit-welche-auswirkungen-kann-dies-haben-2-1-05-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.05"
+  ]
+ },
+ {
+  "question_id": "2.1.05-004",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wann-besteht-die-gefahr-dass-die-eigene-geschwindigkeit-unterschaetzt-wird-2-1-05-004",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.05"
+  ]
+ },
+ {
+  "question_id": "2.1.05-005",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-kann-zu-einer-gefaehrlichen-unterschaetzung-der-eigenen-geschwindigkeit-fuehren-2-1-05-005",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.05"
+  ]
+ },
+ {
+  "question_id": "2.1.05-006",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-naehern-sich-mit-hoher-geschwindigkeit-einer-engen-linkskurve-warum-muessen-sie-bereits-vor-der-kurve-die-geschwindigkeit-vermindern-2-1-05-006",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.05"
+  ]
+ },
+ {
+  "question_id": "2.1.05-007-B",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-muessen-sie-sich-verhalten-2-1-05-007-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.05"
+  ]
+ },
+ {
+  "question_id": "2.1.05-102",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-sollten-sie-jetzt-verzoegern-2-1-05-102",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.05"
+  ]
+ },
+ {
+  "question_id": "2.1.05-103",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wo-muessen-sie-mit-ploetzlich-auftretenden-gefaehrlichen-situationen-rechnen-2-1-05-103",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.05"
+  ]
+ },
+ {
+  "question_id": "2.1.05-104-M",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-muessen-sie-hier-ihre-geschwindigkeit-verringern-2-1-05-104-m",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.05"
+  ]
+ },
+ {
+  "question_id": "2.1.05-106-M",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-muessen-sie-hier-ihre-geschwindigkeit-verringern-und-aeusserst-rechts-fahren-2-1-05-106-m",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.05"
+  ]
+ },
+ {
+  "question_id": "2.1.06-002",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-kann-es-gefaehrlich-sein-wenn-sie-als-letzter-einer-kolonne-sofort-ueberholen-nachdem-der-gegenverkehr-gerade-abgerissen-ist-2-1-06-002",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.06"
+  ]
+ },
+ {
+  "question_id": "2.1.06-003-B",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-beachten-wenn-sie-ueberholen-wollen-2-1-06-003-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.06"
+  ]
+ },
+ {
+  "question_id": "2.1.06-004-B",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/duerfen-sie-auf-dieser-autobahn-den-schwarzen-pkw-rechts-ueberholen-2-1-06-004-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.06"
+  ]
+ },
+ {
+  "question_id": "2.1.06-006-B",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/der-ueberholende-hat-sich-offensichtlich-verschaetzt-was-muessen-sie-tun-2-1-06-006-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.06"
+  ]
+ },
+ {
+  "question_id": "2.1.06-009",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-duerfen-sie-hier-nicht-ueberholen-2-1-06-009",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.06"
+  ]
+ },
+ {
+  "question_id": "2.1.06-010",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-werden-ueberholt-und-der-gegenverkehr-kommt-gefaehrlich-nahe-trotzdem-setzt-das-andere-fahrzeug-den-ueberholvorgang-fort-wie-verhalten-sie-sich-2-1-06-010",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.06"
+  ]
+ },
+ {
+  "question_id": "2.1.06-019-M",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-duerfen-sie-in-dieser-situation-nicht-ueberholen-2-1-06-019-m",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.06"
+  ]
+ },
+ {
+  "question_id": "2.1.06-022-M",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-muessen-sie-den-ueberholvorgang-abbrechen-2-1-06-022-m",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.06"
+  ]
+ },
+ {
+  "question_id": "2.1.06-025-M",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-jetzt-richtig-2-1-06-025-m",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.06"
+  ]
+ },
+ {
+  "question_id": "2.1.07-002-B",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-muessen-sie-auf-diesem-autobahnparkplatz-rechnen-2-1-07-002-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.07"
+  ]
+ },
+ {
+  "question_id": "2.1.07-004-B",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-wenn-sie-geradeaus-weiterfahren-wollen-2-1-07-004-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.07"
+  ]
+ },
+ {
+  "question_id": "2.1.07-006-B",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-naehern-sich-den-abgebildeten-fahrzeugen-wie-verhalten-sie-sich-2-1-07-006-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.07"
+  ]
+ },
+ {
+  "question_id": "2.1.07-007-M",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-sollten-sie-in-dieser-situation-rechnen-2-1-07-007-m",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.07"
+  ]
+ },
+ {
+  "question_id": "2.1.07-008-M",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/der-weisse-pkw-moechte-nach-links-abbiegen-wie-verhalten-sie-sich-richtig-wenn-der-pkw-nicht-anhaelt-2-1-07-008-m",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.07"
+  ]
+ },
+ {
+  "question_id": "2.1.07-017",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-sollten-sie-hier-weiter-verzoegern-2-1-07-017",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.07"
+  ]
+ },
+ {
+  "question_id": "2.1.07-018",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-jetzt-richtig-2-1-07-018",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.07"
+  ]
+ },
+ {
+  "question_id": "2.1.07-021-M",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-jetzt-richtig-2-1-07-021-m",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.07"
+  ]
+ },
+ {
+  "question_id": "2.1.07-105",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-nach-einem-wildunfall-z-b-mit-einem-reh-tun-2-1-07-105",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.07"
+  ]
+ },
+ {
+  "question_id": "2.1.07-116",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-muessen-sie-sich-verhalten-2-1-07-116",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.07"
+  ]
+ },
+ {
+  "question_id": "2.1.07-204",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-fahren-in-eine-rechtskurve-ein-motorradfahrer-kommt-ihnen-mit-hoher-geschwindigkeit-entgegen-mit-welchen-gefahren-muessen-sie-rechnen-2-1-07-204",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.07"
+  ]
+ },
+ {
+  "question_id": "2.1.07-205",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/in-einer-schmalen-strasse-wollen-sie-in-einer-steigung-radfahrer-ueberholen-wie-verhalten-sie-sich-2-1-07-205",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.07"
+  ]
+ },
+ {
+  "question_id": "2.1.07-210-M",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-muessen-sie-rechnen-2-1-07-210-m",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.07"
+  ]
+ },
+ {
+  "question_id": "2.1.08-006-B",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-muessen-sie-sich-hier-verhalten-2-1-08-006-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.08"
+  ]
+ },
+ {
+  "question_id": "2.1.08-017",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-muessen-sie-in-dieser-ausfahrt-rechnen-2-1-08-017",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.08"
+  ]
+ },
+ {
+  "question_id": "2.1.08-019",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-muessen-sie-jetzt-verzoegern-2-1-08-019",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.08"
+  ]
+ },
+ {
+  "question_id": "2.1.08-020",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-muessen-sie-jetzt-die-geschwindigkeit-verringern-2-1-08-020",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.08"
+  ]
+ },
+ {
+  "question_id": "2.1.08-022",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-naehern-sich-diesen-fahrzeugen-wie-sollten-sie-sich-in-dieser-situation-verhalten-2-1-08-022",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.08"
+  ]
+ },
+ {
+  "question_id": "2.1.10-001",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-tun-wenn-sie-bei-einer-naechtlichen-fahrt-auf-freier-strecke-ermuedungserscheinungen-spueren-lidschwere-froesteln-ploetzliches-erschrecken-usw-2-1-10-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.10"
+  ]
+ },
+ {
+  "question_id": "2.1.10-003",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-gefahr-kann-bei-der-nutzung-von-fahrerassistenzsystemen-bestehen-2-1-10-003",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.10"
+  ]
+ },
+ {
+  "question_id": "2.1.10-006",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-richtig-wenn-sie-bei-einer-naechtlichen-fahrt-ermuedungserscheinungen-spueren-2-1-10-006",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.10"
+  ]
+ },
+ {
+  "question_id": "2.1.11-003",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/ein-langsamfahrer-hindert-sie-am-schnelleren-vorwaertskommen-was-ist-richtig-2-1-11-003",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.11"
+  ]
+ },
+ {
+  "question_id": "2.1.11-007",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/woran-erkennt-man-den-guten-fahrer-2-1-11-007",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.11"
+  ]
+ },
+ {
+  "question_id": "2.1.11-010",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/unmittelbar-bevor-sie-losfahren-moechten-haben-sie-sich-geaergert-und-sind-sehr-wuetend-wie-sollten-sie-sich-verhalten-2-1-11-010",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.11"
+  ]
+ },
+ {
+  "question_id": "2.1.11-011",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-sind-durch-eine-gefahrbremsung-nur-knapp-einem-verkehrsunfall-entgangen-ihre-haende-und-knie-zittern-ihr-fahrziel-ist-noch-weit-entfernt-was-sollten-sie-tun-2-1-11-011",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.11"
+  ]
+ },
+ {
+  "question_id": "2.1.11-111",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-wirkt-sich-umweltschonendes-fahren-im-allgemeinen-auch-auf-die-verkehrssicherheit-guenstig-aus-2-1-11-111",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.11"
+  ]
+ },
+ {
+  "question_id": "2.1.11-112",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/ein-pkw-ueberholt-leichtsinnig-ihre-kolonne-wegen-gegenverkehr-will-er-vor-ihrem-vordermann-einscheren-dieser-aergert-sich-und-macht-dicht-was-machen-sie-2-1-11-112",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.11"
+  ]
+ },
+ {
+  "question_id": "2.1.11-113",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/vor-ihnen-faehrt-ein-lastzug-der-rechts-blinkt-hinter-ihnen-draengelt-ein-ungeduldiger-pkw-fahrer-was-koennen-sie-tun-2-1-11-113",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.11"
+  ]
+ },
+ {
+  "question_id": "2.1.11-114",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/auf-einer-strasse-ausserhalb-geschlossener-ortschaften-faehrt-vor-ihnen-ein-pkw-etwas-langsamer-als-es-erlaubt-ist-sie-aergern-sich-ueber-den-langsameren-pkw-wie-verhalten-sie-sich-2-1-11-114",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.11"
+  ]
+ },
+ {
+  "question_id": "2.1.11-115",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-ursachen-fuehren-haeufig-bei-naechtlichen-freizeitfahrten-am-wochenende-zu-verkehrsunfaellen-2-1-11-115",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.11"
+  ]
+ },
+ {
+  "question_id": "2.1.11-116",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-sind-unter-zeitdruck-worauf-muessen-sie-achten-2-1-11-116",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.11"
+  ]
+ },
+ {
+  "question_id": "2.1.11-117",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wenn-jugendliche-bei-naechtlichen-freizeitfahrten-am-wochenende-ein-fahrzeug-fuehren-kommt-es-haeufig-zu-schweren-verkehrsunfaellen-welche-ursachen-koennen-dabei-eine-besondere-rolle-spielen-2-1-11-117",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.11"
+  ]
+ },
+ {
+  "question_id": "2.1.11-122",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-ueberholen-auf-einer-autobahn-von-hinten-naehert-sich-ein-pkw-mit-hoher-geschwindigkeit-lichthupe-und-eingeschaltetem-blinker-wie-verhalten-sie-sich-2-1-11-122",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.11"
+  ]
+ },
+ {
+  "question_id": "2.1.11-124",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-ueberholen-auf-der-autobahn-mehrere-fahrzeuge-hinter-ihnen-naht-ein-fahrzeug-mit-eingeschaltetem-blinker-und-lichthupe-wie-verhalten-sie-sich-2-1-11-124",
+   "https://www.fahrschule.de/Fragenkatalog/2.1.11"
+  ]
+ },
+ {
+  "question_id": "2.2.02-001",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-wollen-auf-einer-strasse-mit-einem-fahrstreifen-fuer-jede-richtung-nach-links-abbiegen-wo-muessen-sie-sich-einordnen-2-2-02-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.02"
+  ]
+ },
+ {
+  "question_id": "2.2.03-001",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/auf-der-fahrbahn-hat-sich-eine-breite-wasserlache-gebildet-wie-verhalten-sie-sich-2-2-03-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.03"
+  ]
+ },
+ {
+  "question_id": "2.2.03-023",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-fahren-bei-guter-sicht-auf-einer-gut-ausgebauten-strasse-innerhalb-welcher-strecke-muessen-sie-anhalten-koennen-2-2-03-023",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.03"
+  ]
+ },
+ {
+  "question_id": "2.2.03-107",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muss-man-beim-fahren-mit-winterreifen-m-s-besonders-beachten-2-2-03-107",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.03"
+  ]
+ },
+ {
+  "question_id": "2.2.03-303",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-haben-auf-einer-landstrasse-abgeblendet-innerhalb-welcher-strecke-muessen-sie-anhalten-koennen-2-2-03-303",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.03"
+  ]
+ },
+ {
+  "question_id": "2.2.03-304",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/fuer-welche-kraftfahrzeuge-gilt-auf-autobahnen-die-richtgeschwindigkeit-2-2-03-304",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.03"
+  ]
+ },
+ {
+  "question_id": "2.2.04-003",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welcher-abstand-zum-vorausfahrenden-fahrzeug-soll-ausserhalb-geschlossener-ortschaften-in-der-regel-mindestens-eingehalten-werden-2-2-04-003",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.04"
+  ]
+ },
+ {
+  "question_id": "2.2.05-007",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-fahren-auf-einer-strasse-ausserhalb-geschlossener-ortschaften-und-wollen-einen-pkw-ueberholen-wo-sollte-das-ueberholen-spaetestens-beendet-sein-2-2-05-007",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.05"
+  ]
+ },
+ {
+  "question_id": "2.2.05-010",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/weshalb-muessen-sie-jetzt-auf-den-rechten-fahrstreifen-wechseln-2-2-05-010",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.05"
+  ]
+ },
+ {
+  "question_id": "2.2.05-102-M",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-moechten-den-blauen-pkw-ueberholen-wie-verhalten-sie-sich-richtig-2-2-05-102-m",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.05"
+  ]
+ },
+ {
+  "question_id": "2.2.07-006",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-sollten-sie-sich-jetzt-verhalten-2-2-07-006",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.07"
+  ]
+ },
+ {
+  "question_id": "2.2.09-001",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wo-ist-das-wenden-verboten-2-2-09-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.09"
+  ]
+ },
+ {
+  "question_id": "2.2.09-006-M",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-in-dieser-situation-richtig-2-2-09-006-m",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.09"
+  ]
+ },
+ {
+  "question_id": "2.2.12-005",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wer-hat-an-dieser-parkluecke-vorrang-2-2-12-005",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.12"
+  ]
+ },
+ {
+  "question_id": "2.2.12-101-B",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/beide-pkws-wollen-hier-parken-wer-hat-vorrang-2-2-12-101-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.12"
+  ]
+ },
+ {
+  "question_id": "2.2.14-001",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-muessen-sie-ihr-motorrad-gegen-unbefugte-benutzung-sichern-2-2-14-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.14"
+  ]
+ },
+ {
+  "question_id": "2.2.14-002",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-wollen-ihr-motorrad-auf-dem-seitenstaender-abstellen-worauf-muessen-sie-achten-2-2-14-002",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.14"
+  ]
+ },
+ {
+  "question_id": "2.2.14-003",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-wollen-ihr-motorrad-auf-dem-hauptstaender-abstellen-worauf-muessen-sie-achten-2-2-14-003",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.14"
+  ]
+ },
+ {
+  "question_id": "2.2.14-004",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wo-soll-ein-motorrad-nicht-abgestellt-haupt-oder-seitenstaender-werden-2-2-14-004",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.14"
+  ]
+ },
+ {
+  "question_id": "2.2.14-005",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-vorsichtsmassnahmen-sind-beim-parken-des-motorrads-zu-beachten-2-2-14-005",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.14"
+  ]
+ },
+ {
+  "question_id": "2.2.14-006",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-wollen-ihr-motorrad-abstellen-worauf-muessen-sie-achten-2-2-14-006",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.14"
+  ]
+ },
+ {
+  "question_id": "2.2.14-101",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-muessen-sie-ihren-pkw-gegen-diebstahl-sichern-2-2-14-101",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.14"
+  ]
+ },
+ {
+  "question_id": "2.2.14-105",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-beim-ein-oder-aussteigen-von-kindern-richtig-2-2-14-105",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.14"
+  ]
+ },
+ {
+  "question_id": "2.2.14-106",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-sollten-sie-mitfahrer-vor-dem-aussteigen-hinweisen-2-2-14-106",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.14"
+  ]
+ },
+ {
+  "question_id": "2.2.15-001",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-erlaubt-wenn-ihr-motorrad-mit-motorschaden-liegen-geblieben-ist-2-2-15-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.15"
+  ]
+ },
+ {
+  "question_id": "2.2.15-103",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-wollen-mit-ihrem-pkw-einen-anderen-abschleppen-was-muessen-sie-wissen-2-2-15-103",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.15"
+  ]
+ },
+ {
+  "question_id": "2.2.15-104",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/ein-pkw-mit-bremskraftverstaerker-ist-mit-motorschaden-liegen-geblieben-was-ist-beim-abschleppen-richtig-2-2-15-104",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.15"
+  ]
+ },
+ {
+  "question_id": "2.2.15-106",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/in-welcher-entfernung-ist-das-warndreieck-aufzustellen-wenn-ein-fahrzeug-auf-einer-strasse-mit-schnellem-verkehr-liegen-geblieben-ist-2-2-15-106",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.15"
+  ]
+ },
+ {
+  "question_id": "2.2.15-108",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wann-muessen-sie-das-warnblinklicht-einschalten-2-2-15-108",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.15"
+  ]
+ },
+ {
+  "question_id": "2.2.15-113",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-haben-eine-panne-ausserhalb-geschlossener-ortschaft-ihr-kraftfahrzeug-steht-hinter-einer-kurve-auf-der-fahrbahn-was-ist-in-dieser-situation-richtig-2-2-15-113",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.15"
+  ]
+ },
+ {
+  "question_id": "2.2.17-002",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/ihr-motorrad-ist-mit-einem-nebelscheinwerfer-ausgeruestet-was-muessen-sie-hinsichtlich-der-beleuchtung-bei-nebel-beachten-2-2-17-002",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.17"
+  ]
+ },
+ {
+  "question_id": "2.2.17-004",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/bei-dunkelheit-faellt-ploetzlich-das-fernlicht-aus-weil-der-gluehfaden-durchgebrannt-ist-was-muessen-sie-tun-2-2-17-004",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.17"
+  ]
+ },
+ {
+  "question_id": "2.2.17-011",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/woran-koennen-sie-je-nach-kraftfahrzeug-erkennen-ob-das-fernlicht-eingeschaltet-ist-2-2-17-011",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.17"
+  ]
+ },
+ {
+  "question_id": "2.2.17-013",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/woran-koennen-sie-erkennen-ob-das-fernlicht-eingeschaltet-ist-2-2-17-013",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.17"
+  ]
+ },
+ {
+  "question_id": "2.2.17-104",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-koennen-sie-waehrend-der-fahrt-erkennen-ob-fernlicht-eingeschaltet-ist-2-2-17-104",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.17"
+  ]
+ },
+ {
+  "question_id": "2.2.17-105",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-gefahren-koennen-durch-falsche-betaetigung-einer-manuellen-leuchtweitenregelung-entstehen-2-2-17-105",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.17"
+  ]
+ },
+ {
+  "question_id": "2.2.17-107",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/duerfen-sie-bei-dunkelheit-nur-mit-begrenzungslicht-standlicht-fahren-2-2-17-107",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.17"
+  ]
+ },
+ {
+  "question_id": "2.2.17-405",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wann-muessen-sie-tagsueber-mit-eingeschaltetem-abblendlicht-oder-tagfahrleuchten-fahren-2-2-17-405",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.17"
+  ]
+ },
+ {
+  "question_id": "2.2.18-001",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-kommen-auf-der-autobahn-in-einen-stau-wie-verhalten-sie-sich-richtig-2-2-18-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.18"
+  ]
+ },
+ {
+  "question_id": "2.2.18-010",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-hoechstgeschwindigkeit-muss-in-den-fahrzeugpapieren-eingetragen-sein-um-autobahnen-benutzen-zu-duerfen-2-2-18-010",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.18"
+  ]
+ },
+ {
+  "question_id": "2.2.18-012",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-fahren-auf-einem-einfaedelungsstreifen-wie-verhalten-sie-sich-2-2-18-012",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.18"
+  ]
+ },
+ {
+  "question_id": "2.2.18-102",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-gilt-auf-autobahnen-2-2-18-102",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.18"
+  ]
+ },
+ {
+  "question_id": "2.2.21-001",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-auswirkungen-hat-der-soziusbetrieb-auf-das-fahrverhalten-eines-motorrades-2-2-21-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.21"
+  ]
+ },
+ {
+  "question_id": "2.2.21-002",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-wollen-auf-ihrem-motorrad-eine-person-mitnehmen-worauf-sollten-sie-vor-beginn-der-fahrt-achten-2-2-21-002",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.21"
+  ]
+ },
+ {
+  "question_id": "2.2.21-003",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-muessen-sie-achten-wenn-sie-einen-beifahrer-mitnehmen-wollen-2-2-21-003",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.21"
+  ]
+ },
+ {
+  "question_id": "2.2.21-006",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-wollen-auf-einem-mofa-ein-fuenfjaehriges-kind-mitnehmen-welche-sitzgelegenheiten-sind-dafuer-zulaessig-2-2-21-006",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.21"
+  ]
+ },
+ {
+  "question_id": "2.2.21-102",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-sind-mit-einem-lkw-mit-anhaenger-unterwegs-und-wollen-gefaelligkeitshalber-eine-person-mitnehmen-wo-duerfen-sie-diese-unterbringen-2-2-21-102",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.21"
+  ]
+ },
+ {
+  "question_id": "2.2.21-103",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wofuer-muessen-sie-vor-antritt-einer-fahrt-mit-ihrem-pkw-sorgen-2-2-21-103",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.21"
+  ]
+ },
+ {
+  "question_id": "2.2.21-104",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-duerfen-sie-in-ihrem-pkw-ein-kleinkind-mitnehmen-2-2-21-104",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.21"
+  ]
+ },
+ {
+  "question_id": "2.2.21-107",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-bei-der-verwendung-eines-kindersitzes-mit-pruefzeichen-zu-beachten-2-2-21-107",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.21"
+  ]
+ },
+ {
+  "question_id": "2.2.21-108",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-ist-es-gefaehrlich-sicherheitsgurte-nicht-anzulegen-2-2-21-108",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.21"
+  ]
+ },
+ {
+  "question_id": "2.2.21-113",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-bedeutet-dieser-warnhinweis-2-2-21-113",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.21"
+  ]
+ },
+ {
+  "question_id": "2.2.21-115",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-muessen-sie-achten-wenn-sie-ein-fahrzeug-mit-beifahrer-airbag-fahren-wollen-2-2-21-115",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.21"
+  ]
+ },
+ {
+  "question_id": "2.2.21-117",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-bei-kopfstuetzen-zu-beachten-2-2-21-117",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.21"
+  ]
+ },
+ {
+  "question_id": "2.2.21-120",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/duerfen-sie-auf-der-ladeflaeche-ihres-lkw-personen-befoerdern-2-2-21-120",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.21"
+  ]
+ },
+ {
+  "question_id": "2.2.22-001",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-sicherheitstechnischen-anpassungen-koennen-bei-beladung-eines-motorrads-erforderlich-sein-2-2-22-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.22"
+  ]
+ },
+ {
+  "question_id": "2.2.22-002",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-sollten-sie-beim-fahren-mit-gepaeck-besonders-achten-2-2-22-002",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.22"
+  ]
+ },
+ {
+  "question_id": "2.2.22-003",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wo-sollte-schweres-gepaeck-verstaut-werden-2-2-22-003",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.22"
+  ]
+ },
+ {
+  "question_id": "2.2.22-004",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-folgen-hat-falsche-beladung-auf-die-fahrstabilitaet-2-2-22-004",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.22"
+  ]
+ },
+ {
+  "question_id": "2.2.22-008",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-auswirkung-hat-eine-falsche-beladung-auf-die-fahrstabilitaet-eines-motorrads-2-2-22-008",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.22"
+  ]
+ },
+ {
+  "question_id": "2.2.22-101",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-bedeutung-haben-weisse-tafeln-mit-einem-schwarzen-a-an-einem-lkw-2-2-22-101",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.22"
+  ]
+ },
+ {
+  "question_id": "2.2.22-102",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-beruecksichtigen-wenn-sie-auf-dem-dach-ihres-pkws-gepaeck-befoerdern-wollen-2-2-22-102",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.22"
+  ]
+ },
+ {
+  "question_id": "2.2.22-103",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-muessen-sie-sich-einstellen-wenn-sie-auf-dem-dach-ihres-pkws-gepaeck-befoerdern-2-2-22-103",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.22"
+  ]
+ },
+ {
+  "question_id": "2.2.22-112",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/unter-welchen-bedingungen-darf-die-ladung-nach-vorne-ueber-das-fahrzeug-hinausragen-2-2-22-112",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.22"
+  ]
+ },
+ {
+  "question_id": "2.2.22-113",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/waehrend-einer-pause-stellen-sie-fest-dass-ein-zurrgurt-gerissen-ist-was-tun-sie-2-2-22-113",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.22"
+  ]
+ },
+ {
+  "question_id": "2.2.22-114",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/gelten-die-anforderungen-an-eine-ordnungsgemaesse-ladungssicherung-fuer-alle-kleintransporter-2-2-22-114",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.22"
+  ]
+ },
+ {
+  "question_id": "2.2.23-001",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-tritt-ein-wenn-sie-keine-gut-anliegende-kleidung-tragen-2-2-23-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-006",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-ist-das-tragen-eines-geeigneten-schutzhelms-vorgeschrieben-2-2-23-006",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-009",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-gegenstaende-gehoeren-zur-sicherheitsausruestung-fuer-motorradfahrer-2-2-23-009",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-010",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-soll-man-beim-motorradfahren-geeignete-stiefel-tragen-2-2-23-010",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-018",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-folgen-hat-ein-stark-zerkratztes-helmvisier-2-2-23-018",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-019",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-bei-der-kontrolle-des-bremslichts-richtig-2-2-23-019",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-020",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wo-duerfen-sie-gepaeck-am-motorrad-unterbringen-2-2-23-020",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-021",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-muessen-sie-sich-gegen-kopfverletzungen-schuetzen-2-2-23-021",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-026",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-gilt-fuer-die-anbringung-und-benutzung-von-rueckspiegeln-an-motorraedern-2-2-23-026",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-027",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-vorgeschrieben-wenn-die-haftpflichtversicherung-ihres-fahrzeugs-erloschen-ist-2-2-23-027",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-031",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-kann-dazu-fuehren-dass-sie-warnsignale-ueberhoeren-2-2-23-031",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-033",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-haben-ihr-zugelassenes-fahrzeug-verkauft-der-kaeufer-hat-bezahlt-was-muessen-sie-tun-2-2-23-033",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-038",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-als-zweiradfahrer-vor-antritt-der-fahrt-ueberpruefen-2-2-23-038",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-040",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-fahren-einen-pkw-und-waehrend-der-fahrt-klingelt-ihr-mobiltelefon-was-ist-hierbei-zu-beachten-wenn-sie-keine-freisprechanlage-haben-2-2-23-040",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-044",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-zu-erwarten-wenn-sie-beim-motorradfahren-keine-auffaellige-motorrad-sicherheitsbekleidung-tragen-2-2-23-044",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-045",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/weshalb-ist-das-tragen-einer-motorrad-sicherheitsbekleidung-waehrend-der-fahrt-dringend-geboten-2-2-23-045",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-051",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-sollten-sie-tun-damit-sie-als-motorradfahrer-tagsueber-besser-gesehen-werden-2-2-23-051",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-056",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-muessen-sie-rechnen-wenn-sie-beim-motorradfahren-keine-geeignete-motorradschutzkleidung-tragen-2-2-23-056",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-103",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-einstellen-wenn-sie-ein-fremdes-fahrzeug-fahren-wollen-2-2-23-103",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-105",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-sichert-man-einen-pkw-mit-automatischer-kraftuebertragung-gegen-wegrollen-2-2-23-105",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-106",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-haben-sie-sich-beim-rueckwaertsfahren-zu-verhalten-2-2-23-106",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-117",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/ihr-fahrzeug-ist-eingeschneit-was-muessen-sie-tun-bevor-sie-losfahren-2-2-23-117",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-118",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/ihr-fahrzeug-ist-eingeschneit-was-muessen-sie-tun-bevor-sie-losfahren-2-2-23-118",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-123",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-planen-eine-laengere-fahrt-mit-ihrem-kraftfahrzeug-was-sollten-sie-vor-fahrtantritt-am-kraftfahrzeug-pruefen-um-sich-selbst-und-andere-nicht-zu-gefaehrden-2-2-23-123",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-404",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-muessen-sie-sich-als-mofafahrer-kein-leichtmofa-gegen-kopfverletzungen-schuetzen-2-2-23-404",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-406",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wer-darf-ein-mobiltelefon-ohne-freisprecheinrichtung-waehrend-der-fahrt-nicht-benutzen-2-2-23-406",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-408",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-werden-sie-auf-dem-motorrad-fuer-andere-verkehrsteilnehmer-frueher-und-besser-sichtbar-2-2-23-408",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.23-409",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-gegenstaende-gehoeren-zu-ihrer-schutzbekleidung-beim-motorradfahren-2-2-23-409",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.23"
+  ]
+ },
+ {
+  "question_id": "2.2.30-101",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/auf-welche-zeit-erstreckt-sich-das-fahrverbot-an-sonn-und-feiertagen-2-2-30-101",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.30"
+  ]
+ },
+ {
+  "question_id": "2.2.30-102",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/fuer-welche-fahrzeuge-gilt-das-fahrverbot-an-sonn-und-feiertagen-2-2-30-102",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.30"
+  ]
+ },
+ {
+  "question_id": "2.2.34-002-M",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-jetzt-richtig-2-2-34-002-m",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.34"
+  ]
+ },
+ {
+  "question_id": "2.2.37-001-B",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-bedeutung-haben-diese-zeichen-fuer-sie-2-2-37-001-b",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.37"
+  ]
+ },
+ {
+  "question_id": "2.2.37-004",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-naehern-sich-einer-ampel-die-schon-laenger-gruen-zeigt-wie-verhalten-sie-sich-2-2-37-004",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.37"
+  ]
+ },
+ {
+  "question_id": "2.2.37-006",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/die-ampel-hat-gerade-auf-gelb-gewechselt-wie-verhalten-sie-sich-als-linksabbieger-2-2-37-006",
+   "https://www.fahrschule.de/Fragenkatalog/2.2.37"
+  ]
+ },
+ {
+  "question_id": "2.4.40-005",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-muessen-sie-sich-bei-diesem-verkehrszeichen-einstellen-2-4-40-005",
+   "https://www.fahrschule.de/Fragenkatalog/2.4.40"
+  ]
+ },
+ {
+  "question_id": "2.4.40-006",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-muessen-sie-sich-bei-diesem-verkehrszeichen-einstellen-2-4-40-006",
+   "https://www.fahrschule.de/Fragenkatalog/2.4.40"
+  ]
+ },
+ {
+  "question_id": "2.4.42-007",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-gilt-nach-diesem-verkehrszeichen-2-4-42-007",
+   "https://www.fahrschule.de/Fragenkatalog/2.4.42"
+  ]
+ },
+ {
+  "question_id": "2.5.01-002",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-koennen-sie-zur-vermeidung-von-laermbelaestigungen-tun-2-5-01-002",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-004",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-laesst-sich-kraftstoff-einsparen-2-5-01-004",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-005",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-kann-laerm-vermieden-werden-2-5-01-005",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-006",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-wird-vermeidbarer-laerm-verursacht-2-5-01-006",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-009",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-koennen-sie-nach-einem-kaltstart-die-umwelt-und-den-motor-schonen-2-5-01-009",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-010",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-kraftfahrzeuge-duerfen-in-die-abgebildete-umweltzone-2-5-01-010",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-102",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-ueber-katalysatoren-wissen-2-5-01-102",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-103",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/reifenverschleiss-belastet-die-umwelt-wodurch-kann-die-lebensdauer-von-reifen-verlaengert-werden-2-5-01-103",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-104",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-koennen-sie-kraftstoff-sparen-wenn-sie-ein-kraftfahrzeug-mit-automatischem-getriebe-fahren-2-5-01-104",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-105",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-koennen-sie-die-umweltbelastung-verringern-2-5-01-105",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-108",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-aus-gruenden-des-umweltschutzes-zu-unterlassen-2-5-01-108",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-109",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-verhalten-ist-umweltbewusst-2-5-01-109",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-112",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wozu-fuehrt-power-sound-im-auto-2-5-01-112",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-116",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wann-duerfen-sie-in-eine-umweltzone-einfahren-2-5-01-116",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-118",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/duerfen-sie-mit-ihrem-pkw-mit-ottomotor-ohne-feinstaub-plakette-in-eine-so-gekennzeichnete-umweltzone-einfahren-2-5-01-118",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-120",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/reifenabrieb-belastet-die-umwelt-wie-koennen-sie-diese-belastung-verringern-2-5-01-120",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.5.01-210",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/an-welchen-herstellerangaben-koennen-sie-erkennen-ob-ihr-kraftfahrzeug-umweltfreundlich-ist-2-5-01-210",
+   "https://www.fahrschule.de/Fragenkatalog/2.5.01"
+  ]
+ },
+ {
+  "question_id": "2.6.01-105",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-haben-einen-gebrauchten-pkw-gekauft-die-hauptuntersuchung-ist-neu-wann-ist-die-naechste-hauptuntersuchung-faellig-2-6-01-105",
+   "https://www.fahrschule.de/Fragenkatalog/2.6.01"
+  ]
+ },
+ {
+  "question_id": "2.6.02-005",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-veraenderungen-koennen-zum-erloeschen-der-betriebserlaubnis-fuehren-2-6-02-005",
+   "https://www.fahrschule.de/Fragenkatalog/2.6.02"
+  ]
+ },
+ {
+  "question_id": "2.6.02-018",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-lange-ist-das-versicherungskennzeichen-hoechstens-gueltig-2-6-02-018",
+   "https://www.fahrschule.de/Fragenkatalog/2.6.02"
+  ]
+ },
+ {
+  "question_id": "2.6.02-101",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wegen-tieferlegung-ihres-pkws-ist-eine-begutachtung-erforderlich-wann-muss-diese-erfolgen-2-6-02-101",
+   "https://www.fahrschule.de/Fragenkatalog/2.6.02"
+  ]
+ },
+ {
+  "question_id": "2.6.02-406",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-folgen-hat-ein-ungueltiges-versicherungskennzeichen-fuer-die-benutzung-eines-fahrzeugs-auf-oeffentlichen-strassen-2-6-02-406",
+   "https://www.fahrschule.de/Fragenkatalog/2.6.02"
+  ]
+ },
+ {
+  "question_id": "2.6.02-412",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-veraenderungen-am-fahrzeug-koennen-zum-erloeschen-der-betriebserlaubnis-fuehren-2-6-02-412",
+   "https://www.fahrschule.de/Fragenkatalog/2.6.02"
+  ]
+ },
+ {
+  "question_id": "2.6.03-101",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-viele-anhaenger-duerfen-hinter-einem-lkw-der-klasse-b-mitgefuehrt-werden-2-6-03-101",
+   "https://www.fahrschule.de/Fragenkatalog/2.6.03"
+  ]
+ },
+ {
+  "question_id": "2.6.03-102",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/auf-einer-strasse-mit-schlagloechern-kommt-ihr-anhaenger-ins-springen-wie-muessen-sie-sich-verhalten-2-6-03-102",
+   "https://www.fahrschule.de/Fragenkatalog/2.6.03"
+  ]
+ },
+ {
+  "question_id": "2.6.03-105",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-muessen-sie-achten-wenn-sie-hinter-ihrem-pkw-einen-anhaenger-mit-auflaufbremse-mitfuehren-wollen-2-6-03-105",
+   "https://www.fahrschule.de/Fragenkatalog/2.6.03"
+  ]
+ },
+ {
+  "question_id": "2.6.03-106",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-bezeichnet-man-als-anhaengelast-2-6-03-106",
+   "https://www.fahrschule.de/Fragenkatalog/2.6.03"
+  ]
+ },
+ {
+  "question_id": "2.6.06-101",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-beim-betrieb-von-fahrzeugen-hinsichtlich-der-fahrzeughoehe-beachten-2-6-06-101",
+   "https://www.fahrschule.de/Fragenkatalog/2.6.06"
+  ]
+ },
+ {
+  "question_id": "2.7.01-008",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/ihr-motorrad-ist-voll-beladen-wie-fahren-sie-auf-einer-langen-passstrasse-bergab-2-7-01-008",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-009",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wann-besteht-die-gefahr-dass-das-vorderrad-des-motorrads-von-der-fahrbahn-abhebt-2-7-01-009",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-014",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-wechselten-das-motorrad-zum-ersten-mal-fahren-sie-ein-motorrad-mit-verkleidung-was-ist-anders-2-7-01-014",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-018",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-ist-beim-mitfuehren-von-seitlich-angebrachten-koffern-oder-packtaschen-besonders-zu-achten-2-7-01-018",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-019",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-geschieht-wenn-man-bei-hoher-geschwindigkeit-in-einen-zu-niedrigen-gang-kommt-und-schnell-einkuppelt-2-7-01-019",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-020",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-vor-fahrtantritt-an-ihrem-motorrad-kontrollieren-2-7-01-020",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-022",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wann-ist-hoeherer-reifendruck-noetig-2-7-01-022",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-023",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-bedenken-wenn-sie-einen-beifahrer-mitnehmen-2-7-01-023",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-024",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muss-man-tun-um-bremsbereit-zu-sein-2-7-01-024",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-026",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-beim-befahren-von-kurven-in-gefaellstrecken-richtig-2-7-01-026",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-027",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-fahren-zuegig-in-eine-kurve-die-in-ihrem-verlauf-enger-wird-als-es-zunaechst-aussah-was-tun-sie-2-7-01-027",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-028",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-beim-aufbocken-mittelstaender-von-motorraedern-besonders-zu-beachten-2-7-01-028",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-029",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-ist-das-gebot-auf-sicht-zu-fahren-in-kurven-besonders-wichtig-2-7-01-029",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-031",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-kann-geschehen-wenn-ein-motorrad-stark-beschleunigt-wird-2-7-01-031",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-038",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/bestehen-unterschiede-in-der-wirkung-der-bremsen-2-7-01-038",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-039",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-geraten-unerwartet-auf-rollsplitt-welches-verhalten-ist-richtig-2-7-01-039",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-043",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-besondere-eigenschaft-von-scheibenbremsen-muessen-sie-bei-nasser-fahrbahn-beruecksichtigen-2-7-01-043",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-044",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-erhoeht-die-gefahr-bei-schneller-fahrt-aus-der-kurve-zu-fliegen-2-7-01-044",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-050",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-koennen-sie-tun-wenn-bei-ihrem-gespann-beiwagen-rechts-in-einer-rechtskurve-der-beiwagen-abhebt-2-7-01-050",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-052",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-haben-bisher-nur-solo-motorraeder-gefahren-jetzt-steigen-sie-auf-ein-gespann-um-beiwagen-rechts-ungebremst-was-ist-fahrtechnisch-anders-2-7-01-052",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-055",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-kann-geschehen-wenn-sie-ihr-motorrad-beim-anfahren-sehr-stark-beschleunigen-2-7-01-055",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-061",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wie-verhalten-sie-sich-wenn-ihr-motorrad-zu-pendeln-beginnt-2-7-01-061",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-062",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-fahren-ein-motorrad-mit-antiblockiersystem-abs-wie-fuehren-sie-eine-gefahrbremsung-durch-2-7-01-062",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-063",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wozu-koennen-fahrerassistenzsysteme-beitragen-2-7-01-063",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-064",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-muessen-sie-beachten-wenn-sie-in-einer-kurve-stark-bremsen-muessen-2-7-01-064",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-103",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-aendert-sich-durch-das-mitfuehren-eines-zweiachsigen-anhaengers-hinter-einem-pkw-2-7-01-103",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-113",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/beim-fahren-merken-sie-dass-ihr-pkw-stets-nach-links-zieht-welche-ursachen-sind-moeglich-2-7-01-113",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-114",
+  "removed": "2022-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wozu-neigt-ein-pkw-mit-vorderradantrieb-wenn-man-in-der-kurve-zu-viel-gas-gibt-2-7-01-114",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-126",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-soll-beim-befahren-eines-laengeren-gefaelles-nicht-die-kupplung-getreten-und-der-motor-gleichzeitig-ausgeschaltet-werden-2-7-01-126",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-132",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/an-ihrem-motorrad-treten-pendelbewegungen-auf-wodurch-koennen-diese-ausgeloest-worden-sein-2-7-01-132",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-140",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/ein-spurhalte-assistent-mit-lenkeingriff-kann-sie-beim-fahren-unterstuetzen-was-sollten-sie-beachten-2-7-01-140",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-148",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welches-fahrerassistenzsystem-bietet-ein-hohes-verkehrssicherheitspotenzial-2-7-01-148",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-307",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-bei-motorraedern-mit-herkoemmlichem-antiblockiersystem-abs-beim-bremsen-in-kurven-zu-beachten-2-7-01-307",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-308",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-kann-das-pendeln-eines-motorrads-beguenstigen-2-7-01-308",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.01-309",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wodurch-kann-das-pendeln-beim-motorradfahren-ausgeloest-werden-2-7-01-309",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.01"
+  ]
+ },
+ {
+  "question_id": "2.7.02-001",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-stellen-am-lenkkopflager-spiel-fest-was-ist-zu-tun-2-7-02-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-002",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/beim-bewegen-des-lenkers-stellen-sie-einen-rastpunkt-im-lenkkopflager-fest-was-ist-zu-tun-2-7-02-002",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-003",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wozu-kann-spiel-im-lenkkopflager-fuehren-2-7-02-003",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-005",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-kann-das-fahrverhalten-entscheidend-verschlechtern-2-7-02-005",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-006",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-stellen-an-ihrem-motorrad-ein-schlechtes-spurverhalten-fest-woran-kann-das-liegen-2-7-02-006",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-008",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/beim-ploetzlichen-gaswegnehmen-ohne-auszukuppeln-faehrt-ihr-motorrad-nicht-mehr-spurtreu-was-kann-die-ursache-hierfuer-sein-2-7-02-008",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-010",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-stellen-fest-dass-der-hebelweg-der-hydraulischen-vorderradbremse-ihres-motorrads-wesentlich-laenger-geworden-ist-was-muessen-sie-tun-2-7-02-010",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-012",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/die-spiegelhalterung-an-ihrem-motorrad-ist-lose-was-tun-sie-2-7-02-012",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-015",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-koennen-sie-am-reifen-kontrollieren-2-7-02-015",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-016",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/wann-muessen-bremsbelaege-erneuert-werden-2-7-02-016",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-017",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/gleich-nach-dem-losfahren-machen-sie-eine-bremsprobe-warum-2-7-02-017",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-019",
+  "removed": "2020-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/warum-muss-die-bremsfluessigkeit-nach-anweisung-des-fahrzeugherstellers-ausgetauscht-werden-2-7-02-019",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-021",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/worauf-muessen-sie-in-regelmaessigen-abstaenden-die-reifen-ihres-fahrzeugs-ueberpruefen-2-7-02-021",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-022",
+  "removed": "2021-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-folgen-kann-zu-hoher-oder-zu-niedriger-luftdruck-in-den-reifen-haben-2-7-02-022",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-023",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-sind-mit-einem-reifen-heftig-gegen-ein-hartes-hindernis-gefahren-was-muessen-sie-tun-2-7-02-023",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-024",
+  "removed": "2023-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-geschieht-wenn-sie-mit-wesentlich-zu-niedrigem-reifenluftdruck-fahren-2-7-02-024",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-025",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-kann-die-ursache-fuer-den-ausfall-eines-schlusslichtes-sein-2-7-02-025",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-026",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/die-kontrollleuchte-des-blinkers-blinkt-erheblich-schneller-als-ueblich-welche-ursache-kann-vorliegen-2-7-02-026",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-028",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/das-auspuffgeraeusch-ist-ploetzlich-lauter-als-normal-was-tun-sie-2-7-02-028",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-029",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/woran-kann-es-liegen-wenn-die-hupe-nicht-funktioniert-2-7-02-029",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-030",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/beim-bremsen-bemerken-sie-dass-ihr-fahrzeug-nach-rechts-zieht-wie-verhalten-sie-sich-2-7-02-030",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-032",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-profiltiefe-muessen-alle-reifen-ihres-fahrzeugs-am-hauptprofil-mindestens-aufweisen-2-7-02-032",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-103",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/das-lenkrad-laesst-sich-schwerer-als-normal-drehen-was-kann-die-ursache-dafuer-sein-2-7-02-103",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-112",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/die-bremsleuchten-sind-ohne-funktion-was-tun-sie-2-7-02-112",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-113",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/woran-koennen-sie-waehrend-der-fahrt-eine-defekte-blinkleuchte-erkennen-2-7-02-113",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-114",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/sie-fahren-bei-dunkelheit-mit-abblendlicht-entgegenkommende-blenden-auf-und-ab-was-kann-das-bedeuten-2-7-02-114",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-115",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/das-spiegelglas-des-linken-aussenspiegels-ist-gesprungen-was-tun-sie-2-7-02-115",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-120",
+  "removed": "2024-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/die-scheibenwischer-an-ihrem-pkw-funktionieren-nicht-was-kann-die-ursache-dafuer-sein-2-7-02-120",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-121",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/das-schloss-eines-sicherheitsgurtes-schliesst-nicht-was-tun-sie-2-7-02-121",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-122",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/der-sicherheitsgurt-rollt-sich-nicht-mehr-automatisch-auf-woran-kann-das-liegen-2-7-02-122",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-123",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/in-ihrem-pkw-flattert-das-lenkrad-waehrend-der-fahrt-woran-kann-das-liegen-2-7-02-123",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-124",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/woran-kann-es-liegen-wenn-sich-an-der-vorderachse-ein-reifen-einseitig-staerker-abnutzt-2-7-02-124",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-125",
+  "removed": "2023-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-kann-die-ursache-fuer-eine-uebermaessige-abnutzung-der-reifen-sein-2-7-02-125",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-126",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/waehrend-der-fahrt-zieht-ihr-fahrzeug-nach-rechts-woran-kann-das-liegen-2-7-02-126",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.02-137",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/der-sicherheitsgurt-fuer-den-beifahrer-ist-defekt-wie-muessen-sie-sich-verhalten-2-7-02-137",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.02"
+  ]
+ },
+ {
+  "question_id": "2.7.04-001",
+  "removed": "2025-04-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-sollten-sie-beim-nachfuellen-von-motoroel-beachten-2-7-04-001",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.04"
+  ]
+ },
+ {
+  "question_id": "2.7.06-113",
+  "removed": "2022-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/welche-funktion-uebernimmt-eine-adaptive-geschwindigkeitsregelanlage-bei-kraftfahrzeugen-2-7-06-113",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.06"
+  ]
+ },
+ {
+  "question_id": "2.7.10-102",
+  "removed": "2019-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/was-ist-nach-der-umruestung-auf-winterreifen-m-s-zu-beachten-2-7-10-102",
+   "https://www.fahrschule.de/Fragenkatalog/2.7.10"
+  ]
+ },
+ {
+  "question_id": "2.8.01-011",
+  "removed": "2021-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/aufgrund-mehrerer-verstoesse-innerhalb-der-probezeit-hat-die-behoerde-die-teilnahme-an-einem-aufbauseminar-angeordnet-der-fahranfaenger-kommt-dieser-anordnung-nicht-nach-womit-muss-er-jetzt-rechnen-2-8-01-011",
+   "https://www.fahrschule.de/Fragenkatalog/2.8.01"
+  ]
+ },
+ {
+  "question_id": "2.8.01-012",
+  "removed": "2024-10-01",
+  "sources": [
+   "https://www.fuehrerschein-bestehen.de/Erklaerungen/womit-muss-ein-fahrerlaubnisbewerber-rechnen-wenn-er-beim-fahren-ohne-fahrerlaubnis-erwischt-wird-2-8-01-012",
+   "https://www.fahrschule.de/Fragenkatalog/2.8.01"
+  ]
+ }
+]
