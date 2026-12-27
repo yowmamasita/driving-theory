@@ -11148,11 +11148,11 @@ This traffic sign warns of strong crosswinds and that your vehicle could be disp
 
 **You are driving on a road with one lane in each direction. Which roadsign indicates that you must always give way to oncoming traffic?**
 
-![Question Image](images/1_4_40-013.png)
+![Question Image](images/1_4_40-013_1.png)
 
-![Question Image](images/1_4_40-013.png)
+![Question Image](images/1_4_40-013_2.png)
 
-![Question Image](images/1_4_40-013.png)
+![Question Image](images/1_4_40-013_3.png)
 
 **Options:**
 - A. 
@@ -12438,11 +12438,11 @@ In order not to obstruct the traffic behind you when turning left, you must move
 
 **You are travelling on a main road. Which road sign ends your right of way?**
 
-![Question Image](images/1_4_41-031.png)
+![Question Image](images/1_4_41-031_1.png)
 
-![Question Image](images/1_4_41-031.png)
+![Question Image](images/1_4_41-031_2.png)
 
-![Question Image](images/1_4_41-031.png)
+![Question Image](images/1_4_41-031_3.png)
 
 **Options:**
 - A. 
@@ -12468,11 +12468,11 @@ If you have previously been driving on a priority road, the traffic sign “Give
 
 **Which of the following rules of the road requires you to stop before turning right?**
 
-![Question Image](images/1_4_41-032.png)
+![Question Image](images/1_4_41-032_1.png)
 
-![Question Image](images/1_4_41-032.png)
+![Question Image](images/1_4_41-032_2.png)
 
-![Question Image](images/1_4_41-032.png)
+![Question Image](images/1_4_41-032_3.png)
 
 **Options:**
 - A. 
@@ -12498,11 +12498,11 @@ The “green arrow” next to the red traffic light signals that you can turn ri
 
 **Which road sign forbids you from entering the signposted area?**
 
-![Question Image](images/1_4_41-033.png)
+![Question Image](images/1_4_41-033_1.png)
 
-![Question Image](images/1_4_41-033.png)
+![Question Image](images/1_4_41-033_2.png)
 
-![Question Image](images/1_4_41-033.png)
+![Question Image](images/1_4_41-033_3.png)
 
 **Options:**
 - A. 
@@ -13578,11 +13578,11 @@ You have to flash to indicate the change in driving direction.
 
 **Which road sign indicates that turning around is not allowed?**
 
-![Question Image](images/1_4_41-174.png)
+![Question Image](images/1_4_41-174_1.png)
 
-![Question Image](images/1_4_41-174.png)
+![Question Image](images/1_4_41-174_2.png)
 
-![Question Image](images/1_4_41-174.png)
+![Question Image](images/1_4_41-174_3.png)
 
 **Options:**
 - A. 
@@ -13613,11 +13613,11 @@ This traffic sign tells you that you are on a highway. U-turns are strictly proh
 
 **From which road sign onwards may you not exceed a permissible maximum speed of 60 km/h?**
 
-![Question Image](images/1_4_41-175.png)
+![Question Image](images/1_4_41-175_1.png)
 
-![Question Image](images/1_4_41-175.png)
+![Question Image](images/1_4_41-175_2.png)
 
-![Question Image](images/1_4_41-175.png)
+![Question Image](images/1_4_41-175_3.png)
 
 **Options:**
 - A. 
@@ -13745,11 +13745,11 @@ At intersections and junctions with “right before left” regulation, especial
 
 **From which road sign onwards are you only allowed to drive at walking speed?**
 
-![Question Image](images/1_4_42-011.png)
+![Question Image](images/1_4_42-011_1.png)
 
-![Question Image](images/1_4_42-011.png)
+![Question Image](images/1_4_42-011_2.png)
 
-![Question Image](images/1_4_42-011.png)
+![Question Image](images/1_4_42-011_3.png)
 
 **Options:**
 - A. 
@@ -13772,11 +13772,11 @@ In a traffic-calmed area, you may only drive your vehicle at walking speed, as y
 
 **At which traffic sign at the next junction do you generally have right of way?**
 
-![Question Image](images/1_4_42-012.png)
+![Question Image](images/1_4_42-012_1.png)
 
-![Question Image](images/1_4_42-012.png)
+![Question Image](images/1_4_42-012_2.png)
 
-![Question Image](images/1_4_42-012.png)
+![Question Image](images/1_4_42-012_3.png)
 
 **Options:**
 - A. 

@@ -79,6 +79,37 @@ class QuestionIntroTests(unittest.TestCase):
         self.assertEqual(question['question_text'], "What risks must you be aware of?\nThe boy on the bicycle will …")
 
 
+class PictureAnswerTests(unittest.TestCase):
+    def test_every_picture_answer_gets_its_own_file(self):
+        from scraper import DrivingTheoryScraper
+        from scraper_de import DrivingTheoryScraperDE
+        pictures = "".join(
+            f'<img src="https://storage.googleapis.com/x/1.4.41-175_a{n}.png"/>' for n in (1, 2, 3))
+        page = (FIXTURES / "1.1.02-038-M.de.html").read_text(encoding='utf-8')
+        soup = BeautifulSoup(page, 'lxml')
+        for tag in soup.find_all(['img', 'video']):
+            tag.decompose()
+        soup.find('div', class_='image').append(BeautifulSoup(pictures, 'html.parser'))
+        theme = {'number': '', 'name': ''}
+        for cls in (DrivingTheoryScraper, DrivingTheoryScraperDE):
+            with self.subTest(scraper=cls.__name__):
+                scraper = cls()
+                scraper.fetch_page = lambda url: soup
+                scraper.download_image = lambda url, name: name
+                scraper.download_video = lambda url, name: None
+                item = scraper.scrape_question_details('https://example.invalid', theme, theme, '1.4.41-175')
+                self.assertEqual(item['local_image_paths'], ['1.4.41-175_1', '1.4.41-175_2', '1.4.41-175_3'])
+
+    def test_published_pictures_exist_and_are_not_shared(self):
+        for bank in BANKS:
+            for q in json.loads((ROOT / bank).read_text(encoding='utf-8')):
+                paths = q['local_image_paths']
+                if len(paths) > 1:
+                    with self.subTest(bank=bank, question=q['question_id']):
+                        self.assertEqual(len(paths), len(q['image_urls']))
+                        self.assertEqual(len({(ROOT / p).read_bytes() for p in paths}), len(paths))
+
+
 class RetiredQuestionTests(unittest.TestCase):
     def test_retired_list_is_well_formed(self):
         entries = json.loads((ROOT / "retired_questions.json").read_text(encoding='utf-8'))

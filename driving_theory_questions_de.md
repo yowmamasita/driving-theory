@@ -11149,11 +11149,11 @@ Dieses Verkehrszeichen warnt vor starken Seitenwind und davor das dein Fahrzeug 
 
 **Sie fahren auf einer Straße mit einem Fahrstreifen für jede Richtung. Bei welchem Verkehrszeichen müssen Sie dem Gegenverkehr grundsätzlich Vorrang gewähren?**
 
-![Question Image](images/1_4_40-013.png)
+![Question Image](images/1_4_40-013_1.png)
 
-![Question Image](images/1_4_40-013.png)
+![Question Image](images/1_4_40-013_2.png)
 
-![Question Image](images/1_4_40-013.png)
+![Question Image](images/1_4_40-013_3.png)
 
 **Optionen:**
 - A. 
@@ -12438,11 +12438,11 @@ Um beim Linksabbiegen den nachfolgenden Verkehr hinter dir nicht zu behindern, m
 
 **Sie befahren eine Vorfahrtstraße. Welches Verkehrszeichen beendet Ihre Vorfahrt?**
 
-![Question Image](images/1_4_41-031.png)
+![Question Image](images/1_4_41-031_1.png)
 
-![Question Image](images/1_4_41-031.png)
+![Question Image](images/1_4_41-031_2.png)
 
-![Question Image](images/1_4_41-031.png)
+![Question Image](images/1_4_41-031_3.png)
 
 **Optionen:**
 - A. 
@@ -12468,11 +12468,11 @@ Wenn du bisher auf einer Vorfahrtsstraße gefahren bist, weißt dich das Verkehr
 
 **Bei welcher Verkehrsregelung müssen Sie vor dem Rechtsabbiegen grundsätzlich anhalten?**
 
-![Question Image](images/1_4_41-032.png)
+![Question Image](images/1_4_41-032_1.png)
 
-![Question Image](images/1_4_41-032.png)
+![Question Image](images/1_4_41-032_2.png)
 
-![Question Image](images/1_4_41-032.png)
+![Question Image](images/1_4_41-032_3.png)
 
 **Optionen:**
 - A. 
@@ -12498,11 +12498,11 @@ Der „Grünpfeil“ neben dem roten Ampelsignal signalisiert dir, dass du trotz
 
 **Welches Verkehrszeichen verbietet Ihnen das Einfahren in den beschilderten Bereich?**
 
-![Question Image](images/1_4_41-033.png)
+![Question Image](images/1_4_41-033_1.png)
 
-![Question Image](images/1_4_41-033.png)
+![Question Image](images/1_4_41-033_2.png)
 
-![Question Image](images/1_4_41-033.png)
+![Question Image](images/1_4_41-033_3.png)
 
 **Optionen:**
 - A. 
@@ -13578,11 +13578,11 @@ Den Wechsel der Fahrrichtung musst du dich blinken anzeigen.
 
 **Bei welchem Verkehrszeichen ist das Wenden verboten?**
 
-![Question Image](images/1_4_41-174.png)
+![Question Image](images/1_4_41-174_1.png)
 
-![Question Image](images/1_4_41-174.png)
+![Question Image](images/1_4_41-174_2.png)
 
-![Question Image](images/1_4_41-174.png)
+![Question Image](images/1_4_41-174_3.png)
 
 **Optionen:**
 - A. 
@@ -13613,11 +13613,11 @@ Dieses Verkehrsschild zeigt dir an, dass du dich auf einer Autobahn befindest. A
 
 **Ab welchem Verkehrszeichen dürfen Sie eine zulässige Höchstgeschwindigkeit von 60 km/h nicht überschreiten?**
 
-![Question Image](images/1_4_41-175.png)
+![Question Image](images/1_4_41-175_1.png)
 
-![Question Image](images/1_4_41-175.png)
+![Question Image](images/1_4_41-175_2.png)
 
-![Question Image](images/1_4_41-175.png)
+![Question Image](images/1_4_41-175_3.png)
 
 **Optionen:**
 - A. 
@@ -13745,11 +13745,11 @@ An Kreuzungen und Einmündungen mit “rechts vor links” Regelung wird hin und
 
 **Ab welchem Verkehrszeichen dürfen Sie nur mit Schrittgeschwindigkeit weiterfahren?**
 
-![Question Image](images/1_4_42-011.png)
+![Question Image](images/1_4_42-011_1.png)
 
-![Question Image](images/1_4_42-011.png)
+![Question Image](images/1_4_42-011_2.png)
 
-![Question Image](images/1_4_42-011.png)
+![Question Image](images/1_4_42-011_3.png)
 
 **Optionen:**
 - A. 
@@ -13772,11 +13772,11 @@ In einem verkehrsberuhigten Bereich darfst du mit deinem Fahrzeug nur in Schritt
 
 **Bei welchem Verkehrszeichen haben Sie an der nächsten Kreuzung grundsätzlich Vorfahrt?**
 
-![Question Image](images/1_4_42-012.png)
+![Question Image](images/1_4_42-012_1.png)
 
-![Question Image](images/1_4_42-012.png)
+![Question Image](images/1_4_42-012_2.png)
 
-![Question Image](images/1_4_42-012.png)
+![Question Image](images/1_4_42-012_3.png)
 
 **Optionen:**
 - A. 

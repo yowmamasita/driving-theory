@@ -353,8 +353,10 @@ class DrivingTheoryScraper:
                             video_urls.append(match)
             
             # Download all found images
-            for img_url in image_urls:
-                local_path = self.download_image(img_url, question_id)
+            # Files are named after the question, so number them when there are several
+            for n, img_url in enumerate(image_urls, 1):
+                name = f"{question_id}_{n}" if len(image_urls) > 1 else question_id
+                local_path = self.download_image(img_url, name)
                 if local_path:
                     local_image_paths.append(local_path)
             
